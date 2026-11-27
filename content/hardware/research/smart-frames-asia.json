@@ -1,0 +1,2946 @@
+[
+  {
+    "id": "insta360-toast",
+    "brand": "影石 Insta360",
+    "name": "Toast 墨水屏相纸",
+    "model": "Toast",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "中国大陆官方商城显示可加入购物车。",
+    "price": {
+      "amount": 429,
+      "currency": "CNY",
+      "note": "中国大陆官方商城标准套餐标价"
+    },
+    "screen": "3.7 英寸 E Ink Spectra 6，720×480，234 ppi",
+    "design": "白色 43 克薄片，带桌面支架、短挂绳、皮革卡套和引磁贴片。",
+    "sharing": "Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+    "subscription": "常规手机传图和 Insta360+ 相机云照片同步是两个功能。后者要求支持的相机和已开通的 Insta360+。",
+    "insight": "将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。",
+    "sources": [
+      {
+        "title": "影石 Toast 官方产品与规格",
+        "url": "https://www.insta360.com/cn/product/insta360-toast",
+        "note": "屏幕、整机、联网、续航和配件参数。",
+        "imageUrl": "https://wassets.insta360.com/store/e26d4279147945e7a9d53ccb233d0cbd/35824_5ce48d6d-77f6-44b9-a2ed-8305c1951c97.png"
+      },
+      {
+        "title": "影石中国大陆官方商城",
+        "url": "https://store.insta360.com/cn/product/toast",
+        "note": "标准套餐价格与问答。"
+      }
+    ]
+  },
+  {
+    "id": "kokonna-ai-e-ink-4",
+    "brand": "KoKonna",
+    "name": "AI 电子纸画框 4 英寸迷你款",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌直销页显示加入购物车和美元标价，配送按结账站区。",
+    "price": {
+      "amount": 124,
+      "currency": "USD",
+      "note": "品牌站页面显示的美元售价，适用于所选澳大利亚站区"
+    },
+    "screen": "4 英寸 E Ink Spectra 6，400×600",
+    "design": "胡桃木桌面小框，内置电池。",
+    "sharing": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "subscription": "品牌产品页称 AI 生成无需订阅。",
+    "insight": "体积适合床头或办公桌，适合一张照片或小组件。",
+    "sources": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+        "note": "单型号售价、外观、相册及生成工具。",
+        "imageUrl": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-4-wood.webp?v=41711385219114012671785514181"
+      },
+      {
+        "title": "KoKonna 官方规格总表",
+        "url": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+        "note": "材质、屏幕像素、供电、无线和条码。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "KoKonna App 可把提交图片转换成风格化作品并发送相框。",
+      "dependency": "品牌产品页称 AI 生成无需订阅。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-73",
+    "brand": "KoKonna",
+    "name": "AI 电子纸画框 7.3 英寸款",
+    "market": [
+      "中国大陆",
+      "澳大利亚"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。",
+    "price": {
+      "amount": 249,
+      "currency": "USD",
+      "note": "品牌站页面显示的美元售价，适用于所选澳大利亚站区"
+    },
+    "screen": "7.3 英寸 E Ink Spectra 6，480×800",
+    "design": "有铝合金、胡桃实木等饰面，内置电池。",
+    "sharing": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "subscription": "品牌产品页称 AI 生成无需订阅。",
+    "insight": "4 英寸与挂画之间的桌面尺寸，远程分享可把它作为礼品相框。",
+    "sources": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
+        "note": "单型号售价、外观、相册及生成工具。",
+        "imageUrl": "https://kokonna.art/cdn/shop/files/nanobanana-edited-2025-12-24T04-57-10-893Z_1.jpg?v=1787549972&width=1946"
+      },
+      {
+        "title": "KoKonna 官方规格总表",
+        "url": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+        "note": "材质、屏幕像素、供电、无线和条码。"
+      },
+      {
+        "title": "京东公开商品目录",
+        "url": "https://www.jd.com/hprm/99876132c3435962fc3e.html",
+        "note": "中国大陆 7.3 英寸金属款商品线索。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "KoKonna App 可把提交图片转换成风格化作品并发送相框。",
+      "dependency": "品牌产品页称 AI 生成无需订阅。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-133",
+    "brand": "KoKonna",
+    "name": "AI 电子纸画框 13.3 英寸款",
+    "market": [
+      "中国大陆",
+      "澳大利亚"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。",
+    "price": {
+      "amount": 499,
+      "currency": "USD",
+      "note": "品牌站页面显示的美元售价，适用于所选澳大利亚站区"
+    },
+    "screen": "13.3 英寸 E Ink Spectra 6，1200×1600",
+    "design": "有金属与实木边框，用于家居摆放与墙面装饰。",
+    "sharing": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "subscription": "品牌产品页称 AI 生成无需订阅。",
+    "insight": "4:3 画面宜展示竖幅或经过裁切的家庭照，实木和金属边框可以匹配不同空间。",
+    "sources": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-13",
+        "note": "单型号售价、外观、相册及生成工具。",
+        "imageUrl": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-133-alu.webp?v=97367502140282052021785514181"
+      },
+      {
+        "title": "KoKonna 官方规格总表",
+        "url": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+        "note": "材质、屏幕像素、供电、无线和条码。"
+      },
+      {
+        "title": "京东公开画屏目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "note": "中国大陆 13.3 英寸多种边框商品线索。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "KoKonna App 可把提交图片转换成风格化作品并发送相框。",
+      "dependency": "品牌产品页称 AI 生成无需订阅。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-285",
+    "brand": "KoKonna",
+    "name": "AI 电子纸画框 28.5 英寸 Gallery 款",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌直销页显示加入购物车和美元标价，配送按结账站区。",
+    "price": {
+      "amount": 2399,
+      "currency": "USD",
+      "note": "品牌站页面显示的美元售价，适用于所选澳大利亚站区"
+    },
+    "screen": "28.5 英寸 E Ink Spectra 6，2160×3060",
+    "design": "黑色或白色金属边框，大画幅壁挂取向。",
+    "sharing": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "subscription": "品牌产品页称 AI 生成无需订阅。",
+    "insight": "同系列价差主要随画幅提高，适合远处欣赏的大幅静态画。",
+    "sources": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+        "note": "单型号售价、外观、相册及生成工具。",
+        "imageUrl": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-285-alu.webp?v=124023835164136216321785514181"
+      },
+      {
+        "title": "KoKonna 官方规格总表",
+        "url": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+        "note": "材质、屏幕像素、供电、无线和条码。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "KoKonna App 可把提交图片转换成风格化作品并发送相框。",
+      "dependency": "品牌产品页称 AI 生成无需订阅。"
+    }
+  },
+  {
+    "id": "bigme-f7",
+    "brand": "大我 Bigme",
+    "name": "F7 彩色电子纸相框",
+    "model": "F7",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。",
+    "price": {
+      "amount": 89,
+      "currency": "USD",
+      "note": "Bigme 跨境官网展示价"
+    },
+    "screen": "7.3 英寸彩色电子纸",
+    "design": "浅色或深色木纹外观的桌面框。",
+    "sharing": "Wi-Fi，手机传图并切换显示内容。",
+    "insight": "入门彩墨相框能提供纸质观感，尺寸适合桌面短距离看。",
+    "sources": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+        "note": "官方商品资料与美元报价。"
+      }
+    ]
+  },
+  {
+    "id": "bigme-f7-pro",
+    "brand": "大我 Bigme",
+    "name": "F7 Pro 彩色电子纸相框",
+    "model": "F7 Pro",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。",
+    "price": {
+      "amount": 99,
+      "currency": "USD",
+      "note": "Bigme 跨境官网展示价"
+    },
+    "screen": "7.5 英寸彩色电子纸",
+    "design": "榉木色或胡桃木色外观。",
+    "sharing": "无线更新图片，官方将其作为智能彩墨相框销售。",
+    "insight": "同为小画幅，应用、屏幕尺寸和同名 F7 需按 SKU 核对。",
+    "sources": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+        "note": "官方商品资料与美元报价。"
+      }
+    ]
+  },
+  {
+    "id": "bigme-f8",
+    "brand": "大我 Bigme",
+    "name": "F8 彩色电子纸相框",
+    "model": "F8",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。",
+    "price": {
+      "amount": 109,
+      "currency": "USD",
+      "note": "Bigme 跨境官网展示价"
+    },
+    "screen": "7.09 英寸彩色电子纸，1200×1600，282 ppi",
+    "design": "木纹桌面相框外观。",
+    "sharing": "通过 Wi-Fi 更新照片，可轮播照片和呈现实用信息。",
+    "insight": "同品牌小屏中像素密度突出，更适合贴近观看细节和文字。",
+    "sources": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+        "note": "官方商品资料与美元报价。"
+      }
+    ]
+  },
+  {
+    "id": "bigme-f13",
+    "brand": "大我 Bigme",
+    "name": "F13 彩色电子纸相框",
+    "model": "F13",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。",
+    "price": {
+      "amount": 269,
+      "currency": "USD",
+      "note": "Bigme 跨境官网展示价"
+    },
+    "screen": "13.3 英寸 E Ink Spectra 6 彩色电子纸",
+    "design": "大幅木纹边框。",
+    "sharing": "Wi-Fi 刷新手机端上传的相片和艺术图。",
+    "insight": "彩墨画面尺寸接近常见画框，静态长时间显示适合家装场景。",
+    "sources": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+        "note": "官方商品资料与美元报价。"
+      }
+    ]
+  },
+  {
+    "id": "picpak-e-ink-photo-frame",
+    "brand": "PicPak",
+    "name": "PicPak 迷你电子纸相框",
+    "market": [
+      "中国香港",
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。",
+    "price": {
+      "amount": 568,
+      "currency": "HKD",
+      "note": "香港 Ideal Digital 行货标价"
+    },
+    "screen": "四色彩色电子纸静态显示",
+    "design": "拍立得风格薄片，带磁吸背部与支架，可贴冰箱或摆桌。",
+    "sharing": "手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+    "insight": "内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。",
+    "sources": [
+      {
+        "title": "PicPak 官方产品资料",
+        "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+        "note": "官方外观、屏幕颜色和使用方式。"
+      },
+      {
+        "title": "Ideal Digital 香港商品页",
+        "url": "https://idealdigitalhk.com/products/picpak-%E8%BF%B7%E4%BD%A0-e-ink-%E6%95%B8%E7%A2%BC%E7%9B%B8%E6%9E%B6-%E9%9B%BB%E5%AD%90%E7%9B%B8%E8%96%84-%E9%A6%99%E6%B8%AF%E8%A1%8C%E8%B2%A8",
+        "note": "香港行货报价与门店库存提示。"
+      }
+    ]
+  },
+  {
+    "id": "vidabay-snap",
+    "brand": "VidaBay",
+    "name": "Snap 无电池磁吸电子相框",
+    "model": "Snap",
+    "market": [
+      "日本",
+      "美国",
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "日本官网和支持美国配送的跨境官网均提供加购入口。",
+    "price": {
+      "amount": 5999,
+      "currency": "JPY",
+      "note": "日本官网单个装售价。跨境官网同款标 28.49 美元并列美国为配送目的地。"
+    },
+    "screen": "四色反射式彩色电子纸",
+    "design": "仿即拍相纸的微型薄片，磁吸背面，黑、白、蓝、黄和红色。",
+    "sharing": "兼容的 iPhone 可用 NFC 贴近换图并供刷新电力，Android 使用需另配蓝牙底座。",
+    "insight": "没有充电和电池维护，适合冷藏门常驻单张照片。相册轮播需要另选具备存储与供电的产品。",
+    "sources": [
+      {
+        "title": "VidaBay 日本官方商城",
+        "url": "https://vidabay.jp/products/vidabay-snap-e-ink",
+        "note": "日本售价、磁吸、兼容性和配送。"
+      },
+      {
+        "title": "VidaBay 品牌官网",
+        "url": "https://vidabay.net/",
+        "note": "四色墨水屏及无电池原理。"
+      },
+      {
+        "title": "VidaBay 跨境官方商城",
+        "url": "https://vidabay.net/shop/",
+        "note": "单个装促销标价 28.49 美元，配送列表含美国。"
+      }
+    ]
+  },
+  {
+    "id": "switchbot-ai-art-frame-73",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 7.3 英寸",
+    "model": "810150547436JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "日本品牌站单台规格显示可购买。",
+    "price": {
+      "amount": 24800,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "7.3 英寸 E Ink Spectra 6，800×480",
+    "design": "桌面小幅、可根据摆放调整横竖取向。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "小幅彩墨面板使实体画框设计更适于近距离看。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_7.3in_1.5x_1.webp?v=1772005558"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-133",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 13.3 英寸",
+    "model": "810150547412JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "日本品牌站单台规格显示可购买。",
+    "price": {
+      "amount": 59800,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "13.3 英寸 E Ink Spectra 6，1600×1200",
+    "design": "带支架和挂装配件，可随房间布置悬挂或摆放。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "大于常见桌面相框，能够兼顾书桌与墙面。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_13.3in_1.5x.webp?v=1772005252"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-315",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 31.5 英寸",
+    "model": "810150547429JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "日本品牌站单台规格显示可购买。",
+    "price": {
+      "amount": 249800,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "31.5 英寸 E Ink Spectra 6，2560×1440",
+    "design": "大幅外框，主要作为挂墙装饰。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "同代大幅款适合远距离赏画，价格跨度说明电子纸面积对整机定位的影响。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_31.5in_1.5x.webp?v=1772005558"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-71",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 2 7.1 英寸",
+    "model": "810224631337JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "preorder",
+    "statusNote": "日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。",
+    "price": {
+      "amount": 29980,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "7.1 英寸 E Ink Spectra 6，1200×1600",
+    "design": "窄边树脂框，附桌面支架与挂钩。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "二代小尺寸分辨率与同代 13.3 英寸一致，适合近看细线条。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_7.1_1x_2c3653b6-2df2-442f-b2dd-a5ef498f8ec0.png?v=1793946560"
+      },
+      {
+        "title": "SoftBank Selection 日本零售商",
+        "url": "https://shop.softbankselection.jp/item/0810224631238.html",
+        "note": "13.3 英寸商品页列 2026 年 11 月 27 日日本发售。"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-133",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 2 13.3 英寸",
+    "model": "810224631238JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "preorder",
+    "statusNote": "日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。",
+    "price": {
+      "amount": 69800,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "13.3 英寸 E Ink Spectra 6，1200×1600",
+    "design": "13.3 英寸树脂外框，附桌面支架与挂钩。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "使用电池挂在玄关可避免拖线。天气生成画等功能依赖付费服务。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_13.3_1x_b82b7d60-e6e1-41fc-94fb-233f7e0a8e82.png?v=1793946559"
+      },
+      {
+        "title": "SoftBank Selection 日本零售商",
+        "url": "https://shop.softbankselection.jp/item/0810224631238.html",
+        "note": "13.3 英寸商品页列 2026 年 11 月 27 日日本发售。"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-315",
+    "brand": "SwitchBot",
+    "name": "AI Art Frame 2 31.5 英寸",
+    "model": "810224631313JP",
+    "market": [
+      "日本"
+    ],
+    "kind": "e-paper",
+    "status": "preorder",
+    "statusNote": "日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。",
+    "price": {
+      "amount": 269800,
+      "currency": "JPY",
+      "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+    },
+    "screen": "31.5 英寸 E Ink Spectra 6，1440×2560",
+    "design": "宽约 76.1 厘米的大尺寸树脂外框，附固定用膨胀螺栓。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。",
+    "sources": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+        "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+        "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_31.5_1x_3e36532f-9b23-4b6f-bc16-b0cad2892729.png?v=1793946560"
+      },
+      {
+        "title": "SoftBank Selection 日本零售商",
+        "url": "https://shop.softbankselection.jp/item/0810224631238.html",
+        "note": "13.3 英寸商品页列 2026 年 11 月 27 日日本发售。"
+      },
+      {
+        "title": "SwitchBot AI Studio 官方说明",
+        "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+        "note": "核对生成、编辑与订阅条件。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+      "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+    }
+  },
+  {
+    "id": "aigo-dps10",
+    "brand": "爱国者 aigo",
+    "name": "DPS10 智能云相框",
+    "model": "DPS10",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "原木色框，作为桌面相册和礼物。",
+    "sharing": "京东自营标题标注智能云相框和音乐相册，具体 App 与传图规格待核。",
+    "insight": "主流桌面尺寸兼顾看图和触碰操作。可用分享方式是比较同品牌型号的重要差异。",
+    "sources": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "note": "旗舰店按 DPS 系列型号列出电子相框。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100202009857.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      },
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "aigo-dps10-pro",
+    "brand": "爱国者 aigo",
+    "name": "DPS10PRO 触屏数码相框",
+    "model": "DPS10PRO",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "檀木色或橡木色边框，可摆台或挂墙。",
+    "sharing": "京东另有相近商品写 App 远程传输或微信远传，京东自营所列 32 GB 版本的 App/读卡器组合需按 SKU 核对。",
+    "insight": "木色和安装方式适合当家居装饰。分别核对远程发送方式和容量是否来自随附存储卡。",
+    "sources": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "note": "旗舰店按 DPS 系列型号列出电子相框。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100415344110.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      },
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东爱国者远传商品目录",
+        "url": "https://www.jd.com/jiage/652c82daf3a9bb224b6.html",
+        "note": "同品牌 DP10 Pro 零售标题列出 Wi-Fi 与微信远程传图。"
+      }
+    ]
+  },
+  {
+    "id": "aigo-dps80",
+    "brand": "爱国者 aigo",
+    "name": "DPS80 数码相框",
+    "model": "DPS80",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "7 英寸高清触摸显示屏",
+    "design": "原木色小相框。",
+    "sharing": "支持视频、音乐和照片播放。自营公开信息未核实远程推送与输入介质。",
+    "insight": "比 10.1 英寸款更省台面，购买价值主要来自本机播放和礼品外观。",
+    "sources": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "note": "旗舰店按 DPS 系列型号列出电子相框。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100267339384.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      },
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "aigo-dps85",
+    "brand": "爱国者 aigo",
+    "name": "DPS85 复古智能云相框",
+    "model": "DPS85",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "7 英寸显示屏",
+    "design": "橡木色或檀木色复古桌面框，有标注 32 GB 的配置。",
+    "sharing": "自营公开标题标注云相框、照片与视频播放，具体云服务与传图方式待核。",
+    "insight": "同属 7 英寸，主打远程分享场景与复古装饰。比较 DPS80 时先确认 App 与容量。",
+    "sources": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "note": "旗舰店按 DPS 系列型号列出电子相框。"
+      },
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "aigo-dp16",
+    "brand": "爱国者 aigo",
+    "name": "DP16 15.6 英寸智能相框",
+    "model": "DP16",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "15.6 英寸高清触摸屏",
+    "design": "木框桌面形态，零售标题标注 32 GB。",
+    "sharing": "京东商品公开标题称 5G 无线 App 传输，可播放照片和音乐。",
+    "insight": "适合希望保留木框风格又扩大观看距离的家庭。具体双频范围和套餐需按 SKU 核实。",
+    "sources": [
+      {
+        "title": "京东爱国者相框商品目录",
+        "url": "https://www.jd.com/jiage/652c82daf3a9bb224b6.html",
+        "note": "明确列 DP16、15.6 英寸、木框与 32 GB。"
+      }
+    ]
+  },
+  {
+    "id": "urain-702p",
+    "brand": "秋雨 Urain",
+    "name": "702P 数码相框",
+    "model": "702P",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "7 英寸高清显示屏",
+    "design": "木纹边框，可摆台或挂墙。",
+    "sharing": "公开商品标题确认本机照片和视频播放，未确认网络分享。",
+    "insight": "小型本机播放器适合远程分享需求较低的用户，木纹外观适合做床头摆件。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100207735645.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "urain-106f",
+    "brand": "秋雨 Urain",
+    "name": "106F 触屏数码相框",
+    "model": "106F",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸屏",
+    "design": "面向家用桌面照片展示。",
+    "sharing": "公开商品标题列照片、视频和音乐播放，网络传图与外部输入规格待核。",
+    "insight": "触屏本地操作对送礼场合有用，实际长期用法取决于导入方式。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "urain-106p",
+    "brand": "秋雨 Urain",
+    "name": "106P 数码相框",
+    "model": "106P",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清显示屏",
+    "design": "木纹边框。",
+    "sharing": "本机播放照片和视频，联网方式待核。",
+    "insight": "适合木纹相框和 10 英寸画幅的需求。与 106F 比较时跟踪是否支持触控。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "urain-102",
+    "brand": "秋雨 Urain",
+    "name": "102 数码相框",
+    "model": "102",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清显示屏",
+    "design": "木色，可摆台或壁挂，遥控操作。",
+    "sharing": "本机播放照片和视频，公开标题未确认网络分享。",
+    "insight": "遥控器适合站得较远时切换照片，操控路径与同品牌触控款不同。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100137655564.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "urain-105w",
+    "brand": "秋雨 Urain",
+    "name": "105W 实木数码相框",
+    "model": "105W",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清显示屏",
+    "design": "棕色实木边框，主打桌面摆放。",
+    "sharing": "兼容本机播放照片与视频，公开目录未确认联网方式。",
+    "insight": "真木边框的外观是它与木纹款的主要区别。配置和售价按实木版核对。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "urain-156-wifi",
+    "brand": "秋雨 Urain",
+    "name": "15.6 英寸触屏云相框",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "15.6 英寸触摸显示屏",
+    "design": "木色大幅框。",
+    "sharing": "京东自营公开标题列 Wi-Fi 远程发送、照片视频轮播和背景音乐。",
+    "insight": "同品牌从小型本机相册扩展到可远程维护的大框，可用于客厅更远距离查看。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100445115506.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "aoc-ai-calendar-frame-101",
+    "brand": "冠捷 AOC",
+    "name": "10.1 英寸 AI 日历数码相框",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸显示屏",
+    "design": "以照片、装饰画与日历为主要显示内容。",
+    "sharing": "零售标题标作智能云相框，支持照片和视频轮播。AI 日历的功能与绑定 App 待核。",
+    "insight": "日历与相册混合形态更适合放在每日经过的地方，比较时要核对能否接入已有日历。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-101",
+    "brand": "霓时",
+    "name": "10.1 英寸木框智能云相册",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "浅原木或胡桃木饰面，桌搭礼盒款。",
+    "sharing": "渠道标题称智能云相册，可本机播放照片与视频，App 名称待核。",
+    "insight": "基础款与同尺寸 Pro 电池款外形相似，按供电方式区分更加实用。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100295856998.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-101-pro",
+    "brand": "霓时",
+    "name": "10.1 英寸 Pro 电池款智能云相册",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "胡桃实木边框，自带可充电电池。",
+    "sharing": "渠道标题称智能云相册，公开资料未列 App 与续航。",
+    "insight": "适合需要移动摆设的空间，续航是区别基础款的关键信息。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100274649917.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-135-3k",
+    "brand": "霓时",
+    "name": "13.5 英寸 3K 智能云相册",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "13.5 英寸 3K 触摸屏，准确像素未公示",
+    "design": "木质相框，有原木与胡桃木饰面。",
+    "sharing": "渠道称云相册、照片和视频播放，另有 64 GB 家庭共享包装。",
+    "insight": "13.5 英寸 3K 是该品牌更偏画质的尺寸，3K 营销称法需要结合精确像素和比例理解。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100295856978.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-156",
+    "brand": "霓时",
+    "name": "15.6 英寸 64 GB 智能云相册",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "15.6 英寸触摸显示屏，渠道另列 1080p 配置",
+    "design": "胡桃木色外框，提供礼品手提包装。",
+    "sharing": "渠道称智能云相册和照片视频播放器，公开目录显示 64 GB 配置。",
+    "insight": "适合远一点查看照片以及在本机保留较多内容。不同商品页的分辨率描述可随套餐变更。",
+    "sources": [
+      {
+        "title": "京东自营相框公开商品目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "核对商品名称、屏幕、木纹或颜色和主要用途。"
+      },
+      {
+        "title": "京东商品链接",
+        "url": "https://item.jd.com/100312876176.html",
+        "note": "按独立零售 SKU 定位。页面可能要求登录。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-101",
+    "brand": "PIN·TURA 小仙屏",
+    "name": "Pinpin 10.1 英寸云相框",
+    "model": "Pinpin 10.1",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸，京东同尺寸商品分别标 720p 或 1200p",
+    "design": "原木框或可选彩色边框，部分配置搭配供电圆盘。",
+    "sharing": "通过云相册展示照片及视频，有 64 GB 套装。",
+    "insight": "同尺寸条目价格不能直接比较，页面标注的 720p 和 1200p 对应不同显示配置。",
+    "sources": [
+      {
+        "title": "京东小仙屏商品目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "note": "确认 Pinpin 10.1 英寸不同屏幕配置、云相册与供电圆盘。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-101-battery",
+    "brand": "PIN·TURA 小仙屏",
+    "name": "Pinpin 10.1 英寸旗舰电池升级款",
+    "model": "Pinpin 10.1 电池款",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸显示屏",
+    "design": "电池升级 Pad 形态，有单独裸机商品条目。",
+    "sharing": "渠道称智能云相册，可播放照片和视频。",
+    "insight": "与圆盘供电款相比，电池是否可在脱离配件时独立使用要看所购配置。",
+    "sources": [
+      {
+        "title": "京东小仙屏商品目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "note": "标题明确列电池升级版。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-133",
+    "brand": "PIN·TURA 小仙屏",
+    "name": "Pinpin 13.3 英寸云相框",
+    "model": "Pinpin 13.3",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "13.3 英寸，零售商品标注 1080p",
+    "design": "桌面或壁挂，胡桃色外框方案配供电圆盘。",
+    "sharing": "云相册照片及视频播放，渠道有 64 GB 选项。",
+    "insight": "大一档的画幅保留了圆盘供电系统，更易融入桌面或墙面场景。",
+    "sources": [
+      {
+        "title": "京东小仙屏商品目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "note": "核实 13.3 英寸、1080p、64 GB 与云相册。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-16",
+    "brand": "PIN·TURA 小仙屏",
+    "name": "Pinpin 16 英寸云相框",
+    "model": "Pinpin 16",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "16 英寸，零售页标注 1200p",
+    "design": "可摆台或壁挂。渠道有原木外框与彩色亚克力中框方案。",
+    "sharing": "云相册照片及视频播放，渠道有 64 GB 选项。",
+    "insight": "16 英寸是已核实的 Pinpin 大幅配置，可用不同的中框颜色融入布置。",
+    "sources": [
+      {
+        "title": "京东小仙屏商品目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "note": "核对 16 英寸、1200p、64 GB 与供电圆盘。"
+      }
+    ]
+  },
+  {
+    "id": "greatwall-101-wifi-frame",
+    "brand": "长城 Greatwall",
+    "name": "10.1 英寸 Wi-Fi 数码相框 32 GB",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸触摸显示屏",
+    "design": "插电款，披露原木、胡桃木、黑白外观，桌面或壁挂。",
+    "sharing": "Wi-Fi 远程共享图片和影音，公开商品标题标注 32 GB。",
+    "insight": "尺寸和基础配置可作为中国大众云相框比较样本，边框主要影响布置风格。",
+    "sources": [
+      {
+        "title": "京东长城数码相框商品目录",
+        "url": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+        "note": "列出 10.1 英寸 32 GB Wi-Fi 款和不同颜色。"
+      }
+    ]
+  },
+  {
+    "id": "greatwall-156-wifi-frame",
+    "brand": "长城 Greatwall",
+    "name": "15.6 英寸 Wi-Fi 数码相框 32 GB",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "15.6 英寸触摸显示屏",
+    "design": "黑色/黑白边框的插电款，桌面或壁挂。",
+    "sharing": "Wi-Fi 远程共享图片和影音，公开商品标题标注 32 GB。",
+    "insight": "同系列容量与功能相近，主要差别是远距观看时的显示面积。",
+    "sources": [
+      {
+        "title": "京东长城数码相框商品目录",
+        "url": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+        "note": "列出 15.6 英寸 32 GB Wi-Fi 款和不同颜色。"
+      }
+    ]
+  },
+  {
+    "id": "thomson-1001p",
+    "brand": "汤姆逊 Thomson",
+    "name": "1001p 云相框",
+    "model": "1001p",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "零售页列相框外观，可定制标识。",
+    "sharing": "公开商品标题确认可远程传输图片、视频，App 待核。",
+    "insight": "有定制标识选项，适合礼赠渠道。个人购买应比较远程接收和售后支持。",
+    "sources": [
+      {
+        "title": "京东汤姆逊相框商品目录",
+        "url": "https://www.jd.com/brand/65272c9d1fa33f7d8f9.html",
+        "note": "确认 1001p 尺寸、触控与图片视频远传。"
+      }
+    ]
+  },
+  {
+    "id": "fpd-101-32-frame",
+    "brand": "FPD",
+    "name": "10.1 英寸 32 GB 智能电子相框",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "摆台插电款。",
+    "sharing": "公开目录明确支持无线远程传图，配 32 GB 存储。",
+    "insight": "定位简明的家庭远传框。购买前需核实分享 App 和接收端权限。",
+    "sources": [
+      {
+        "title": "京东 FPD 商品目录",
+        "url": "https://www.jd.com/brand/65272c9d1fa33f7d8f9.html",
+        "note": "列 10.1 英寸、32 GB 插电款及无线远传。"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-d10",
+    "brand": "联想 Lenovo",
+    "name": "D10 智能相框",
+    "model": "QXL1T95052 / QXL1T95053",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "联想商城列 D10 胡桃木和樱花白机型，京东公开目录另列无框款。",
+    "price": {
+      "amount": 539,
+      "currency": "CNY",
+      "note": "联想知识库列樱花白参考价，胡桃木为 599 元"
+    },
+    "screen": "10.1 英寸 IPS 高清屏，178° 视角，公开零售资料称支持触控",
+    "design": "胡桃木和樱花白原木边框，渠道另列樱花白无框款。",
+    "sharing": "通过 App 远程传输，支持照片和背景音乐同步播放。官方樱花白页面列 32 GB 储存与 TF 卡扩展。",
+    "insight": "中国大陆品牌直销目录与官方手册均可核对的型号。不同颜色或无框套装需区分实际售后 SKU。",
+    "sources": [
+      {
+        "title": "联想樱花白官方产品资料",
+        "url": "https://m.lenovo.com.cn/wiki/product-1052570.html",
+        "note": "尺寸、色款、存储及价格。"
+      },
+      {
+        "title": "联想商城商品目录",
+        "url": "https://s.lenovo.com.cn/search/?cat=3406&innerKey=&key=&page=3&recommendType=0&sorter=3",
+        "note": "官方商城列樱花白与胡桃木。"
+      },
+      {
+        "title": "联想 D10 官方说明书",
+        "url": "https://iknow.lenovo.com.cn/detail/429934",
+        "note": "型号与说明书入口。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1561p",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1561P 数码相框",
+    "model": "RCF-1561P",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 980,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触摸屏",
+    "design": "大幅 16:9 外框，适合客厅或桌面。",
+    "sharing": "Kodak Digital Frame App 或邮件远程发照片和短视频，支持本地播放。",
+    "insight": "适合看远一些，16:9 播放 4:3 照片时需留边或裁切。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1012w",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1012W 数码相框",
+    "model": "RCF-1012W",
+    "market": [
+      "中国香港",
+      "中国台湾"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。",
+    "price": {
+      "amount": 690,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "浅木色外框、白色内衬，横竖可自动旋转。",
+    "sharing": "Kodak Digital Frame App、Google Photos 或 Gmail 传图，支持照片和视频。",
+    "insight": "桌面尺寸与木色外观兼顾家居摆放，Google 服务可用性按地区核实。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=62",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      },
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1012w-10-inch-wifi-touchscreen-photo-frame-wood",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1005p",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1005P 数码相框",
+    "model": "RCF-1005P",
+    "market": [
+      "中国香港",
+      "中国大陆"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港零售商可下单。京东目录可见 1005P，地址库存待查。",
+    "price": {
+      "amount": 780,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸 IPS 触摸屏",
+    "design": "木纹复古摆台框，内置 4000 mAh 电池。",
+    "sharing": "Kodak App 或电邮远程收照片和影片。",
+    "insight": "电池能让照片短时移到餐台或床头展示。长时间播放需考虑充电。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
+        "note": "当地型号零售链接、外观和规格。"
+      },
+      {
+        "title": "京东电子相框公开目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "note": "目录列出 1005P 中国大陆渠道商品。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rwf-141",
+    "brand": "柯达 Kodak",
+    "name": "RWF-141 数码相框",
+    "model": "RWF-141",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 1289,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "14.1 英寸 1920×1080 IPS 触摸屏",
+    "design": "16:9 大幅触摸框。",
+    "sharing": "Kodak App 或邮件远传，也可本地管理。",
+    "insight": "比 10.1 英寸宽阔，比 15.6 英寸节省摆放空间。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rdpf-1028c",
+    "brand": "柯达 Kodak",
+    "name": "RDPF-1028C 数码相框",
+    "model": "RDPF-1028C",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 450,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 非触摸屏",
+    "design": "薄身带支架，附 21 键遥控器。",
+    "sharing": "SD 卡或 USB 直接播放照片、视频和音乐，无内置存储。",
+    "insight": "价格低且启动操作简单。异地家庭需现场更换媒体。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1013",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1013 数码相框",
+    "model": "RCF-1013",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 799,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸 Wi-Fi 触摸数码相架",
+    "design": "灰色经典相框。",
+    "sharing": "香港零售商列 Kodak App 和邮件远程传相。",
+    "insight": "传统边框有利于融入家居，型号无 W 后缀，按香港行货识别。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rwf-127v",
+    "brand": "柯达 Kodak",
+    "name": "RWF-127V 数码相框",
+    "model": "RWF-127V",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 979,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸 1920×1200 IPS 触摸屏",
+    "design": "黑框和白色卡纸边，支架支持横竖摆放。",
+    "sharing": "Kodak App 或电邮发照片、音频和视频，32 GB，支持存储卡与 USB。",
+    "insight": "在同尺寸中提供更高分辨率，适合查看近距离合照细节。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-wf-173v",
+    "brand": "柯达 Kodak",
+    "name": "WF-173V 数码相框",
+    "model": "WF-173V",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 2299,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "17.3 英寸全高清 LCD",
+    "design": "壁挂型，遥控操作。",
+    "sharing": "零售目录列 Wi-Fi 传相。",
+    "insight": "大幅墙面展示和传统相框摆台是不同使用方式，适合持续展示当日照片和艺术。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      },
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-wf-173v-17-3-inch-wall-mount-wifi-photo-frame",
+        "note": "当地型号零售链接、外观和规格。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1029",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1029 数码相框",
+    "model": "RCF-1029",
+    "market": [
+      "中国香港"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
+    "price": {
+      "amount": 999,
+      "currency": "HKD",
+      "note": "Elechid 香港行货展示价"
+    },
+    "screen": "10.1 英寸显示屏",
+    "design": "实木边框带可充电电池。",
+    "sharing": "零售目录列 Wi-Fi、相册和智能日历功能。",
+    "insight": "在现有电子相架上增加日历用途，适合日常桌边查看。",
+    "sources": [
+      {
+        "title": "Elechid 香港行货目录",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "note": "型号、港币标价、联网方式与渠道。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1018w",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1018W 数码相框",
+    "model": "RCF-1018W",
+    "market": [
+      "中国台湾"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "台湾官方旗舰店列独立型号和零售价。",
+    "price": {
+      "amount": 4500,
+      "currency": "TWD",
+      "note": "Kodak 台湾官方旗舰店标价"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "木质外观有支架，可横竖摆放。",
+    "sharing": "专属 App 经 Wi-Fi 传照片及影片，支持 USB、存储卡和 32 GB 本机存储。",
+    "insight": "远传和本地媒体并存，便于按使用人群选择传图方式。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=199",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rwf-109v",
+    "brand": "柯达 Kodak",
+    "name": "RWF-109V 数码相框",
+    "model": "RWF-109V",
+    "market": [
+      "中国台湾"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "台湾官方旗舰店列独立型号和零售价。",
+    "price": {
+      "amount": 6990,
+      "currency": "TWD",
+      "note": "Kodak 台湾官方旗舰店标价"
+    },
+    "screen": "10.1 英寸 IPS 触摸屏",
+    "design": "可调节角度的立式支架，带感光调节。",
+    "sharing": "品牌列 App、无线传图及照片视频轮播。",
+    "insight": "支架更适合设备比视线低的桌面，感光有利于明暗变化时观看。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=63",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-1013w",
+    "brand": "柯达 Kodak",
+    "name": "RCF-1013W 数码相框",
+    "model": "RCF-1013W",
+    "market": [
+      "中国台湾"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "台湾官方旗舰店列独立型号和零售价。",
+    "price": {
+      "amount": 4990,
+      "currency": "TWD",
+      "note": "Kodak 台湾官方旗舰店标价"
+    },
+    "screen": "10.1 英寸触摸显示屏",
+    "design": "可调节桌面支架，旗艦店列支架款。",
+    "sharing": "柯达台湾将其列为 Wi-Fi 智能电子云相框。",
+    "insight": "与香港 RCF-1013 外观编号近似，地区官方型号和支架配置可用来区分。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=61",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rdpf-708c",
+    "brand": "柯达 Kodak",
+    "name": "RDPF-708C 数码相框",
+    "model": "RDPF-708C",
+    "market": [
+      "中国台湾"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "台湾官方旗舰店列独立型号和零售价。",
+    "price": {
+      "amount": 2699,
+      "currency": "TWD",
+      "note": "Kodak 台湾官方旗舰店标价"
+    },
+    "screen": "7 英寸 IPS 显示屏",
+    "design": "独立桌面电子相框。",
+    "sharing": "本地存储介质导入并自动播放照片，不依赖 Wi-Fi 或配网。",
+    "insight": "适合偏好简易离线陈列的用户，同尺寸有需联网的 RCF-702W 可比较。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=119",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      }
+    ]
+  },
+  {
+    "id": "kodak-rcf-702w",
+    "brand": "柯达 Kodak",
+    "name": "RCF-702W 数码相框",
+    "model": "RCF-702W",
+    "market": [
+      "中国台湾"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "台湾官方旗舰店列独立型号和零售价。",
+    "price": {
+      "amount": 3699,
+      "currency": "TWD",
+      "note": "Kodak 台湾官方旗舰店标价"
+    },
+    "screen": "7 英寸 IPS 显示屏",
+    "design": "小幅桌面相框，可展示时钟天气。",
+    "sharing": "Wi-Fi 上传和同步影像，支持照片、视频和音乐播放。",
+    "insight": "台湾渠道中同为 7 英寸，与离线款相比增加远程更新能力。",
+    "sources": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=120",
+        "note": "按渠道对应 SKU 核对官方规格与销售方式。"
+      }
+    ]
+  },
+  {
+    "id": "green-house-gh-wdf10a",
+    "brand": "Green House",
+    "name": "GH-WDF10A 无线数码相框",
+    "model": "GH-WDF10A",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 16020,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10.1 英寸 1280×800 液晶屏",
+    "design": "胡桃木或白橡木饰面，可桌面展示。",
+    "sharing": "GH Smart App 经 Wi-Fi 远传，16 GB 内存，并支持 SD 卡与 USB。",
+    "insight": "既能远程更新又留本地播放方式，适合买给不同操作习惯的家庭成员。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.green-house.co.jp/products/gh-wdf10a/",
+        "note": "官方规格。价格引自日本ヨドバシ公开报价列表中的胡桃木款。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://kakaku.com/shopitem/2220/CategoryCD%3D0059/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "green-house-gh-df10a",
+    "brand": "Green House",
+    "name": "GH-DF10A 10.1 英寸数码相框",
+    "model": "GH-DF10A-WH",
+    "market": [
+      "日本"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 9980,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10.1 英寸 1280×800 液晶屏",
+    "design": "白色外框，带遥控器。",
+    "sharing": "通过 SD 卡或 USB 导入并播放内容。",
+    "insight": "用于现场稳定播放，不需要为家人维护 App 权限。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.green-house.co.jp/products/gh-df10a/",
+        "note": "官方规格。价格引自日本ヨドバシ公开报价列表。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://kakaku.com/shopitem/2220/CategoryCD%3D0059/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "cabin-dcf-010v-e",
+    "brand": "CABIN",
+    "name": "DCF-010V(E) 无线数码相框",
+    "model": "DCF-010V(E)",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 19800,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "黑色外框带桌面支架，采用日文菜单。",
+    "sharing": "VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+    "insight": "可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+        "note": "浅沼商会直销和技术规格。价格来源为当地零售列表。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.yodobashi.com/category/19055/38096/m0000000591/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "cabin-dcf-010v2",
+    "brand": "CABIN",
+    "name": "DCF-010V2 无线数码相框",
+    "model": "DCF-010V2",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 26400,
+      "currency": "JPY",
+      "note": "官方发布稿市场预期价折含税，零售价可能不同"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "深色边框与桌面支撑，有人感传感器。",
+    "sharing": "VPhoto App 远程发送，32 GB 机身存储与 microSD。",
+    "insight": "有人感唤醒和更大本地存储，适合以自动在场播放为需求的用户。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.flashtrade.net/uploads/pdf2/20240913-cabin.pdf",
+        "note": "浅沼商会发布稿日元税前价 24000，折含税价。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.yodobashi.com/product/100000001008735015/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk020",
+    "brand": "MOONKA",
+    "name": "mnk020 人感 Wi-Fi 数码相框",
+    "model": "mnk020",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 10500,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10 英寸高清触摸屏",
+    "design": "白色、棕色、深棕色，有人感传感器。",
+    "sharing": "Wi-Fi 远程传输照片、音乐和视频，32 GB 存储。",
+    "insight": "人感协助控屏，能降低无人时的播放干扰。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001008486061/",
+        "note": "日本零售商标价与型号。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.biccamera.com/bc/item/12948167/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk025-n",
+    "brand": "MOONKA",
+    "name": "mnk025-N 10.1 英寸 Wi-Fi 数码相框",
+    "model": "mnk025-N",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 9990,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10.1 英寸触摸屏",
+    "design": "10.1 英寸台面型数码相框。",
+    "sharing": "Wi-Fi 远程传输照片、音乐和视频，32 GB。",
+    "insight": "在约一万日元价位提供触屏与 32 GB，可与同尺寸 Frameo 型号比较 App。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001009585708/",
+        "note": "Yodobashi 单品页面含售价。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.biccamera.com/bc/category/001/120/095/005/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk028",
+    "brand": "MOONKA",
+    "name": "mnk028 10.1 英寸 Frameo 相框",
+    "model": "mnk028",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 10800,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "10.1 英寸触摸屏",
+    "design": "桌面相框造型。",
+    "sharing": "使用 Frameo App 经 Wi-Fi 传输。",
+    "insight": "日本在售的标准 Frameo 桌面型，对已有该生态的家庭更易理解。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001009177438/",
+        "note": "Yodobashi 单品页面含价格和 Frameo。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk029",
+    "brand": "MOONKA",
+    "name": "mnk029 15.6 英寸 Wi-Fi 相框",
+    "model": "mnk029",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 24800,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "15.6 英寸 1920×1080 触摸屏",
+    "design": "黑色大幅相框。",
+    "sharing": "Wi-Fi 远程传输照片、视频和音乐，32 GB 本机存储。",
+    "insight": "与同画幅 Frameo 版最值得比较的是 App，外观和像素规格接近。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001008952567/",
+        "note": "日本 Yodobashi 单品与价格。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.biccamera.com/bc/item/14003908/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk029-f-32",
+    "brand": "MOONKA",
+    "name": "mnk029-F-32 15.6 英寸 Frameo 相框",
+    "model": "mnk029-F-32",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 24800,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "15.6 英寸 1920×1080 触摸屏",
+    "design": "黑色大尺寸相框。",
+    "sharing": "使用 Frameo 及 2.4 GHz Wi-Fi 远程传照片和视频，32 GB。",
+    "insight": "适用于希望沿用 Frameo 共享且扩大画幅的家庭。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.biccamera.com/bc/item/15061628/",
+        "note": "Bic Camera 单品规格与价格。"
+      },
+      {
+        "title": "日本渠道商品或价格证据",
+        "url": "https://www.yodobashi.com/product/100000001009346322/",
+        "note": "核实配置、可购买渠道和价格。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk041",
+    "brand": "MOONKA",
+    "name": "mnk041 21.5 英寸 Frameo 相框",
+    "model": "mnk041-wht",
+    "market": [
+      "日本"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 36800,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "21.5 英寸显示屏",
+    "design": "白色木制框，大尺寸摆画造型。",
+    "sharing": "经 Wi-Fi 用 Frameo 发送。",
+    "insight": "比常规 10 英寸框更适合远看，购买前按安装位置量尺寸。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001009740939/",
+        "note": "日本零售页面型号、木框、画幅、Frameo 及报价。"
+      }
+    ]
+  },
+  {
+    "id": "moonka-mnk023-n",
+    "brand": "MOONKA",
+    "name": "mnk023-n 7 英寸数码相框",
+    "model": "mnk023-n",
+    "market": [
+      "日本"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "price": {
+      "amount": 6580,
+      "currency": "JPY",
+      "note": "日本渠道展示价格，含税"
+    },
+    "screen": "7 英寸显示屏",
+    "design": "小尺寸独立电子相架。",
+    "sharing": "本机播放，按零售商品规格准备存储介质。",
+    "insight": "日本渠道中 7 英寸离线选项适合桌面或柜边简易陈列。",
+    "sources": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.yodobashi.com/product/100000001009177436/",
+        "note": "日本零售单品规格与报价。"
+      }
+    ]
+  },
+  {
+    "id": "keian-kdp07-n01",
+    "brand": "恵安 KEIAN",
+    "name": "KDP07-N01 离线数码相框",
+    "model": "KDP07-N01",
+    "market": [
+      "日本"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "Yodobashi 公开目录列型号、标价和库存提示，具体颜色库存按商品页。",
+    "price": {
+      "amount": 5220,
+      "currency": "JPY",
+      "note": "日本 Yodobashi 展示价"
+    },
+    "screen": "7 英寸显示屏",
+    "design": "黑白机身，适合紧凑桌面。",
+    "sharing": "SD/USB 本地介质和遥控器播放照片、视频或音乐。",
+    "insight": "日本低价数码相框的典型产品，能通过存储卡管理使用，更新内容需要接触设备。",
+    "sources": [
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "note": "型号、颜色与本地媒体播放功能。"
+      },
+      {
+        "title": "Yodobashi 日本相框零售目录",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "note": "同型号含税标价与可购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "keian-kdp101-n01",
+    "brand": "恵安 KEIAN",
+    "name": "KDP10.1-N01 离线数码相框",
+    "model": "KDP10.1-N01",
+    "market": [
+      "日本"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "Yodobashi 公开目录列型号、标价和库存提示，具体颜色库存按商品页。",
+    "price": {
+      "amount": 5830,
+      "currency": "JPY",
+      "note": "日本 Yodobashi 展示价"
+    },
+    "screen": "10.1 英寸显示屏",
+    "design": "黑白机身，带人感传感器。",
+    "sharing": "SD/USB 本地介质和遥控器播放照片、视频或音乐。",
+    "insight": "日本低价数码相框的典型产品，能通过存储卡管理使用，更新内容需要接触设备。",
+    "sources": [
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "note": "型号、颜色与本地媒体播放功能。"
+      },
+      {
+        "title": "Yodobashi 日本相框零售目录",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "note": "同型号含税标价与可购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "keian-kdp10-h01",
+    "brand": "恵安 KEIAN",
+    "name": "KDP10-H01 离线数码相框",
+    "model": "KDP10-H01",
+    "market": [
+      "日本"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "Yodobashi 公开目录列型号、标价和库存提示，具体颜色库存按商品页。",
+    "price": {
+      "amount": 7150,
+      "currency": "JPY",
+      "note": "日本 Yodobashi 展示价"
+    },
+    "screen": "10 英寸显示屏",
+    "design": "黑白机身，零售渠道有白色在售。",
+    "sharing": "SD/USB 本地介质和遥控器播放照片、视频或音乐。",
+    "insight": "日本低价数码相框的典型产品，能通过存储卡管理使用，更新内容需要接触设备。",
+    "sources": [
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "note": "型号、颜色与本地媒体播放功能。"
+      },
+      {
+        "title": "Yodobashi 日本相框零售目录",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "note": "同型号含税标价与可购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-s3-pro",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 S3 Pro",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留对应产品规格，当前公开零售库存和价格未核实。",
+    "screen": "65 英寸 3840×2160 LCD，官方标注防眩光",
+    "design": "画框式大幅平板，厚 40 毫米，重约 22 千克。",
+    "sharing": "双频 Wi-Fi、蓝牙与手机无线投屏。",
+    "insight": "大幅、4K、防眩光适合墙面近观艺术图，安装应按电视量级处理。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
+        "note": "对应系列品牌产品或规格。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-s3",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 S3",
+    "model": "65A609 / 65A610",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留产品资料，京东公开商品目录有型号线索，未验证可交付库存与成交价。",
+    "screen": "65 英寸 3840×2160 类纸 LCD，防眩光",
+    "design": "星夜黑等壁挂装饰画造型，官方规格厚 40 毫米。",
+    "sharing": "双频 Wi-Fi、蓝牙，支持手机无线投屏。京东条目列有云端艺术内容。",
+    "insight": "以薄框与类纸表面追求家装观感，购买时可比较 8 GB、32 GB 和售后渠道。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3",
+        "note": "对应系列品牌产品或规格。"
+      },
+      {
+        "title": "京东公开画屏目录",
+        "url": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+        "note": "渠道识别型号、饰面和商品供应线索。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-s2",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 S2",
+    "model": "32A620 / 32A610",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留产品资料，京东公开商品目录有型号线索，未验证可交付库存与成交价。",
+    "screen": "32 英寸 1920×1080 ADSDS LCD",
+    "design": "中幅相框外形，805×500×60.5 毫米，有内置音箱。",
+    "sharing": "官方历史资料支持云画作，并介绍 S2 的语音交互。",
+    "insight": "体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2",
+        "note": "对应系列品牌产品或规格。"
+      },
+      {
+        "title": "京东公开画屏目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "note": "渠道识别型号、饰面和商品供应线索。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-p1",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 P1",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留产品资料，京东公开商品目录有型号线索，未验证可交付库存与成交价。",
+    "screen": "32 英寸类纸显示，京东渠道口径",
+    "design": "公开商品目录列柚木色及原木色。",
+    "sharing": "零售公开标题称电子画屏／相册，具体传图和艺术库方案待核。",
+    "insight": "外观适合画框化显示。因同时进入商显渠道，终端使用的软件和售后需按渠道核对。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryP1",
+        "note": "对应系列品牌产品或规格。"
+      },
+      {
+        "title": "京东公开画屏目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "note": "渠道识别型号、饰面和商品供应线索。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-m1",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 M1",
+    "model": "21A614 / 21A615",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留对应产品规格，当前公开零售库存和价格未核实。",
+    "screen": "21.5 英寸 1920×1080 ADSDS LCD",
+    "design": "约 3.5 千克的画框式外壳，官方列无扬声器。",
+    "sharing": "定位 BOE 画屏产品线，公开规格未确认当前传图服务和账号情况。",
+    "insight": "小于 32 英寸墙面款且不依赖有声内容，适合静态壁画风照片展示。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryM1",
+        "note": "对应系列品牌产品或规格。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-e1",
+    "brand": "京东方 BOE",
+    "name": "BOE 画屏 E1",
+    "model": "21A700",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "BOE 官网保留对应产品规格，当前公开零售库存和价格未核实。",
+    "screen": "21.5 英寸 1920×1080 ADSDS LCD",
+    "design": "画框式外壳约 3.5 千克，内置扬声器。",
+    "sharing": "官方发布产品规格，有 8 GB 本机存储，当前云传图服务待核。",
+    "insight": "按 21A700 硬件识别。官方 E1s 页面也标同型号，选购时应确认销售名称与服务版本。",
+    "sources": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
+        "note": "对应系列品牌产品或规格。"
+      },
+      {
+        "title": "京东方 E1s 官方规格",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1s",
+        "note": "E1s 官方标注同为 21A700，合并型号并保留销售名称线索。"
+      }
+    ]
+  },
+  {
+    "id": "qiyi-art-frame-133",
+    "brand": "栖忆",
+    "name": "13.3 英寸全彩墨水屏艺术相框",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "京东公开目录有同尺寸、不同签约画作套装。品牌规格、库存与成交价未核实。",
+    "screen": "13.3 英寸彩色电子纸",
+    "design": "壁挂相框，公开商品列胡桃木饰面。",
+    "sharing": "商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "insight": "意图通过真实艺术家的授权作品内容销售相框，家庭照片上传的开放性值得另行核实。",
+    "sources": [
+      {
+        "title": "京东栖忆画屏公开商品目录",
+        "url": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+        "note": "对应尺寸和艺术主题的可核商品线索。"
+      }
+    ]
+  },
+  {
+    "id": "qiyi-art-frame-285",
+    "brand": "栖忆",
+    "name": "28.5 英寸全彩墨水屏艺术相框",
+    "market": [
+      "中国大陆"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "京东公开目录有同尺寸、不同签约画作套装。品牌规格、库存与成交价未核实。",
+    "screen": "28.5 英寸彩色电子纸",
+    "design": "大画幅壁挂画框，京东列白框与艺术家套图。",
+    "sharing": "商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "insight": "大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。",
+    "sources": [
+      {
+        "title": "京东栖忆画屏公开商品目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "note": "对应尺寸和艺术主题的可核商品线索。"
+      }
+    ]
+  },
+  {
+    "id": "divoom-times-frame",
+    "brand": "点音 Divoom",
+    "name": "Times Frame 透明智能桌面相框",
+    "model": "Times Frame",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "smart-display",
+    "status": "on_sale",
+    "statusNote": "跨境官网显示独立产品可加入购物车。",
+    "price": {
+      "amount": 199.99,
+      "currency": "USD",
+      "note": "Divoom 美国站 64 GB 标价，券价随活动"
+    },
+    "screen": "10.1 英寸透明 IPS 显示屏",
+    "design": "透明屏带悬浮视觉；可作为桌面照片框、时钟和资讯面板。",
+    "sharing": "Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+    "subscription": "Divoom App 基本图片上传功能为免费。",
+    "insight": "透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。",
+    "sources": [
+      {
+        "title": "Divoom Times Frame 品牌直销",
+        "url": "https://divoom.com/products/times-frame",
+        "note": "透明显示、Wi-Fi、64 GB 和美元定价。"
+      },
+      {
+        "title": "Divoom 官方桌搭产品规格比较",
+        "url": "https://divoom.com/pages/scenario-test",
+        "note": "透明 IPS 屏幕尺寸和用途对比。"
+      }
+    ]
+  },
+  {
+    "id": "inkjoy-nest-7",
+    "brand": "InkJoy",
+    "name": "Nest 7.09 英寸",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
+    "price": {
+      "amount": 149,
+      "currency": "USD",
+      "note": "InkJoy 官网价，Muse 区间来自品牌产品目录"
+    },
+    "screen": "7.09 英寸 1200×1600 彩色电子纸",
+    "design": "小尺寸桌面框，适合桌角或床头。",
+    "sharing": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "insight": "同系列体积最小，较高像素密度利于贴近看。",
+    "sources": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+        "note": "型号系列、选项与标价。"
+      },
+      {
+        "title": "InkJoy 品牌商品目录",
+        "url": "https://www.inkjoyframe.com/collections/all",
+        "note": "核对在列尺寸系列及美元价。"
+      },
+      {
+        "title": "InkJoy 官方硬件规格",
+        "url": "https://docs.inkjoyframe.com/guide/specs/hardware",
+        "note": "尺寸、像素、双色无线频段、存储和供电。"
+      }
+    ]
+  },
+  {
+    "id": "inkjoy-muse-10",
+    "brand": "InkJoy",
+    "name": "Muse 10 英寸",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
+    "price": {
+      "amount": 379,
+      "currency": "USD",
+      "note": "InkJoy 官网价，Muse 区间来自品牌产品目录"
+    },
+    "screen": "10 英寸 1200×1600 彩色电子纸",
+    "design": "中小尺寸装饰框，可换边框。",
+    "sharing": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "insight": "与 13.3 英寸同像素和不同画幅，10 英寸更顺手近观。",
+    "sources": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "note": "型号系列、选项与标价。"
+      },
+      {
+        "title": "InkJoy 品牌商品目录",
+        "url": "https://www.inkjoyframe.com/collections/all",
+        "note": "核对在列尺寸系列及美元价。"
+      },
+      {
+        "title": "InkJoy 官方硬件规格",
+        "url": "https://docs.inkjoyframe.com/guide/specs/hardware",
+        "note": "尺寸、像素、双色无线频段、存储和供电。"
+      }
+    ]
+  },
+  {
+    "id": "inkjoy-muse-133",
+    "brand": "InkJoy",
+    "name": "Muse 13.3 英寸",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
+    "price": {
+      "amount": 469,
+      "currency": "USD",
+      "note": "InkJoy 官网价，Muse 区间来自品牌产品目录"
+    },
+    "screen": "13.3 英寸 1200×1600 彩色电子纸",
+    "design": "家居摆画和挂装形态，可换边框。",
+    "sharing": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "insight": "适合静态家庭照和艺术图，像素密度低于 10 英寸版。",
+    "sources": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "note": "型号系列、选项与标价。"
+      },
+      {
+        "title": "InkJoy 品牌商品目录",
+        "url": "https://www.inkjoyframe.com/collections/all",
+        "note": "核对在列尺寸系列及美元价。"
+      },
+      {
+        "title": "InkJoy 官方硬件规格",
+        "url": "https://docs.inkjoyframe.com/guide/specs/hardware",
+        "note": "尺寸、像素、双色无线频段、存储和供电。"
+      }
+    ]
+  },
+  {
+    "id": "inkjoy-gallery-285",
+    "brand": "InkJoy",
+    "name": "Gallery 28.5 英寸",
+    "market": [
+      "跨境官网"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
+    "price": {
+      "amount": 1999,
+      "currency": "USD",
+      "note": "InkJoy 官网价，Muse 区间来自品牌产品目录"
+    },
+    "screen": "28.5 英寸 2160×3060 彩色电子纸",
+    "design": "大幅壁挂艺术展示框。",
+    "sharing": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "insight": "主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。",
+    "sources": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+        "note": "型号系列、选项与标价。"
+      },
+      {
+        "title": "InkJoy 品牌商品目录",
+        "url": "https://www.inkjoyframe.com/collections/all",
+        "note": "核对在列尺寸系列及美元价。"
+      },
+      {
+        "title": "InkJoy 官方硬件规格",
+        "url": "https://docs.inkjoyframe.com/guide/specs/hardware",
+        "note": "尺寸、像素、双色无线频段、存储和供电。"
+      }
+    ]
+  },
+  {
+    "id": "disign-smartwiz-art",
+    "brand": "DISIGN",
+    "name": "SmartWiz+ art 电子纸相框",
+    "model": "SA073-ES3-B1",
+    "market": [
+      "美国",
+      "英国",
+      "德国"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "日本厂商页面称于美、英、德 Amazon 上架，未在当前公开页面核实零售库存。",
+    "screen": "7.3 英寸 800×480 E Ink Spectra 6",
+    "design": "可改变支架位置作横竖摆放，USB-C 供电。",
+    "sharing": "EPD art App 通过 Wi-Fi 发送图像，并可将照片转换成水彩或波普效果。",
+    "insight": "集成 Thread 边界路由器；照片框和家庭网络设备两种用途在这里合并。",
+    "sources": [
+      {
+        "title": "DISIGN SmartWiz+ art 官方产品",
+        "url": "https://www.disign-store.com/en/smartwiz-art/",
+        "note": "厂商规格、主要功能和公开上架国家。"
+      },
+      {
+        "title": "DISIGN SmartWiz+ art 官方手册",
+        "url": "https://www.disign-store.com/en/wp-content/uploads/2025/09/English_SA073-ES3-B1-user-manual_B6_R5.pdf",
+        "note": "SKU、供电、支架、屏幕和 App 安装。"
+      }
+    ]
+  },
+  {
+    "id": "acronet-edk-11t",
+    "brand": "ACRONET",
+    "name": "EDK-11T 数码相框",
+    "model": "EDK-11T",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "韩国公开零售或品牌经营页面可找到购买入口。",
+    "price": {
+      "amount": 80000,
+      "currency": "KRW",
+      "note": "Compuzone 标价，券后 76000 韩元。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "深色桌面框，附扬声器。",
+    "sharing": "Frameo App 或使用 USB-C/microSD 本地输入。内置 16 GB。",
+    "insight": "同时提供手机远传和不联网导入，用户可以自行决定使用方式。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.youtube.com/watch?v=eow3NGQz7ag",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "jejememe-jmf-10a1",
+    "brand": "쑥쑥찰칵",
+    "name": "쑥쑥찰칵 自动同步数码相框",
+    "model": "JMF-10A1",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "韩国公开零售或品牌经营页面可找到购买入口。",
+    "price": {
+      "amount": 159000,
+      "currency": "KRW",
+      "note": "品牌合作商店标价。"
+    },
+    "screen": "10.1 英寸显示屏",
+    "design": "带桌面支架的家庭照片框。",
+    "sharing": "连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+    "insight": "为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.jejememe.com/kr/faq",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "wibaily-frame",
+    "brand": "위베일리 Wibaily",
+    "name": "Wibaily 家庭云相框",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 147000,
+      "currency": "KRW",
+      "note": "Coupang 公开列表抓取价，当前价格与库存待确认。"
+    },
+    "screen": "10 英寸桌面显示屏，准确像素待核",
+    "design": "家庭相册形态的桌面相框。",
+    "sharing": "围绕品牌自有育儿和家庭照片共享 App。",
+    "insight": "邀约全家共享育儿照片的流程是其主要价值，需要核对硬件与订阅套餐。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://wibaily.com/ko/home",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "premio-ym-df1003",
+    "brand": "프레미오 Premio",
+    "name": "10 英寸 Wi-Fi 智能相框",
+    "model": "YM-DF1003",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 114400,
+      "currency": "KRW",
+      "note": "Coupang 商品公开抓取价，当前库存与售价待核。"
+    },
+    "screen": "10 英寸显示屏",
+    "design": "白色桌面相框。",
+    "sharing": "零售商品标题称 Wi-Fi 智能相册，APP 对应型号待核。",
+    "insight": "较常见的韩国本地送礼价位，其他 Premio 10 英寸 Frameo SKU 需按型号区别。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297",
+        "note": "可核型号、销售渠道或产品资料。"
+      }
+    ]
+  },
+  {
+    "id": "premio-ym-df1501",
+    "brand": "프레미오 Premio",
+    "name": "15.6 英寸大屏 Wi-Fi 智能相框",
+    "model": "YM-DF1501",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 199000,
+      "currency": "KRW",
+      "note": "Coupang 可识别型号的公开目录抓取价，当前库存与售价待核。"
+    },
+    "screen": "15.6 英寸显示屏",
+    "design": "黑色大幅外框。",
+    "sharing": "Wi-Fi 智能相册，准确 App 和本地入口需按款确认。",
+    "insight": "该品牌已知大尺寸型号更适合客厅大幅播放，比同品牌小款的空间要求更高。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95",
+        "note": "可核型号、销售渠道或产品资料。"
+      }
+    ]
+  },
+  {
+    "id": "camel-cpf1010ips",
+    "brand": "Camel 카멜",
+    "name": "CPF1010IPS 触控云相框",
+    "model": "CPF1010IPS",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 110420,
+      "currency": "KRW",
+      "note": "Coupang 列表抓取价，当前库存与售价待核。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "黑白桌面框，支持自动转向。",
+    "sharing": "通过 Wi-Fi 更新，支持照片视频轮播和音频播放。",
+    "insight": "同品牌离线 PF 系列基础上增加 Wi-Fi 与触屏，适合远程维护家庭内容。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000596483037",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.coupang.com/np/search?q=%EC%95%A1%EC%9E%90%EC%B9%B4%EB%A9%94%EB%9D%BC",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "camel-cpf1320ips",
+    "brand": "Camel 카멜",
+    "name": "CPF1320IPS 云相框",
+    "model": "CPF1320IPS",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 189050,
+      "currency": "KRW",
+      "note": "Coupang 商品公开抓取价，当前库存与售价待核。"
+    },
+    "screen": "13.3 英寸 1920×1080 IPS 触摸屏",
+    "design": "黑色 16:9 桌面相框，带感光传感器。",
+    "sharing": "专属 App 经 Wi-Fi 更新，可添加最多 30 位用户。提供 USB/microSD 等本地输入。",
+    "insight": "更大幅面并支持多位家庭成员上传，适合跨代共同维护照片。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.coupang.com/vp/products/8225057929",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://prod.danawa.com/info/?pcode=64298315",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "camel-cec1010w",
+    "brand": "Camel 카멜",
+    "name": "CEC1010W 智能日历电子相框",
+    "model": "CEC1010W",
+    "market": [
+      "韩国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
+    "price": {
+      "amount": 169000,
+      "currency": "KRW",
+      "note": "Coupang 列表抓取价，当前库存与售价待核。"
+    },
+    "screen": "屏幕准确分辨率待核",
+    "design": "白色桌面相框。",
+    "sharing": "零售商列云端远程传输与日历自动同步。",
+    "insight": "适合希望把日程与家庭照片放在同一屏幕查看的用户。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C",
+        "note": "可核型号、销售渠道或产品资料。"
+      }
+    ]
+  },
+  {
+    "id": "camel-pf8050ips",
+    "brand": "Camel 카멜",
+    "name": "PF8050IPS 8 英寸数字相框",
+    "model": "PF8050IPS",
+    "market": [
+      "韩国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "韩国公开零售或品牌经营页面可找到购买入口。",
+    "price": {
+      "amount": 65000,
+      "currency": "KRW",
+      "note": "Camel 品牌公开目录价，Auction 有在售报价。"
+    },
+    "screen": "8 英寸 IPS 屏",
+    "design": "小尺寸黑白桌面硬件，配遥控器。",
+    "sharing": "采用本地媒体播放；产品目录区分于 Camel 云相框。",
+    "insight": "体积小且购置价格较低，内容更新需现场操作。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://m.auction.co.kr/n/list?category=01921400&f=b%3A28479&s=7&t=p&v=g",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "camel-pf1040ips",
+    "brand": "Camel 카멜",
+    "name": "PF1040IPS 10 英寸数字相框",
+    "model": "PF1040IPS",
+    "market": [
+      "韩国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "韩国公开零售或品牌经营页面可找到购买入口。",
+    "price": {
+      "amount": 120630,
+      "currency": "KRW",
+      "note": "11st 公开官方店折扣展示价。"
+    },
+    "screen": "10 英寸 1280×800 IPS 屏",
+    "design": "桌面框也可作迷你显示器，附遥控。",
+    "sharing": "USB、SD 或 MMC 本地播放照片、视频与音频。",
+    "insight": "适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://search.11st.co.kr/MW/search?_=1767916800276&allFilterShowYN=Y&benefits=ACME_DEAL&rising=Y&scrollForce=Y&searchKeyword=%25EB%2594%2594%25EC%25A7%2580%25ED%2584%25B8%25EC%2595%25A1%25EC%259E%2590&tabId=AMAZON",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  },
+  {
+    "id": "camel-pf1530ips",
+    "brand": "Camel 카멜",
+    "name": "PF1530IPS 15.6 英寸数字相框",
+    "model": "PF1530IPS",
+    "market": [
+      "韩国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "韩国公开零售或品牌经营页面可找到购买入口。",
+    "price": {
+      "amount": 203150,
+      "currency": "KRW",
+      "note": "Gmarket Camel 官方销售页面当前展示价。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 屏",
+    "design": "黑色大幅外观，可用作辅助显示器。",
+    "sharing": "本地 SD/USB 播放，有 HDMI 输入和遥控器。",
+    "insight": "在韩国离线产品中可兼做广告播放或小型屏幕，适合固定设备长期显示。",
+    "sources": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3043625248",
+        "note": "可核型号、销售渠道或产品资料。"
+      },
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.youtube.com/watch?v=ryW731QMExk",
+        "note": "核对产品细节或原始报价。"
+      }
+    ]
+  }
+]

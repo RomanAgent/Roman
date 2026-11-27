@@ -1,0 +1,91 @@
+{
+  "id": "sonicgrace-sdpf10s",
+  "brand": "Sonicgrace",
+  "name": "10.1″ Digital Photo Frame",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "SDPF10S",
+    "screen": "10.1 英寸 1024 × 600 LCD。",
+    "design": "遥控器和桌架，支持壁挂。",
+    "sharing": "以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+    "subscription": "无订阅。",
+    "insight": "给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。",
+    "priceAmount": 49.99,
+    "currency": "USD"
+  },
+  "tagline": "给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。",
+  "officialUrl": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+  "status": "on_sale",
+  "statusEvidence": "美国商品页显示购买入口，实际库存以结账时为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 49.99",
+    "note": "2026-11-27 品牌美国网店显示价，原价 69.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "SDPF10S",
+    "10.1 英寸 1024 × 600 LCD。",
+    "遥控器和桌架，支持壁挂。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1024 × 600 LCD。 以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1024 × 600 LCD。 内容路径为以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+    "aesthetics": "外观与摆放。遥控器和桌架，支持壁挂。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国商品页显示购买入口，实际库存以结账时为准。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1024 × 600 LCD。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "遥控器和桌架，支持壁挂。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sonicgrace SDPF10S 美国官方商品页",
+      "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+      "note": "品牌官网列型号、本地接口、分辨率与价格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

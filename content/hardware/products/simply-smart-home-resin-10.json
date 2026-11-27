@@ -1,0 +1,96 @@
+{
+  "id": "simply-smart-home-resin-10",
+  "brand": "Simply Smart Home",
+  "name": "PhotoShare Resin 10″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10 英寸触屏，带环境光与方向传感器。",
+    "design": "树脂外框，云白或亮黑饰面，附桌面支架。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。"
+  },
+  "tagline": "树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。",
+  "officialUrl": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+  "status": "needs_check",
+  "statusEvidence": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。"
+  },
+  "highlights": [
+    "联网相框",
+    "10 英寸触屏，带环境光与方向传感器。",
+    "树脂外框，云白或亮黑饰面，附桌面支架。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10 英寸触屏，带环境光与方向传感器。 PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸触屏，带环境光与方向传感器。 内容路径为PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+    "aesthetics": "外观与摆放。树脂外框，云白或亮黑饰面，附桌面支架。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸触屏，带环境光与方向传感器。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "树脂外框，云白或亮黑饰面，附桌面支架。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simply Smart Home PhotoShare Resin 10″ 官方商品页",
+      "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+      "note": "实际机型、饰面、分享办法和销售入口。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Simply Smart Home 官方 PhotoShare 产品目录",
+      "url": "https://www.mysimplysmarthome.com/product-category/photoshare-frames/simply-smart-home/",
+      "note": "品牌在售和缺货标识。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

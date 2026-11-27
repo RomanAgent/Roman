@@ -1,0 +1,100 @@
+{
+  "id": "divoom-times-frame",
+  "brand": "点音 Divoom",
+  "name": "Times Frame 透明智能桌面相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "smart-display",
+    "model": "Times Frame",
+    "screen": "10.1 英寸透明 IPS 显示屏",
+    "design": "透明屏带悬浮视觉；可作为桌面照片框、时钟和资讯面板。",
+    "sharing": "Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+    "subscription": "Divoom App 基本图片上传功能为免费。",
+    "insight": "透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。",
+    "priceAmount": 199.99,
+    "currency": "USD"
+  },
+  "tagline": "透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。",
+  "officialUrl": "https://divoom.com/products/times-frame",
+  "status": "on_sale",
+  "statusEvidence": "跨境官网显示独立产品可加入购物车。",
+  "regions": [
+    "跨境官网"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 199.99",
+    "note": "Divoom 美国站 64 GB 标价，券价随活动"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。"
+  },
+  "highlights": [
+    "带相框模式的智能屏",
+    "Times Frame",
+    "10.1 英寸透明 IPS 显示屏",
+    "透明屏带悬浮视觉；可作为桌面照片框、时钟和资讯面板。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是为已经需要家庭中控、音箱或日历的用户复用一块屏幕。本型号的取舍是透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。",
+    "userProfile": "潜在用户包括使用家庭语音助手或共享日历，也会浏览家庭相册的用户。实际适配度取决于以下内容入口及维护方式。Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+    "competition": "可与专用联网相框、闲置平板、其他同生态家庭助手比较。主要差异可从显示规格与内容入口观察。10.1 英寸透明 IPS 显示屏 Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+    "supplyChain": "按功能推断涉及显示、音频与网络模组；摄像头和隐私开关按型号确定。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸透明 IPS 显示屏 内容路径为Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+    "aesthetics": "外观与摆放。透明屏带悬浮视觉；可作为桌面照片框、时钟和资讯面板。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，跨境官网显示独立产品可加入购物车。 使用上可优先核验以下事项。检查照片模式持续时间、通知和广告插入、账号授权以及地区服务范围。",
+    "opportunity": "差异化判断。透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。 可用以下方式验证。连续观察一周空闲屏幕，记录照片展示占比和非照片内容出现频率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照专用联网相框、闲置平板、其他同生态家庭助手。 透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸透明 IPS 显示屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Divoom App 经 Wi-Fi 上传照片及短视频，官方美国站列 64 GB、多人发送与自定义表盘。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "透明屏带悬浮视觉；可作为桌面照片框、时钟和资讯面板。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Divoom Times Frame 品牌直销",
+      "url": "https://divoom.com/products/times-frame",
+      "note": "透明显示、Wi-Fi、64 GB 和美元定价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Divoom 官方桌搭产品规格比较",
+      "url": "https://divoom.com/pages/scenario-test",
+      "note": "透明 IPS 屏幕尺寸和用途对比。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

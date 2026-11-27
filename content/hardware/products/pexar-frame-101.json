@@ -1,0 +1,118 @@
+{
+  "id": "pexar-frame-101",
+  "brand": "Pexar",
+  "name": "Frame 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "PX101",
+    "screen": "10.1 英寸 1280 × 800 防眩光触屏。",
+    "design": "传统边框，桌面、置物架或床头摆放。",
+    "sharing": "Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。",
+    "priceAmount": 149.99,
+    "currency": "USD"
+  },
+  "tagline": "经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。",
+  "officialUrl": "https://pexar.com/products/10-1-digital-picture-frame",
+  "status": "needs_check",
+  "statusEvidence": "Pexar 美国商品目录列价，但未在型号商品页确认直购库存。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 149.99",
+    "note": "2026-11-27 Pexar 美国官网商城显示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。"
+  },
+  "highlights": [
+    "联网相框",
+    "PX101",
+    "10.1 英寸 1280 × 800 防眩光触屏。",
+    "传统边框，桌面、置物架或床头摆放。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1280 × 800 防眩光触屏。 Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1280 × 800 防眩光触屏。 内容路径为Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+    "aesthetics": "外观与摆放。传统边框，桌面、置物架或床头摆放。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Pexar 美国商品目录列价，但未在型号商品页确认直购库存。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1280 × 800 防眩光触屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "传统边框，桌面、置物架或床头摆放。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pexar Frame 10.1″ 官方商品页",
+      "url": "https://pexar.com/products/10-1-digital-picture-frame",
+      "note": "美国产品及参数。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Pexar 美国官方相框商城",
+      "url": "https://pexar.com/collections/shop-frames",
+      "note": "同系列美国售价与销售入口。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Lexar 官方 PX101 规格资料",
+      "url": "https://resources.lexar.com/download/2252/documents/14351/pexar-product-sheet-10-1-inch-digital-picture-frame-px101-20250604.pdf",
+      "note": "确认型号、自动旋转及其他规格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Frameo 官方免费与订阅功能",
+      "url": "https://www.frameo.com/subscriptions/",
+      "note": "免费分享及付费增强功能区别。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

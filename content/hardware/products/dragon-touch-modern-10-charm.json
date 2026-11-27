@@ -1,0 +1,101 @@
+{
+  "id": "dragon-touch-modern-10-charm",
+  "brand": "Dragon Touch",
+  "name": "Modern 10 Charm 10.1″ 16GB",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "Modern 10 Charm",
+    "screen": "10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。",
+    "design": "黑色外框，附支架，横竖摆放自动旋转。",
+    "sharing": "VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+    "subscription": "VPhoto App 免费。",
+    "insight": "适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。",
+    "priceAmount": 69.99,
+    "currency": "USD"
+  },
+  "tagline": "适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。",
+  "officialUrl": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+  "status": "on_sale",
+  "statusEvidence": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 69.99",
+    "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 79.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。"
+  },
+  "highlights": [
+    "联网相框",
+    "Modern 10 Charm",
+    "10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。",
+    "黑色外框，附支架，横竖摆放自动旋转。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。 VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。 内容路径为VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+    "aesthetics": "外观与摆放。黑色外框，附支架，横竖摆放自动旋转。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色外框，附支架，横竖摆放自动旋转。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dragon Touch Modern 10 Charm 10.1″ 16GB 美国官方商品页",
+      "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+      "note": "购买状态、报价、机身与官方配置。",
+      "kind": "product-source",
+      "imageUrl": "https://dragontouch.com/cdn/shop/files/Modern10Charm-00.jpg?v=1777519656&width=2000",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Dragon Touch 官方机型与 App 支持",
+      "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+      "note": "型号与配套 App，注意同名机型有不同版本。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

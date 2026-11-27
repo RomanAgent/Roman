@@ -1,0 +1,2843 @@
+[
+  {
+    "id": "rollei-100",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 100",
+    "model": "100",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 63.95,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "黑／白框，桌放或壁挂，横竖可用",
+    "sharing": "Frameo 传照片和短视频，支持 microSD 和 USB-C",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "低价促销款已经包含触控和离线导入，适合做入门功能基准。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 100 官网",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-103",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 103",
+    "model": "103",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。",
+    "price": {
+      "amount": 69.99,
+      "currency": "EUR",
+      "note": "德国官网页面标示价，当前库存待核。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "黑色或橡木色外框",
+    "sharing": "Frameo 传图，支持存储卡、U 盘或电脑导入，16 GB",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "把木纹版本与同分辨率塑料边框放在一起，可辨别外观溢价。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 103 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-103",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-105",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 105",
+    "model": "105",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 177,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "约 10 英寸 IPS 触屏，1920×1200",
+    "design": "棕、黑木纹款，可桌放或壁挂",
+    "sharing": "Frameo 传照片和短视频，microSD、USB-C",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "在约 10 英寸体积中提高分辨率，近距离看人物与文字更有优势。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 105 官网",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-105",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-107",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 107",
+    "model": "107",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 153,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "桌面式相框，支持横竖摆放",
+    "sharing": "Frameo 传照片和短视频，16 GB",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "规格落在主流 10 英寸档，价格需要结合边框做工与渠道促销比较。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 107 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-107-30520",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-108",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 108",
+    "model": "108",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "德国官网集合页标为售罄，单品页抓取结果曾显示仅剩一件，实时库存待核。",
+    "price": {
+      "amount": 177,
+      "currency": "EUR",
+      "note": "德国官网页面标示价，当前库存待核。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "木质边框，横竖可用",
+    "sharing": "Frameo 传照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同平台机型里用木边框提高装饰属性，德国官网不同页面库存标记有差异。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 108 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-109",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 109",
+    "model": "109",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 99.99,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "透明亚克力框",
+    "sharing": "Frameo 传照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "透明亚克力适合现代桌面，和主流木纹、塑料形态形成直观对照。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 109 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-109-30524",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-110",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 110",
+    "model": "110",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 99.99,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "桌面／壁挂相框",
+    "sharing": "Frameo 传照片和短视频，提供 USB-C，内置时钟、天气和日历",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "照片之外还能充当桌面信息屏，主要价值在复用摆放空间。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 110 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-frameo-110",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-1010",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 1010",
+    "model": "1010",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 153,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "桌面式相框，横竖可用",
+    "sharing": "Frameo 传照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "与 107 属同尺寸平台，比较时应进一步核对边框与接口。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 1010 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-frameo-modell-1010",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-151",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 151",
+    "model": "151",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。",
+    "price": {
+      "amount": 199,
+      "currency": "EUR",
+      "note": "德国官网页面标示价，当前库存待核。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "大幅相框，支持画面旋转",
+    "sharing": "Frameo 传照片和短视频，32 GB",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "比 10 英寸更适合远看，但同尺寸替代品多，官网缺货时需核对渠道。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 151 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-151-30526",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-152",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 152",
+    "model": "152",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。",
+    "price": {
+      "amount": 143.95,
+      "currency": "EUR",
+      "note": "德国官网页面标示价，当前库存待核。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "大幅相框",
+    "sharing": "Frameo 传照片和短视频，提供 USB-C",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "可用来比较 15.6 英寸 USB-C 版本，官网缺货时需按渠道核对。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 152 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-fameo-modell-152-50016",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "rollei-212",
+    "brand": "Rollei",
+    "name": "Smart Frame WiFi 212",
+    "model": "212",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 272.95,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "21.5 英寸 1920×1080 IPS 触屏",
+    "design": "木饰面大幅相框",
+    "sharing": "Frameo 传照片和短视频，32 GB，支持定时休眠",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "适合更远的客厅观看距离，较大面板对安装位置和电源走线更挑剔。",
+    "sources": [
+      {
+        "title": "Rollei Smart Frame WiFi 212 官网",
+        "url": "https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-1011",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 1011 WiFi mobil",
+    "model": "DigiFrame 1011 WiFi mobil",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 89.9,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "白／黑机身，内置电池，厂商称照片播放最长约 3 小时",
+    "sharing": "Frameo；16 GB、USB-C、microSD，支持重力旋转",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "短时无线展示方便挪动，标称约 3 小时的播放时间适合临时摆放。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1011 WiFi mobil 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/785-braun-digiframe-1011-wifi-mobil-weiss.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-1020",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 1020 WiFi Acryl",
+    "model": "DigiFrame 1020 WiFi Acryl",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 107,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "白色机身，透明亚克力外框",
+    "sharing": "Frameo，16 GB，官方列 USB 2.0 和自动旋转",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "用透明框改变视觉重量，适合拿来比较面板相同的薄边框款。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1020 WiFi Acryl 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/783-braun-digiframe-1020-wifi-acryl-weiss.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-10b-10w",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 10B / 10W WiFi",
+    "model": "DigiFrame 10B / 10W WiFi",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 89.9,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑白机身和灰、山毛榉色、白色可换框，支持壁挂",
+    "sharing": "Frameo；32 GB、USB、microSD；播放短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "官方确认 10B 与 10W 仅机身颜色不同，六种机身／边框组合归为一个硬件条目。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 10B / 10W WiFi 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/745-braun-digiframe-10b-wifi-grau.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-1019",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 1019 WiFi",
+    "model": "DigiFrame 1019 WiFi",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 75.9,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "薄框设计，黑／白，重力感应横竖切换",
+    "sharing": "Frameo；16 GB，可接收照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "是该品牌的基础联网规格，能与同体积的 10X 做屏幕升级对比。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1019 WiFi 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/518-braun-digiframe-1019-wifi-weiss.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-10x",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 10X WiFi",
+    "model": "DigiFrame 10X WiFi",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 119.01,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "10.1 英寸 1920×1200 IPS 触屏",
+    "design": "薄框设计，重力感应横竖切换",
+    "sharing": "Frameo；16 GB，接收照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "像素密度高于同门 1019，价差主要体现为近看细节。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 10X WiFi 官网",
+        "url": "https://braun-germany.de/de/digiframes-wifi/503-braun-digiframe-10x-wifi.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "braun-1518",
+    "brand": "BRAUN Photo Technik",
+    "name": "DigiFrame 1518 WiFi",
+    "model": "DigiFrame 1518 WiFi",
+    "market": [
+      "德国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "德国品牌官网商品页可售或可加入购物车。",
+    "price": {
+      "amount": 179,
+      "currency": "EUR",
+      "note": "德国官网标示的商品价，促销或库存会变动。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "薄框设计，重力感应横竖切换",
+    "sharing": "Frameo；8 GB，接收照片和短视频",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "屏幕升级至 15.6 英寸，8 GB 储存仍适合以相片轮播为主。",
+    "sources": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1518 WiFi 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html",
+        "note": "核对型号、规格、外观及德国官网价格和库存。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-725b",
+    "brand": "Denver",
+    "name": "PFF-725B",
+    "model": "PFF-725B",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "7 英寸 1024×600 IPS 触屏",
+    "design": "黑色小型相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。8 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "7 英寸适合床头等短观看距离，8 GB 更适合以静态相片为主。",
+    "sources": [
+      {
+        "title": "Denver PFF-725B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/7/denver-pff-725b-black-id4856",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-3260",
+    "brand": "Denver",
+    "name": "PFF-3260",
+    "model": "PFF-3260",
+    "market": [
+      "欧洲",
+      "德国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "欧洲品牌资料可核实，所列零售商显示可下单。",
+    "price": {
+      "amount": 398.99,
+      "currency": "EUR",
+      "note": "Coolblue 德国页面标价，价格随促销和库存变动。"
+    },
+    "screen": "31.5 英寸 1920×1080 IPS 触屏",
+    "design": "黑色大幅相框，VESA 100 壁挂",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可设轮播和休眠。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "近似小电视的幅面适合远观看，固定壁挂前需要安排电源。",
+    "sources": [
+      {
+        "title": "Denver PFF-3260 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14543%2FPFF-3260+%281%29.png&width=1280"
+      },
+      {
+        "title": "Coolblue 德国 PFF-3260",
+        "url": "https://www.coolblue.de/en/product/960799/denver-pff-3260.html",
+        "note": "核对含税零售价及该市场发货提示。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-3263lw",
+    "brand": "Denver",
+    "name": "PFF-3263LW",
+    "model": "PFF-3263LW",
+    "market": [
+      "欧洲",
+      "芬兰"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "欧洲品牌资料可核实，所列零售商显示可下单。",
+    "price": {
+      "amount": 448.99,
+      "currency": "EUR",
+      "note": "Verkkokauppa.com 芬兰页面标价，价格随促销和库存变动。"
+    },
+    "screen": "31.5 英寸 1920×1080 IPS 触屏",
+    "design": "浅木饰面大幅相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。",
+    "sources": [
+      {
+        "title": "Denver PFF-3263LW 官方用户手册",
+        "url": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf",
+        "note": "核对完整型号和联网使用。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14544%2FPFF-3263LW+%281%29.jpg&width=1280"
+      },
+      {
+        "title": "Verkkokauppa.com 芬兰 PFF-3263LW",
+        "url": "https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood",
+        "note": "核对含税零售价及该市场发货提示。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1970",
+    "brand": "Denver",
+    "name": "PFF-1970",
+    "model": "PFF-1970",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "19 英寸 1280×960 IPS 触屏，4:3",
+    "design": "大幅边框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。",
+    "sources": [
+      {
+        "title": "Denver PFF-1970 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/19/denver-pff-1970-id4812",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14545%2FDENVER+PFF-1970+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1503mk3",
+    "brand": "Denver",
+    "name": "PFF-1503MK3",
+    "model": "PFF-1503BMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "黑／白框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB，USB-A、USB-C、SD 和 microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同为 15.6 英寸，保留双 USB 和存储卡入口，便于混合使用旧相册。",
+    "sources": [
+      {
+        "title": "Denver PFF-1503BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1503bmk3-black-id4700",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14527%2FDENVER+PFF-1503BMK3+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1012mk3",
+    "brand": "Denver",
+    "name": "PFF-1012MK3",
+    "model": "PFF-1012BMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-A、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "多种本地接口适合整批旧照片导入，也可以分给亲友远程更新。",
+    "sources": [
+      {
+        "title": "Denver PFF-1012BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14493%2FPFF-1012BMK3+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-2160",
+    "brand": "Denver",
+    "name": "PFF-2160",
+    "model": "PFF-2160",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "21.5 英寸 1920×1080 IPS 触屏",
+    "design": "大幅边框，随附壁挂支架",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、双频 Wi-Fi、USB-A、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "随附支架减少了采购安装配件的摩擦，双频联网便于匹配家庭路由器。",
+    "sources": [
+      {
+        "title": "Denver PFF-2160 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2160-id4748",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1504",
+    "brand": "Denver",
+    "name": "PFF-1504",
+    "model": "PFF-1504B",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "黑／白框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-A、USB-C、SD 和 microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "与 1503 MK3 相比，存储翻倍适合积累更多视频。",
+    "sources": [
+      {
+        "title": "Denver PFF-1504B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14529%2FPFF-1504B-70+%281%29.png&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-2162lw",
+    "brand": "Denver",
+    "name": "PFF-2162LW",
+    "model": "PFF-2162LW",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "21.5 英寸 1920×1080 IPS 触屏",
+    "design": "浅木饰面大幅相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、双频 Wi-Fi。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "浅木版本更容易融入家具场景，适合和同系列黑框比陈设效果。",
+    "sources": [
+      {
+        "title": "Denver PFF-2162LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1015mk2",
+    "brand": "Denver",
+    "name": "PFF-1015MK2",
+    "model": "PFF-1015BMK2",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD，支持相册、时钟与天气。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "主流 10 英寸规格的参照款，可把时钟和相册的交互质量作为评估重点。",
+    "sources": [
+      {
+        "title": "Denver PFF-1015BMK2 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1015wmk2-white-id4731",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14488%2FPFF-1015BMK2+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-2162lwmk2",
+    "brand": "Denver",
+    "name": "PFF-2162LWMK2",
+    "model": "PFF-2162LWMK2",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "21.5 英寸 1920×1080 IPS 触屏",
+    "design": "浅木框，随附壁挂件",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、双频 Wi-Fi、USB-A、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "大幅幕面和木框面向客厅使用，和前代对照时需按完整 SKU 核对接口。",
+    "sources": [
+      {
+        "title": "Denver PFF-2162LWMK2 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1505lw",
+    "brand": "Denver",
+    "name": "PFF-1505LW",
+    "model": "PFF-1505LW",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "浅木框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-A、USB-C、SD 和 microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "32 GB 木框版兼顾装饰外观与多种旧介质导入。",
+    "sources": [
+      {
+        "title": "Denver PFF-1505LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14532%2FPFF-1505LW-90+%281%29.png&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1018",
+    "brand": "Denver",
+    "name": "PFF-1018",
+    "model": "PFF-1018",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "随附木纹、黑、白三种可拆边框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "在同一底机测试装饰风格，改色无需更换相框设备。",
+    "sources": [
+      {
+        "title": "Denver PFF-1018 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1018-id4744",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14506%2FPFF-1018+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1021mk3",
+    "brand": "Denver",
+    "name": "PFF-1021MK3",
+    "model": "PFF-1021WMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。Frameo 无线接收内容。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "适合与品牌的多款 10.1 英寸产品比较外框和渠道价。",
+    "sources": [
+      {
+        "title": "Denver PFF-1021WMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1515b",
+    "brand": "Denver",
+    "name": "PFF-1515B",
+    "model": "PFF-1515B",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "黑框，壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "黑框 15.6 英寸入门规格，存储扩展对使用视频轮播更有价值。",
+    "sources": [
+      {
+        "title": "Denver PFF-1515B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14520%2FDENVER+PFF-1515B+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1516",
+    "brand": "Denver",
+    "name": "PFF-1516",
+    "model": "PFF-1516",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "15.6 英寸一体式相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "用可扩展存储补足 16 GB，适合和同尺寸不同边框型号比价。",
+    "sources": [
+      {
+        "title": "Denver PFF-1516 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1516-id5116",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14526%2FDENVER+PFF-1516+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1519",
+    "brand": "Denver",
+    "name": "PFF-1519",
+    "model": "PFF-1519",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "大幅相框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD（官网标注最高 32 GB）、内置扬声器。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "较低的外置存储上限对长视频较敏感，主要适合显示照片。",
+    "sources": [
+      {
+        "title": "Denver PFF-1519 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1519-id5133",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-25816%2FPFF-1519+%281%29.png&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1543",
+    "brand": "Denver",
+    "name": "PFF-1543",
+    "model": "PFF-1543LW",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "浅／深木框，支持 VESA 75×75",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "标准 VESA 尺寸有利于更换壁挂件，需同时核对墙面插座位置。",
+    "sources": [
+      {
+        "title": "Denver PFF-1543LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1543lw-light-wood-id4698",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14525%2FDENVER+PFF-1543LW+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1023",
+    "brand": "Denver",
+    "name": "PFF-1023",
+    "model": "PFF-1023BU",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "蓝／粉彩色边框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD，可设置休眠。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "少见的亮彩边框适合儿童房或按颜色搭配，但软件和同类 Frameo 一致。",
+    "sources": [
+      {
+        "title": "Denver PFF-1023BU 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1024mk3",
+    "brand": "Denver",
+    "name": "PFF-1024MK3",
+    "model": "PFF-1024BMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白相框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD，内置扬声器。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "主流 16 GB 平台的一个边框形态选择，横向比较应关注到手价。",
+    "sources": [
+      {
+        "title": "Denver PFF-1024BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024bmk3-black-id4738",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14497%2FPFF-1024BMK3+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1026",
+    "brand": "Denver",
+    "name": "PFF-1026",
+    "model": "PFF-1026B",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／灰框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "中性色调与常见木纹区分，面板指标与该品牌其他主流 10.1 英寸型号接近。",
+    "sources": [
+      {
+        "title": "Denver PFF-1026B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1034",
+    "brand": "Denver",
+    "name": "PFF-1034",
+    "model": "PFF-1034",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "随附三款可拆框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同属可换框组合，壁挂孔是区别桌面安装配置的实用细节。",
+    "sources": [
+      {
+        "title": "Denver PFF-1034 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14509%2FPFF-1034+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1037mk3",
+    "brand": "Denver",
+    "name": "PFF-1037MK3",
+    "model": "PFF-1037WMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白框、玻璃正面，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "玻璃正面更接近传统相框，摆放时应注意窗边反光。",
+    "sources": [
+      {
+        "title": "Denver PFF-1037WMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1040",
+    "brand": "Denver",
+    "name": "PFF-1040",
+    "model": "PFF-1040LW",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "双色木外框，有支架和壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "实木视觉风格配标准尺寸屏，适合和不同木框型号比较边框厚度和表面质感。",
+    "sources": [
+      {
+        "title": "Denver PFF-1040LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1040lw-light-wood-id4741",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1042mk3",
+    "brand": "Denver",
+    "name": "PFF-1042MK3",
+    "model": "PFF-1042LWMK3",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "深／浅木边框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同尺寸下用木边框和 USB-C 组合形成差异。",
+    "sources": [
+      {
+        "title": "Denver PFF-1042LWMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1044",
+    "brand": "Denver",
+    "name": "PFF-1044",
+    "model": "PFF-1044LW",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "浅／深木色面框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、microSD（官网介绍最高 64 GB）。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "微型存储卡上限低于部分同门型号，存有大量视频时需留意。",
+    "sources": [
+      {
+        "title": "Denver PFF-1044LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1044lw-light-wood-id5119",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-18800%2FPFF-1044LW+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1063mk2",
+    "brand": "Denver",
+    "name": "PFF-1063MK2",
+    "model": "PFF-1063BMK2",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1920×1200 IPS 触屏",
+    "design": "黑／白桌面框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、双频 Wi-Fi、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "通过更高分辨率改善近距离细节，适合与 1280×800 基础款对比。",
+    "sources": [
+      {
+        "title": "Denver PFF-1063BMK2 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1063bmk2-black-id4732",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14490%2FPFF-1063BMK2+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1070",
+    "brand": "Denver",
+    "name": "PFF-1070",
+    "model": "PFF-1070B",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "黑／白框，3000 mAh 充电电池及充电座",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB，支持触控管理、定时和轮播。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "少见的充电座形态，充电时有固定位置，移开底座后仍可临时展示。",
+    "sources": [
+      {
+        "title": "Denver PFF-1070B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14480%2FPFF-1070B-30+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1081",
+    "brand": "Denver",
+    "name": "PFF-1081",
+    "model": "PFF-1081",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "带环境氛围灯，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "照片画面与背面氛围照明结合，壁挂时可观察墙面反射范围。",
+    "sources": [
+      {
+        "title": "Denver PFF-1081 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1081-id4737",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14496%2FPFF-1081+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "denver-pff-1082",
+    "brand": "Denver",
+    "name": "PFF-1082",
+    "model": "PFF-1082",
+    "market": [
+      "欧洲",
+      "丹麦"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "玻璃正面、环境氛围灯，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。16 GB、USB-C、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "和 1081 的主要可见差异在玻璃前面，适合对照有无玻璃的反光和观感。",
+    "sources": [
+      {
+        "title": "Denver PFF-1082 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1082-id4745",
+        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14507%2FPFF-1082+%281%29.jpg&width=1280"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf700",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF700",
+    "model": "APF700",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "7 英寸 1024×600 LED",
+    "design": "黑色按键相框",
+    "sharing": "SD/SDHC 或 USB 2.0 本地介质。",
+    "insight": "没有联网分享，适合已有存储卡且只需简单轮播的家庭。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF700 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf700wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF700WIFI",
+    "model": "APF700WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 59.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "7 英寸 1024×600 IPS 触屏",
+    "design": "紧凑相框，多色外观",
+    "sharing": "Frameo 远程收图及视频，32 GB，支持 microSD 或 USB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "小尺寸仍有 32 GB，局限主要在远看时的显示面积。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF700WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/136-connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch-3760265544066.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1000",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1000",
+    "model": "APF1000",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 69.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "10 英寸 1280×800 LCD",
+    "design": "哑光黑框",
+    "sharing": "microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+    "insight": "保留日历与显示功能，可以按本地离线用途与 ONE 版比价。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1000 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1000-wi-fi-one",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1000 Wi-Fi ONE",
+    "model": "APF1000 Wi-Fi ONE",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 79.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "10 英寸 1280×800 触屏",
+    "design": "10 英寸一体式相框",
+    "sharing": "Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1000 Wi-Fi ONE 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1000wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1000WIFI",
+    "model": "APF1000WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 119.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "10 英寸 1280×800 IPS 触屏",
+    "design": "有多款边框选项",
+    "sharing": "Frameo 远程收图及视频，32 GB、microSD、USB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "和 16 GB ONE 的差异集中在存储及选框。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1000WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/122-4781-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265543779.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1000wifigl",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1000WIFIGL",
+    "model": "APF1000WIFIGL",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 99.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "10 英寸 1280×800 IPS 玻璃触屏",
+    "design": "黑／白玻璃面款，支持自动旋转和人体感应",
+    "sharing": "Frameo 远程收图及视频，32 GB、microSD、USB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "感应和玻璃面是同尺寸产品间更易感知的差异，摆放时需留意反光。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1000WIFIGL 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/251-5555-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display-3760265543779.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1560wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1560WIFI",
+    "model": "APF1560WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 219.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "大幅相框，有不同边框选择",
+    "sharing": "Frameo 远程收图及视频，32 GB，支持本地存储介质。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "适合家庭公共区域，16:9 更适合视频，4:3 相片需留边或裁切。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1560WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf1700wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF1700WIFI",
+    "model": "APF1700WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 249.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "17 英寸 1280×960 IPS 触屏",
+    "design": "17 英寸 4:3 外观",
+    "sharing": "Frameo 远程收图及视频，32 GB，支持本地存储介质。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "在大尺寸中仍保留接近照片的 4:3 画幅，适用于人像和旧照片。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF1700WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/138-connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches-3760265543793.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf2400wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF2400WIFI",
+    "model": "APF2400WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 349.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "24 英寸 1920×1080 触屏",
+    "design": "可换木框，附底座和壁挂件",
+    "sharing": "Frameo 远程收图及视频，32 GB，USB-C、USB-A、最高 64 GB 存储卡。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "从台面展示扩展到壁挂布置，可换外框减少装修风格限制。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF2400WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/278-5875-connected-digital-photo-frame-agfaphoto-realiview-apf2400-wifi-24-full-hd-3760265548163.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "agfaphoto-apf3200wifi",
+    "brand": "AgfaPhoto",
+    "name": "Realiview APF3200WIFI",
+    "model": "APF3200WIFI",
+    "market": [
+      "法国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌官方欧洲商品页列有一键购买。",
+    "price": {
+      "amount": 499.99,
+      "currency": "EUR",
+      "note": "欧洲品牌官网价，促销与配送地区会变动。"
+    },
+    "screen": "32 英寸 1920×1080 触屏",
+    "design": "随附两款木框和壁挂件",
+    "sharing": "Frameo 远程收图及视频，32 GB，最高 64 GB 存储卡。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "定位接近墙上数码画作，比 24 英寸更适合远处视觉焦点。",
+    "sources": [
+      {
+        "title": "AgfaPhoto Realiview APF3200WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/279-connected-digital-photo-frame-agfaphoto-realiview-apf3200-wifi-32-full-hd-3760265548163.html",
+        "note": "核对型号、屏幕、传输方式和品牌站价格。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-10-1-3-frames",
+    "brand": "Kogan",
+    "name": "Frameo 10.1 英寸三边框款（16 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 79.99,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 触屏",
+    "design": "黑、白和木纹三套可替换边框，可横竖桌放／壁挂",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。16 GB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "薄利价格下用可更换边框满足不同赠礼偏好。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 10.1 英寸三边框款（16 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-101-touch-screen-digital-photo-frame-with-frameo-app-including-3-frames-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-10-1-slim-32gb",
+    "brand": "Kogan",
+    "name": "Frameo 10.1 英寸 Slim Bezel（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 79.99,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 触屏",
+    "design": "黑色窄边，带桌面支架，支持壁挂",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 10.1 英寸 Slim Bezel（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-15-6-16gb",
+    "brand": "Kogan",
+    "name": "Frameo 15.6 英寸 黑框（16 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 159,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "15.6 英寸 1920×1080",
+    "design": "黑色塑料外框，电源线供电。",
+    "sharing": "Frameo 经 Wi-Fi 收图。Android 6.0，16 GB，可用 microSD 和 USB-C。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "与棕框款存储不同，应该按硬件容量区分。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 15.6 英寸 黑框（16 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-black-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ],
+    "model": "KADPF156BKA"
+  },
+  {
+    "id": "kogan-frameo-15-6-32gb",
+    "brand": "Kogan",
+    "name": "Frameo 15.6 英寸 棕框（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 139,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "15.6 英寸 1920×1080",
+    "design": "棕色边框，支持横竖展示",
+    "sharing": "Frameo 经 Wi-Fi 收图。32 GB，品牌另列日历同步与多种媒体格式。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同店促销曾出现更大内存版本价格更低的情况，价格结构需要按当期单品核对。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 15.6 英寸 棕框（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-brown-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-21-5-32gb",
+    "brand": "Kogan",
+    "name": "Frameo 21.5 英寸 Blackened Oak（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 239,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "21.5 英寸 1920×1080",
+    "design": "深色橡木饰面，可桌放或壁挂",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB，支持最高 128 GB SD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "屏幕扩大同时保留桌放方式，便于从柜面陈设过渡到壁挂。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 21.5 英寸 Blackened Oak（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-215-wi-fi-digital-photo-frame-with-frameo-app-blackened-oak-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-32-32gb",
+    "brand": "Kogan",
+    "name": "Frameo 32 英寸 木框（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 439,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "32 英寸级 1920×1080",
+    "design": "木饰面，大幅，可壁挂或桌放，有 100×100 mm 安装孔",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "大尺寸家庭照片墙方案，实际安装比 10 至 15 英寸款更受墙面和插座约束。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 32 英寸 木框（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-32-wi-fi-digital-photo-frame-with-frameo-app-32gb-wood-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-10-1-battery",
+    "brand": "Kogan",
+    "name": "Frameo 10.1 英寸可充电木框（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Kogan 澳洲自营页面显示可加入购物车。",
+    "price": {
+      "amount": 159,
+      "currency": "AUD",
+      "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 触屏",
+    "design": "木饰面，带可充电电池，可桌放或壁挂",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB，另有闹钟。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "电池对移动摆放更有价值，和固定供电的 Kogan 10.1 英寸款是不同硬件。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 10.1 英寸可充电木框（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-101-touch-screen-wireless-digital-photo-frame-with-rechargeable-battery-wood-kogan/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "kogan-frameo-10-1-32gb-wood",
+    "brand": "Kogan",
+    "name": "Frameo 10.1 英寸木框（32 GB）",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Kogan 澳洲仍列产品和规格，当前显示售罄。",
+    "screen": "10.1 英寸 1280×800",
+    "design": "木色边框，固定供电",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "木饰面家用版和窄边款相比厚度、摆放感不同。",
+    "sources": [
+      {
+        "title": "Kogan 澳洲 10.1 英寸木框（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-101-wifi-digital-photo-frame-with-frameo-app-wood/",
+        "note": "核对澳洲自营规格、售价及状态。"
+      }
+    ]
+  },
+  {
+    "id": "inkposter-affresco-13-3",
+    "brand": "InkPoster",
+    "name": "Affresco 13.3″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "e-paper",
+    "status": "needs_check",
+    "statusNote": "美国品牌官网列价，页面显示售罄，欧洲渠道库存待核。",
+    "price": {
+      "amount": 449,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "13.3 英寸 1200×1600 彩色 E Ink Spectra 6",
+    "design": "小幅无背光，可摆在搁板或作小型壁挂",
+    "sharing": "InkPoster App 上传照片、换艺术画，支持轮播",
+    "insight": "约 13 英寸纸感显示适合近看，静态换图比普通 LCD 相框慢。",
+    "sources": [
+      {
+        "title": "InkPoster Affresco 13.3″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-affresco-13-3",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "inkposter-affresco-31-5",
+    "brand": "InkPoster",
+    "name": "Affresco 31.5″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国品牌商店商品可入购物车。",
+    "price": {
+      "amount": 1549,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "31.5 英寸 2560×1440 彩色 E Ink Spectra 6",
+    "design": "铝框、白色卡纸，电池供电壁挂",
+    "sharing": "InkPoster App 经 Wi-Fi／蓝牙连接，上传照片和艺术",
+    "insight": "在大画幅里保留无可见电线的摆放弹性，宜选适配宽幅的照片。",
+    "sources": [
+      {
+        "title": "InkPoster Affresco 31.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-affresco-31-5",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "inkposter-tela-28-5",
+    "brand": "InkPoster",
+    "name": "Tela 28.5″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国品牌商店商品可入购物车。",
+    "price": {
+      "amount": 2199,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "28.5 英寸 2160×3060 彩色 E Ink Spectra 6，Sharp IGZO",
+    "design": "铝框、白色卡纸，电池供电壁挂",
+    "sharing": "InkPoster App 更新私人照片或数字艺术播放列表",
+    "insight": "比 31.5 英寸 Affresco 画面窄但像素密度更高，适合竖幅作品。",
+    "sources": [
+      {
+        "title": "InkPoster Tela 28.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-tela-28-5",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "inkposter-tela-40-5",
+    "brand": "InkPoster",
+    "name": "Tela 40.5″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国品牌商店商品页已显示可加入购物车。",
+    "price": {
+      "amount": 4200,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO",
+    "design": "A1 大幅铝框，内置电池",
+    "sharing": "InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+    "insight": "在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。",
+    "sources": [
+      {
+        "title": "InkPoster Tela 40.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-tela-40-5",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "inkposter-duna-40-5",
+    "brand": "InkPoster",
+    "name": "Duna 40.5″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "e-paper",
+    "status": "reservation",
+    "statusNote": "美国官网已公布价格并提供邮件提醒，尚需核实可结账。",
+    "price": {
+      "amount": 6500,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO",
+    "design": "Pininfarina 外观设计，Alcantara 饰面，可挂墙",
+    "sharing": "InkPoster App，Wi-Fi／蓝牙，可更新个人图片和馆藏画作",
+    "insight": "与同尺寸 Tela 使用相同分辨率，价格差集中在设计和饰面。",
+    "sources": [
+      {
+        "title": "InkPoster Duna 40.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-duna-40-5",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "trmnl-frame",
+    "brand": "TRMNL",
+    "name": "Frame",
+    "market": [
+      "美国",
+      "加拿大",
+      "澳大利亚",
+      "墨西哥"
+    ],
+    "kind": "e-paper",
+    "status": "preorder",
+    "statusNote": "厂商商城接受预订，预计 2027 年初发货。",
+    "price": {
+      "amount": 1299,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "31.5 英寸 2560×1440 彩色 E Ink Spectra 6",
+    "design": "壁挂或配可选桌脚，10,000 mAh 电池可升级",
+    "sharing": "双频 Wi-Fi、BLE 配对、microSD 离线，可显示相册及 TRMNL 插件内容",
+    "insight": "兼顾照片与慢更新数据，厂商标注全刷约 13–23 秒，适合低频变化内容。",
+    "sources": [
+      {
+        "title": "TRMNL Frame 官方商品页",
+        "url": "https://shop.trmnl.com/products/frame",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "reflection-ringlet-10",
+    "brand": "Reflection Frame",
+    "name": "Ringlet 10″",
+    "market": [
+      "美国",
+      "英国",
+      "欧洲",
+      "中国台湾"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "品牌美国站显示有货并支持下单。",
+    "price": {
+      "amount": 199,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "10 英寸 1200×1600 E Ink Spectra 6",
+    "design": "铝框，电池供电，桌放或壁挂",
+    "sharing": "Reflection Frame App 通过 NFC 贴近发送，手机本地更新",
+    "subscription": "无需订阅。",
+    "insight": "无需家庭 Wi-Fi 或云账户，变更照片需要人在相框旁。",
+    "sources": [
+      {
+        "title": "Reflection Frame Ringlet 10″ 官方商品页",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-white",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "reflection-skipper-13-3",
+    "brand": "Reflection Frame",
+    "name": "Skipper 13.3″",
+    "market": [
+      "美国",
+      "英国",
+      "欧洲",
+      "中国台湾"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国官网黑色改版商品显示有货。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "13.3 英寸彩色 E Ink Spectra 6",
+    "design": "有黑色、白色和实木边框选择，充电后可无线陈列",
+    "sharing": "Reflection Frame App 通过 NFC 贴近更新图片",
+    "subscription": "无需订阅。",
+    "insight": "比 Ringlet 提供更大版面，仍以一张静态照片的纸感展示为主。",
+    "sources": [
+      {
+        "title": "Reflection Frame Skipper 13.3″ 官方商品页",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "vidabay-duo",
+    "brand": "VidaBay",
+    "name": "Duo",
+    "market": [
+      "美国",
+      "国际"
+    ],
+    "kind": "e-paper",
+    "status": "preorder",
+    "statusNote": "官方页面接受预订，页面预计 2026-12-06 发货。",
+    "price": {
+      "amount": 52.24,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "两面均配彩色 E Ink 显示",
+    "design": "双面框体，可将两面设为不同静态照片",
+    "sharing": "以 NFC 一碰更新；可分别分配两面的图",
+    "insight": "双面设计适合手持轮换，省去再次贴手机就能切换两张照片。",
+    "sources": [
+      {
+        "title": "VidaBay Duo 官方商品页",
+        "url": "https://vidabay.net/shop/",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "vieunite-textura-27",
+    "brand": "Vieunite",
+    "name": "Textura 27″",
+    "market": [
+      "英国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "英国品牌页显示英镑价和 Order Now。",
+    "price": {
+      "amount": 490,
+      "currency": "GBP",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "27 英寸显示",
+    "design": "有黑、桦木、松木、胡桃木，支持更换框；面向壁挂艺术陈设",
+    "sharing": "Vieunite App 可上传并更换自有照片和数字作品",
+    "insight": "以边框与数字艺术内容提高装饰属性，用作家庭相片时需考虑整体面积。",
+    "sources": [
+      {
+        "title": "Vieunite Textura 27″ 官方商品页",
+        "url": "https://vieunite.com/product/",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "netgear-meural-mc315",
+    "brand": "NETGEAR",
+    "name": "Meural WiFi Photo Frame MC315GDW",
+    "market": [
+      "英国",
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "NETGEAR 英国官网保留型号和规格，当前购买渠道需核实。",
+    "screen": "15.6 英寸 1920×1080 防眩光 IPS",
+    "design": "桌面支架，直流电源位于支架后",
+    "sharing": "Meural App 可自动与手机相册同步，支持个人照片和艺术",
+    "insight": "相册自动同步比逐张通过分享码发送更适合由家庭主账号维护。",
+    "sources": [
+      {
+        "title": "NETGEAR Meural WiFi Photo Frame MC315GDW 官方商品页",
+        "url": "https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "netgear-meural-mc321",
+    "brand": "NETGEAR",
+    "name": "Meural Canvas II MC321",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "NETGEAR 美国官网仍列规格和型号，库存未核实。",
+    "screen": "21.5 英寸 1920×1080 防眩光 AHVA LCD",
+    "design": "黑色相框版本，面向室内图片和艺术陈设",
+    "sharing": "Meural App 管理私人照片或艺术作品，支持存储卡输入",
+    "subscription": "Meural 艺术库会员可选。",
+    "insight": "适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。",
+    "sources": [
+      {
+        "title": "NETGEAR Meural Canvas II MC321 官方商品页",
+        "url": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "netgear-meural-mc327",
+    "brand": "NETGEAR",
+    "name": "Meural Canvas II MC327",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "美国官网显示该商品当前不可购买，并给出预计到货提示。",
+    "price": {
+      "amount": 699.99,
+      "currency": "USD",
+      "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+    },
+    "screen": "27 英寸 1920×1080 防眩光 LCD",
+    "design": "以黑色框 MC327BL 为价格样本",
+    "sharing": "Meural App 和存储卡，可显示个人图像及艺术",
+    "subscription": "Meural 艺术库会员可选。",
+    "insight": "大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。",
+    "sources": [
+      {
+        "title": "NETGEAR Meural Canvas II MC327 官方商品页",
+        "url": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ]
+  },
+  {
+    "id": "morningblues-t2",
+    "brand": "MorningBlues",
+    "name": "Gallery T2 MBSSP01",
+    "market": [
+      "美国",
+      "国际"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "美国品牌商城美元促销价，当前显示可加入购物车。",
+    "price": {
+      "amount": 649,
+      "currency": "USD",
+      "note": "美国品牌网站的促销报价，地区和活动快照曾显示 USD 649 至 749，以结账页为准。"
+    },
+    "screen": "4:3 TFT 屏",
+    "design": "艺术框壁挂造型，内置 2.1 声道音响，重约 10.7 kg",
+    "sharing": "双频 Wi-Fi、蓝牙，显示手机照片、画作或音乐歌词",
+    "insight": "兼作相框和贴墙的音乐播放器，重量和体积要求常驻安装。",
+    "sources": [
+      {
+        "title": "MorningBlues Gallery T2 MBSSP01 官方商品页",
+        "url": "https://www.morningblues.com/products/morningblues-t2",
+        "note": "核对尺寸、外观、内容传输及市场状态。"
+      }
+    ],
+    "model": "MBSSP01"
+  },
+  {
+    "id": "lifelong-llepf09",
+    "brand": "Lifelong",
+    "name": "10.1″ Wi-Fi Digital Photo Frame",
+    "model": "LLEPF09",
+    "market": [
+      "印度"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "印度官网显示售罄，仍列出促销标价和完整型号。",
+    "price": {
+      "amount": 5199,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "有桌面与壁挂两种安装方式",
+    "sharing": "Frameo，32 GB，可展示照片与有声视频",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "印度本地品牌的 32 GB 价位样本，官网当前缺货。",
+    "sources": [
+      {
+        "title": "Lifelong 10.1″ Wi-Fi Digital Photo Frame",
+        "url": "https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xelectron-wifi-10-1",
+    "brand": "XElectron",
+    "name": "10.1″ WiFi Digital Photo Frame",
+    "market": [
+      "印度"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "印度官网仍列商品价，当前型号标为缺货。",
+    "price": {
+      "amount": 5990,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10.1 英寸触屏，1920×1080",
+    "design": "可横竖放置",
+    "sharing": "Frameo，32 GB，支持 SD 卡、USB-A 和 USB-C",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "以 1080p 为小尺寸分辨率卖点，采购前应以渠道库存和具体批次为准。",
+    "sources": [
+      {
+        "title": "XElectron 10.1″ WiFi Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xelectron-frameo-15-6",
+    "brand": "XElectron",
+    "name": "15.6″ Large Digital Photo Frame",
+    "market": [
+      "印度"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "印度官网显示可加购，并列本地配送安排。",
+    "price": {
+      "amount": 11990,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "15.6 英寸 1920×1080 IPS 触屏",
+    "design": "大幅联网相框",
+    "sharing": "Frameo，32 GB，另有 SD 卡槽和 USB",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "是印度本地 15.6 英寸触屏款对标样本，兼有本地接口和无线上传。",
+    "sources": [
+      {
+        "title": "XElectron 15.6″ Large Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xelectron-frameo-21-5",
+    "brand": "XElectron",
+    "name": "21.5″ Large Digital Photo Frame",
+    "market": [
+      "印度"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "印度官网列有商品和规格，目录标为缺货。",
+    "price": {
+      "amount": 17990,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "21.5 英寸 1920×1080 IPS 触屏",
+    "design": "21.5 英寸大幅相框",
+    "sharing": "Frameo，32 GB，并支持扩展存储",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "从桌面向客厅大幅摆设扩展，适合和 15.6 英寸版本对比观看距离。",
+    "sources": [
+      {
+        "title": "XElectron 21.5″ Large Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xelectron-offline-7",
+    "brand": "XElectron",
+    "name": "7″ Digital Photo Frame with HD Display",
+    "market": [
+      "印度"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "印度官网显示可加购。",
+    "price": {
+      "amount": 2490,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核",
+    "design": "黑色小框，附遥控器",
+    "sharing": "USB、SD／MMC／MS 本地输入，支持轮播",
+    "insight": "主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。",
+    "sources": [
+      {
+        "title": "XElectron 7″ Digital Photo Frame with HD Display",
+        "url": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xelectron-offline-8-wood",
+    "brand": "XElectron",
+    "name": "8″ IPS LED Digital Photo Frame",
+    "market": [
+      "印度"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "印度官网目录显示价格且可购买。",
+    "price": {
+      "amount": 3999,
+      "currency": "INR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "8 英寸 IPS LED",
+    "design": "木框桌面款",
+    "sharing": "外接存储介质轮播",
+    "insight": "填补 7 英寸紧凑黑框和更大联网相框之间的木饰面价位。",
+    "sources": [
+      {
+        "title": "XElectron 8″ IPS LED Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "steren-dfr-101ne",
+    "brand": "Steren",
+    "name": "Portarretratos digital Wi-Fi 10″",
+    "model": "DFR-101NE",
+    "market": [
+      "墨西哥"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "墨西哥官方商品页显示库存、可加入购物车及门店自提。",
+    "price": {
+      "amount": 1249,
+      "currency": "MXN",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10 英寸触屏",
+    "design": "一体式相框",
+    "sharing": "Frameo 传照片与视频，32 GB，可插 microSD",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "墨西哥本地售后渠道有明确型号与本地报价，适合对照匿名跨境机。",
+    "sources": [
+      {
+        "title": "Steren Portarretratos digital Wi-Fi 10″",
+        "url": "https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "volkano-scene-10-1",
+    "brand": "Volkano",
+    "name": "Scene Series 10.1″",
+    "model": "VK-5150-BK",
+    "market": [
+      "南非"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "南非品牌官网显示有货，Takealot 列该型号销售。",
+    "price": {
+      "amount": 1099,
+      "currency": "ZAR",
+      "note": "Takealot 南非当期标价。"
+    },
+    "screen": "10.1 英寸触屏",
+    "design": "黑色框，主打家用桌面显示",
+    "sharing": "Frameo 无线收图，零售页并列日历功能",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "相片轮播与日期提示结合，提供南非本地相框价格样本。",
+    "sources": [
+      {
+        "title": "Volkano Scene Series 10.1″",
+        "url": "https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      },
+      {
+        "title": "Volkano 当地零售商页面",
+        "url": "https://www.takealot.com/volkano-scene-series-10-1-smart-wifi-digital-photo-frame-calenda/PLID93057043",
+        "note": "核对当地市场的销售或价格。"
+      }
+    ]
+  },
+  {
+    "id": "snug-frameo-10",
+    "brand": "Snug",
+    "name": "10″ WiFi Digital Photo Frame（16 GB）",
+    "market": [
+      "南非"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "南非 Takealot 抓取显示零售价和销售挂牌。",
+    "price": {
+      "amount": 1899,
+      "currency": "ZAR",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10 英寸显示",
+    "design": "10 英寸数字相框",
+    "sharing": "Frameo，16 GB 本地存储",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "提供另一款南非本地挂牌产品，主要可比因素是机身、保修及促销。",
+    "sources": [
+      {
+        "title": "Snug 10″ WiFi Digital Photo Frame（16 GB）",
+        "url": "https://www.takealot.com/snug-10-wifi-digital-photo-frame-with-frameo-16gb/PLID97217837",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "xiuwoo-frameo-10-1",
+    "brand": "XiuWoo",
+    "name": "Frameo WiFi Digital Picture Frame 10.1″",
+    "model": "Noon ZB804554E4C8DA5F956F2Z",
+    "market": [
+      "阿联酋"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Noon 阿联酋页面显示配送时效和付款选项，整机一次性标价待核。",
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "支持自动转向的紧凑相框",
+    "sharing": "Frameo，32 GB，可备份至存储卡",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "代表阿联酋平台销售的独立品牌贴牌机，屏幕与存储应按该平台编号核对。",
+    "sources": [
+      {
+        "title": "XiuWoo Frameo WiFi Digital Picture Frame 10.1″",
+        "url": "https://supermall.noon.com/uae-en/frameo-wifi-digital-picture-frame-with-10-1-inch-ips-touch-screen-loading-pictures-to-32gb-smart-digital-photo-frame-via-frameo-app-rotation-and-backup-to-sd-card-automaticly/ZB804554E4C8DA5F956F2Z/p/?o=c96128f3c589fbfb",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "ankovo-frameo-10-1",
+    "brand": "ANKOVO",
+    "name": "Frameo WiFi Digital Picture Frame 10.1″",
+    "model": "Noon Z403DC960F8E5FD",
+    "market": [
+      "沙特阿拉伯"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Noon 沙特可见商品信息，现货和结账价格待核。",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "支持自动旋转与壁挂",
+    "sharing": "Frameo 远程照片与视频，32 GB",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。",
+    "sources": [
+      {
+        "title": "ANKOVO Frameo WiFi Digital Picture Frame 10.1″",
+        "url": "https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "lovesmart-zn-dp1002",
+    "brand": "Love Smart",
+    "name": "Marco Digital 10.1″",
+    "model": "ZN-DP1002",
+    "market": [
+      "智利"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "智利 Lider 页面列当前智利比索价格及商品。",
+    "price": {
+      "amount": 62990,
+      "currency": "CLP",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10.1 英寸触屏",
+    "design": "10 英寸框，可显示个人相片",
+    "sharing": "Frameo 远程传图和短视频",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "型号能在智利零售渠道追溯，适合作为本地品牌的主流档样本。",
+    "sources": [
+      {
+        "title": "Love Smart Marco Digital 10.1″",
+        "url": "https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "minolta-mn632",
+    "brand": "Minolta",
+    "name": "Smart Wi-Fi LCD 10″",
+    "model": "MN632",
+    "market": [
+      "巴西"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "巴西经销方仍保留说明书及零售信息，当前库存待核。",
+    "screen": "10 英寸 LCD 触屏",
+    "design": "黑色边框",
+    "sharing": "配套 App 经 Wi-Fi 传图；本地 USB、microSD；零售规格列 8 GB",
+    "insight": "巴西本地说明书能核实型号及输入方式，零售状态需要另行复查。",
+    "sources": [
+      {
+        "title": "Minolta Smart Wi-Fi LCD 10″",
+        "url": "https://www.opeco.com.br/manuais/MN632.PDF",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      },
+      {
+        "title": "Minolta 当地零售商页面",
+        "url": "https://www.kengaral.com.br/shop/p/B08KFPQSLB/porta-retratos-digital-inteligente-minolta-smart-wi-fi-lcd-10-touch-screen-8gb-mn632-preto",
+        "note": "核对当地市场的销售或价格。"
+      }
+    ]
+  },
+  {
+    "id": "fotostream-frameo-10-1",
+    "brand": "FotoStream",
+    "name": "10.1″ Wi-Fi 三边框版",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "澳洲 Harvey Norman 商品页可加购，品牌目录部分款标为售罄。",
+    "price": {
+      "amount": 148,
+      "currency": "AUD",
+      "note": "Harvey Norman 澳洲当期标价。"
+    },
+    "screen": "10.1 英寸 1280×800 触屏",
+    "design": "配橡木色、黑、白三套可换边框",
+    "sharing": "Frameo，32 GB",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "比同为三框方案的澳洲入门款多见 32 GB 配置，适合比较边框质感和本地售后。",
+    "sources": [
+      {
+        "title": "FotoStream 10.1″ Wi-Fi 三边框版",
+        "url": "https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      },
+      {
+        "title": "FotoStream 当地零售商页面",
+        "url": "https://www.harveynorman.com.au/fotostream-10-1-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html",
+        "note": "核对当地市场的销售或价格。"
+      }
+    ]
+  },
+  {
+    "id": "fotostream-frameo-rechargeable",
+    "brand": "FotoStream",
+    "name": "10.1″ Rechargeable Digital Photo Frame",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "澳洲 Harvey Norman 商品页可加购。",
+    "price": {
+      "amount": 269.95,
+      "currency": "AUD",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "10.1 英寸 1280×800",
+    "design": "可充电相框",
+    "sharing": "Wi-Fi 传输，16 GB",
+    "insight": "便携卖点比储存容量更突出，和同品牌插电相框形成不同使用场景。",
+    "sources": [
+      {
+        "title": "FotoStream 10.1″ Rechargeable Digital Photo Frame",
+        "url": "https://www.harveynorman.com.au/fotostream-10-1-inch-rechargeable-digital-photo-frame.html",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "fotostream-frameo-15-6",
+    "brand": "FotoStream",
+    "name": "15.6″ Wi-Fi 三边框版",
+    "market": [
+      "澳大利亚"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "澳洲品牌目录显示售罄，所列为该产品标价。",
+    "price": {
+      "amount": 229.95,
+      "currency": "AUD",
+      "note": "所列市场商品页标价，促销和库存会变动。"
+    },
+    "screen": "15.6 英寸显示",
+    "design": "随附可切换外框",
+    "sharing": "Frameo 经 Wi-Fi 收图及视频",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
+    "sources": [
+      {
+        "title": "FotoStream 15.6″ Wi-Fi 三边框版",
+        "url": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      }
+    ]
+  },
+  {
+    "id": "geemarc-visophoto10",
+    "brand": "Geemarc",
+    "name": "VISO PHOTO 10",
+    "model": "VISOPHOTO10",
+    "market": [
+      "英国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "英国品牌官网仍列规格，当前零售库存待核。",
+    "screen": "10.1 英寸触屏",
+    "design": "黑色数字相框",
+    "sharing": "Frameo，可收照片和视频，32 GB、microSD",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "英国助老设备品牌提供的家庭影像款，适合观察获取图片、反应表情等照护场景。",
+    "sources": [
+      {
+        "title": "Geemarc VISO PHOTO 10",
+        "url": "https://geemarc.com/uk/product/viso-photo-10/",
+        "note": "核对当地挂牌、型号及已公开的规格。"
+      },
+      {
+        "title": "Geemarc 当地零售商页面",
+        "url": "https://www.conrad.com/en/p/geemarc-visophoto10-blk-vde-digital-photo-frame-25-7-cm-10-1-inch-32-gb-black-3857834.html",
+        "note": "核对当地市场的销售或价格。"
+      }
+    ]
+  },
+  {
+    "id": "samsung-the-frame-2026",
+    "brand": "Samsung",
+    "name": "The Frame（2026）",
+    "model": "LS03HE",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "Samsung 美国官方公告公布现售系列和各尺寸定价。",
+    "price": {
+      "amount": 1199.99,
+      "currency": "USD",
+      "note": "美国上市价，55 英寸参考；尺寸升级另计。"
+    },
+    "screen": "55／65／75／85／98 英寸 4K QLED；美国版本",
+    "design": "哑光屏、可选装饰边框和贴墙安装",
+    "sharing": "Art Mode，可上传个人照片，支持 Samsung Art Store",
+    "insight": "55 英寸到 98 英寸各有不同价格，相框模式与完整电视功能合并适合共用客厅墙面。",
+    "sources": [
+      {
+        "title": "Samsung The Frame（2026） 官方",
+        "url": "https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/",
+        "note": "核对艺术电视系列、画框外观及照片相关模式。"
+      }
+    ]
+  },
+  {
+    "id": "samsung-the-frame-pro-2026",
+    "brand": "Samsung",
+    "name": "The Frame Pro（2026）",
+    "model": "LS03HW",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "Samsung 美国官方公告公布现售系列和各尺寸定价。",
+    "price": {
+      "amount": 1499.99,
+      "currency": "USD",
+      "note": "美国上市价，55 英寸参考；尺寸升级另计。"
+    },
+    "screen": "55／65／75／85 英寸 4K Neo QLED；美国版本",
+    "design": "哑光防眩屏、现代边框、Wireless One Connect",
+    "sharing": "Art Mode，可上传个人照片，通过 Art Store 换画",
+    "insight": "分离式连接盒有利于壁挂走线，价格差还包含电视面板升级。",
+    "sources": [
+      {
+        "title": "Samsung The Frame Pro（2026） 官方",
+        "url": "https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/",
+        "note": "核对艺术电视系列、画框外观及照片相关模式。"
+      }
+    ]
+  },
+  {
+    "id": "hisense-canvastv-s7sg",
+    "brand": "Hisense",
+    "name": "S7 CanvasTV（2026）",
+    "model": "55S7SG",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "Hisense 美国列型号，Best Buy 显示可加购。",
+    "price": {
+      "amount": 699.99,
+      "currency": "USD",
+      "note": "美国 Best Buy 55 英寸当期促销价。"
+    },
+    "screen": "55 英寸 4K Hi-QLED，Hi-Matte 屏",
+    "design": "相框外观，随附超薄壁挂件",
+    "sharing": "Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+    "insight": "作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。",
+    "sources": [
+      {
+        "title": "Hisense S7 CanvasTV（2026） 官方",
+        "url": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+        "note": "核对艺术电视系列、画框外观及照片相关模式。"
+      },
+      {
+        "title": "Hisense 在售商品页",
+        "url": "https://www.bestbuy.com/product/hisense-55-class-s7-series-canvassmart-google-tv-4k-qled-smart-google-tv-with-hi-matte-display-and-ultraslim-wall-mount-2026/J3Z9Z42HZ6/sku/6673874",
+        "note": "核对市场上架或价格。"
+      }
+    ]
+  },
+  {
+    "id": "lg-gallery-tv-frame-2026",
+    "brand": "LG",
+    "name": "Gallery TV with Frame（2026）",
+    "model": "LX7B / 65LX7BPUA",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "LG 美国官方公告明列 Gallery TV with Frame 已开售。",
+    "price": {
+      "amount": 1299.99,
+      "currency": "USD",
+      "note": "美国官方 55 英寸上市价。"
+    },
+    "screen": "55、65 英寸 Mini LED 4K",
+    "design": "有磁吸装饰框，面向壁挂陈列",
+    "sharing": "LG Gallery+ 显示画作与图片，兼具电视应用",
+    "insight": "用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。",
+    "sources": [
+      {
+        "title": "LG Gallery TV with Frame（2026） 官方",
+        "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service",
+        "note": "核对艺术电视系列、画框外观及照片相关模式。"
+      },
+      {
+        "title": "LG 在售商品页",
+        "url": "https://www.lg.com/us/tvs/lg-65lx7bpua-4k-uhd-tv?region_id=REGIONN1D",
+        "note": "核对市场上架或价格。"
+      }
+    ]
+  },
+  {
+    "id": "tcl-a300l-designer",
+    "brand": "TCL",
+    "name": "A300L Designer Series Picture Frame TV（2026）",
+    "model": "A300L",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "TCL 美国品牌店显示可加入购物车。",
+    "price": {
+      "amount": 799.99,
+      "currency": "USD",
+      "note": "TCL 美国官方系列促销页面标示价，尺寸另计。"
+    },
+    "screen": "4K QLED Google TV，系列提供不同尺寸",
+    "design": "画框式边框，形态面向客厅墙面",
+    "sharing": "TCL 艺术展示模式，可与普通电视内容切换",
+    "insight": "为电视级相框提供较低价格的对标点，系列配置和实际促销按尺寸核对。",
+    "sources": [
+      {
+        "title": "TCL A300L Designer Series Picture Frame TV（2026） 官方",
+        "url": "https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version",
+        "note": "核对艺术电视系列、画框外观及照片相关模式。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "id": "netgear-meural-mc327",
+  "brand": "NETGEAR",
+  "name": "Meural Canvas II MC327",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "screen": "27 英寸 1920×1080 防眩光 LCD",
+    "design": "以黑色框 MC327BL 为价格样本",
+    "sharing": "Meural App 和存储卡，可显示个人图像及艺术",
+    "subscription": "Meural 艺术库会员可选。",
+    "insight": "大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。",
+    "priceAmount": 699.99,
+    "currency": "USD"
+  },
+  "tagline": "大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。",
+  "officialUrl": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
+  "status": "needs_check",
+  "statusEvidence": "美国官网显示该商品当前不可购买，并给出预计到货提示。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 699.99",
+    "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Meural App 和存储卡，可显示个人图像及艺术"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "27 英寸 1920×1080 防眩光 LCD",
+    "以黑色框 MC327BL 为价格样本"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。Meural App 和存储卡，可显示个人图像及艺术",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。27 英寸 1920×1080 防眩光 LCD Meural App 和存储卡，可显示个人图像及艺术",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为27 英寸 1920×1080 防眩光 LCD 内容路径为Meural App 和存储卡，可显示个人图像及艺术",
+    "aesthetics": "外观与摆放。以黑色框 MC327BL 为价格样本 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国官网显示该商品当前不可购买，并给出预计到货提示。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "27 英寸 1920×1080 防眩光 LCD",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Meural App 和存储卡，可显示个人图像及艺术",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "以黑色框 MC327BL 为价格样本",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NETGEAR Meural Canvas II MC327 官方商品页",
+      "url": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
+      "note": "核对尺寸、外观、内容传输及市场状态。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

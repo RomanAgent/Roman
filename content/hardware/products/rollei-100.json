@@ -1,0 +1,92 @@
+{
+  "id": "rollei-100",
+  "brand": "Rollei",
+  "name": "Smart Frame WiFi 100",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "100",
+    "screen": "10.1 英寸 IPS 触屏",
+    "design": "黑／白框，桌放或壁挂，横竖可用",
+    "sharing": "Frameo 传照片和短视频，支持 microSD 和 USB-C",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "低价促销款已经包含触控和离线导入，适合做入门功能基准。",
+    "priceAmount": 63.95,
+    "currency": "EUR"
+  },
+  "tagline": "低价促销款已经包含触控和离线导入，适合做入门功能基准。",
+  "officialUrl": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+  "status": "on_sale",
+  "statusEvidence": "德国品牌官网商品页可售或可加入购物车。",
+  "regions": [
+    "德国",
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "EUR 63.95",
+    "note": "德国官网标示的商品价，促销或库存会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 传照片和短视频，支持 microSD 和 USB-C"
+  },
+  "highlights": [
+    "联网相框",
+    "100",
+    "10.1 英寸 IPS 触屏",
+    "黑／白框，桌放或壁挂，横竖可用"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是低价促销款已经包含触控和离线导入，适合做入门功能基准。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 传照片和短视频，支持 microSD 和 USB-C",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 IPS 触屏 Frameo 传照片和短视频，支持 microSD 和 USB-C",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 IPS 触屏 内容路径为Frameo 传照片和短视频，支持 microSD 和 USB-C",
+    "aesthetics": "外观与摆放。黑／白框，桌放或壁挂，横竖可用 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，德国品牌官网商品页可售或可加入购物车。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。低价促销款已经包含触控和离线导入，适合做入门功能基准。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 低价促销款已经包含触控和离线导入，适合做入门功能基准。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 IPS 触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 传照片和短视频，支持 microSD 和 USB-C",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑／白框，桌放或壁挂，横竖可用",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rollei Smart Frame WiFi 100 官网",
+      "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+      "note": "核对型号、规格、外观及德国官网价格和库存。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

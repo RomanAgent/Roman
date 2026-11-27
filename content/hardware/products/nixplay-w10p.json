@@ -1,0 +1,110 @@
+{
+  "id": "nixplay-w10p",
+  "brand": "Nixplay",
+  "name": "Classic 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "W10P",
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，自动旋转。",
+    "design": "黑色外框配浅色卡纸衬边，横竖桌摆。",
+    "sharing": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "subscription": "Basic 含 500 MB 云存储和短视频；可选 Lite 或 Plus 增加额度或功能，官方比较页列 Plus 为 29.99 美元/年。",
+    "insight": "入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。",
+    "priceAmount": 99.99,
+    "currency": "USD"
+  },
+  "tagline": "入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。",
+  "officialUrl": "https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame",
+  "status": "on_sale",
+  "statusEvidence": "Walmart 美国公开在售列表出现该型号并列价，库存随渠道与收货地址变化。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 99.99",
+    "note": "2026-11-27 Walmart 美国黑五页面展示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。"
+  },
+  "highlights": [
+    "联网相框",
+    "W10P",
+    "10.1 英寸 1280 × 800 IPS 触屏，自动旋转。",
+    "黑色外框配浅色卡纸衬边，横竖桌摆。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1280 × 800 IPS 触屏，自动旋转。 Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1280 × 800 IPS 触屏，自动旋转。 内容路径为Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "aesthetics": "外观与摆放。黑色外框配浅色卡纸衬边，横竖桌摆。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Walmart 美国公开在售列表出现该型号并列价，库存随渠道与收货地址变化。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1280 × 800 IPS 触屏，自动旋转。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色外框配浅色卡纸衬边，横竖桌摆。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nixplay Classic 10.1″ 官方商品页",
+      "url": "https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame",
+      "note": "型号、规格、饰面和分享功能。",
+      "kind": "product-source",
+      "imageUrl": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W10PM_a75452da-2b15-42f2-96a8-cc00c83953ff.png?v=1775545645&width=1600",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Walmart 美国 Nixplay 产品列表",
+      "url": "https://www.walmart.com/browse/photo-center/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+      "note": "同页列出 W10P、W10K、15.6 英寸型号及其零售报价。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Nixplay 官方订阅与对比",
+      "url": "https://www.nixplay.com/pages/why-nixplay",
+      "note": "官方免费额度和 Plus 年费。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

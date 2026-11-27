@@ -1,0 +1,111 @@
+{
+  "id": "kodak-slidetag",
+  "brand": "Kodak",
+  "name": "Kodak SlideTag",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "model": "SlideTag",
+    "screen": "1.54 英寸六色电子纸，240 × 240，支持静态图。",
+    "design": "接近 35 mm 幻灯片外观的钥匙扣，重 16.6 g。盲盒外观统一为一款硬件。",
+    "sharing": "KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+    "subscription": "基础传图通过手机应用，厂商本页未列传图订阅费用。",
+    "insight": "它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。",
+    "priceAmount": 34.99,
+    "currency": "USD"
+  },
+  "tagline": "它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。",
+  "officialUrl": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+  "status": "on_sale",
+  "statusEvidence": "授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。",
+  "regions": [
+    "美国",
+    "中国台湾"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 34.99",
+    "note": "授权商以美元标单盲盒价，套装与运费按结算。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "SlideTag",
+    "1.54 英寸六色电子纸，240 × 240，支持静态图。",
+    "接近 35 mm 幻灯片外观的钥匙扣，重 16.6 g。盲盒外观统一为一款硬件。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。1.54 英寸六色电子纸，240 × 240，支持静态图。 KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为1.54 英寸六色电子纸，240 × 240，支持静态图。 内容路径为KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+    "aesthetics": "外观与摆放。接近 35 mm 幻灯片外观的钥匙扣，重 16.6 g。盲盒外观统一为一款硬件。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "1.54 英寸六色电子纸，240 × 240，支持静态图。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "接近 35 mm 幻灯片外观的钥匙扣，重 16.6 g。盲盒外观统一为一款硬件。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RETO Kodak SlideTag 授权商商品页",
+      "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+      "note": "核对可加购、价格、配送说明及屏幕。",
+      "kind": "product-source",
+      "imageUrl": "https://www.kodak.retopro.co/cdn/shop/files/Slidertag_Packaging_Listing-photo_C_2.jpg?v=1795405770&width=4500",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Kodak 官方产品资料",
+      "url": "https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/",
+      "note": "核对显示、追踪类别及授权商。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "RETO SlideTag 支持",
+      "url": "https://www.kodak.retopro.co/pages/support?view=slide-tag-cs",
+      "note": "核对手机配对和断开后画面保持。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "inkjoy-gallery-285",
+  "brand": "InkJoy",
+  "name": "Gallery 28.5 英寸",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "28.5 英寸 2160×3060 彩色电子纸",
+    "design": "大幅壁挂艺术展示框。",
+    "sharing": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。",
+    "priceAmount": 1999,
+    "currency": "USD"
+  },
+  "tagline": "主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。",
+  "officialUrl": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+  "status": "needs_check",
+  "statusEvidence": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
+  "regions": [
+    "跨境官网"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 1,999",
+    "note": "InkJoy 官网价，Muse 区间来自品牌产品目录"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "28.5 英寸 2160×3060 彩色电子纸",
+    "大幅壁挂艺术展示框。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。28.5 英寸 2160×3060 彩色电子纸 InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为28.5 英寸 2160×3060 彩色电子纸 内容路径为InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+    "aesthetics": "外观与摆放。大幅壁挂艺术展示框。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "28.5 英寸 2160×3060 彩色电子纸",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "InkJoy Frame App 和 Studio，支持双频 Wi-Fi 6、蓝牙与 microSD/TF。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "大幅壁挂艺术展示框。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "InkJoy 品牌商城单品",
+      "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+      "note": "型号系列、选项与标价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "InkJoy 品牌商品目录",
+      "url": "https://www.inkjoyframe.com/collections/all",
+      "note": "核对在列尺寸系列及美元价。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "InkJoy 官方硬件规格",
+      "url": "https://docs.inkjoyframe.com/guide/specs/hardware",
+      "note": "尺寸、像素、双色无线频段、存储和供电。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "aura-ink-13",
+  "brand": "Aura",
+  "name": "Aura Ink 13″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。",
+    "design": "石墨色边框、纸纹卡纸内衬，约 0.6 英寸厚，横竖桌摆或壁挂；可充电无线使用。",
+    "sharing": "用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "subscription": "免费无限相片存储，无需订阅。",
+    "insight": "尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。",
+    "priceAmount": 449,
+    "currency": "USD"
+  },
+  "tagline": "尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。",
+  "officialUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+  "status": "on_sale",
+  "statusEvidence": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 449",
+    "note": "2026-11-27 美国 Aura 官网活动价，原价 499 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。",
+    "石墨色边框、纸纹卡纸内衬，约 0.6 英寸厚，横竖桌摆或壁挂；可充电无线使用。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。 用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。 内容路径为用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "aesthetics": "外观与摆放。石墨色边框、纸纹卡纸内衬，约 0.6 英寸厚，横竖桌摆或壁挂；可充电无线使用。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国品牌官网当前商品页显示购买入口，实际库存以结账为准。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "石墨色边框、纸纹卡纸内衬，约 0.6 英寸厚，横竖桌摆或壁挂；可充电无线使用。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aura Ink 13 英寸美国官方商品页",
+      "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+      "note": "售价、材质、刷新频率及标称续航。",
+      "kind": "product-source",
+      "imageUrl": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE/product-image--1-23351070a67b46b79ddba86c2b58abedae2015ae2a128bd9127e47b43b5b8250.jpg",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Aura 官方机型对比",
+      "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+      "note": "各型号面板、分辨率、摆放、连接和分享功能。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

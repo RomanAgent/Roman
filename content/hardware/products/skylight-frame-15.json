@@ -1,0 +1,98 @@
+{
+  "id": "skylight-frame-15",
+  "brand": "Skylight",
+  "name": "Frame 15″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "15 英寸 1920 × 1080 触屏，16GB 机内存储。",
+    "design": "黑色宽边框与支架，支持横竖自动旋转。",
+    "sharing": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "subscription": "基础照片传输免费；视频、相册组织和高级 App 控制属于可选 Frame Plus。",
+    "insight": "适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。",
+    "priceAmount": 299.99,
+    "currency": "USD"
+  },
+  "tagline": "适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。",
+  "officialUrl": "https://myskylight.com/products/the-skylight-frame-15/",
+  "status": "on_sale",
+  "statusEvidence": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 299.99",
+    "note": "2026-11-27 美国 Skylight 官网商品展示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。"
+  },
+  "highlights": [
+    "联网相框",
+    "15 英寸 1920 × 1080 触屏，16GB 机内存储。",
+    "黑色宽边框与支架，支持横竖自动旋转。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。15 英寸 1920 × 1080 触屏，16GB 机内存储。 Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为15 英寸 1920 × 1080 触屏，16GB 机内存储。 内容路径为Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "aesthetics": "外观与摆放。黑色宽边框与支架，支持横竖自动旋转。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国品牌官网当前商品页显示购买入口，实际库存以结账为准。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "15 英寸 1920 × 1080 触屏，16GB 机内存储。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色宽边框与支架，支持横竖自动旋转。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skylight Frame 15″ 美国官方商品页",
+      "url": "https://myskylight.com/products/the-skylight-frame-15/",
+      "note": "官方商品报价、购买入口和设备规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Skylight 官方 Frame 与 Frame 2 对比",
+      "url": "https://myskylight.com/en-ca/frame-2",
+      "note": "尺寸、磁吸框、抗眩光、触控和 Frame Plus 功能。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

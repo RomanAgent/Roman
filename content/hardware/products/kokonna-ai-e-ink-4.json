@@ -1,0 +1,99 @@
+{
+  "id": "kokonna-ai-e-ink-4",
+  "brand": "KoKonna",
+  "name": "AI 电子纸画框 4 英寸迷你款",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "4 英寸 E Ink Spectra 6，400×600",
+    "design": "胡桃木桌面小框，内置电池。",
+    "sharing": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "subscription": "品牌产品页称 AI 生成无需订阅。",
+    "insight": "体积适合床头或办公桌，适合一张照片或小组件。",
+    "priceAmount": 124,
+    "currency": "USD"
+  },
+  "tagline": "体积适合床头或办公桌，适合一张照片或小组件。",
+  "officialUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+  "status": "on_sale",
+  "statusEvidence": "品牌直销页显示加入购物车和美元标价，配送按结账站区。",
+  "regions": [
+    "澳大利亚"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 124",
+    "note": "品牌站页面显示的美元售价，适用于所选澳大利亚站区"
+  },
+  "ai": {
+    "type": "generative",
+    "description": "KoKonna App 可把提交图片转换成风格化作品并发送相框。",
+    "dependency": "品牌产品页称 AI 生成无需订阅。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "4 英寸 E Ink Spectra 6，400×600",
+    "胡桃木桌面小框，内置电池。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是体积适合床头或办公桌，适合一张照片或小组件。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。4 英寸 E Ink Spectra 6，400×600 Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为4 英寸 E Ink Spectra 6，400×600 内容路径为Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+    "aesthetics": "外观与摆放。胡桃木桌面小框，内置电池。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌直销页显示加入购物车和美元标价，配送按结账站区。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。体积适合床头或办公桌，适合一张照片或小组件。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 体积适合床头或办公桌，适合一张照片或小组件。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "4 英寸 E Ink Spectra 6，400×600",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Wi-Fi 或蓝牙连接，KoKonna App 上传图片、共享和生成风格化画作。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "胡桃木桌面小框，内置电池。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KoKonna 品牌直销页",
+      "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+      "note": "单型号售价、外观、相册及生成工具。",
+      "kind": "product-source",
+      "imageUrl": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-4-wood.webp?v=41711385219114012671785514181",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "KoKonna 官方规格总表",
+      "url": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+      "note": "材质、屏幕像素、供电、无线和条码。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

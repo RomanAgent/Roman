@@ -1,0 +1,108 @@
+{
+  "id": "familink-4g-10",
+  "brand": "Familink",
+  "name": "4G Photo Frame 10″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10 英寸 1280 × 800 显示。",
+    "design": "传统桌摆框，品牌店提供不同饰面，附电源适配器和已配置 4G SIM。",
+    "sharing": "可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+    "subscription": "Wi-Fi 模式免费，美国版前三个月含 4G，而后 6.90 美元/月或 75.90 美元/年；欧洲单列定价。",
+    "insight": "内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。",
+    "priceAmount": 189.9,
+    "currency": "USD"
+  },
+  "tagline": "内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。",
+  "officialUrl": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+  "status": "on_sale",
+  "statusEvidence": "美国商品页显示购买入口，实际库存以结账时为准。",
+  "regions": [
+    "美国",
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 189.9",
+    "note": "2026-11-27 美国 Familink 官方价；欧洲官网列 219.90 欧元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。"
+  },
+  "highlights": [
+    "联网相框",
+    "10 英寸 1280 × 800 显示。",
+    "传统桌摆框，品牌店提供不同饰面，附电源适配器和已配置 4G SIM。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10 英寸 1280 × 800 显示。 可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280 × 800 显示。 内容路径为可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+    "aesthetics": "外观与摆放。传统桌摆框，品牌店提供不同饰面，附电源适配器和已配置 4G SIM。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国商品页显示购买入口，实际库存以结账时为准。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280 × 800 显示。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "传统桌摆框，品牌店提供不同饰面，附电源适配器和已配置 4G SIM。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Familink 美国官方 4G 相框商城",
+      "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+      "note": "美国硬件售价、SIM、规格和购买入口。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Familink 美国官方资费页",
+      "url": "https://www.familink.io/en/pricing/",
+      "note": "美国硬件价及蜂窝服务方案。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Familink 欧洲官方商城",
+      "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+      "note": "欧洲价格、款式和 SIM 服务。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

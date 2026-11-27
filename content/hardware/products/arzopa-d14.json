@@ -1,0 +1,100 @@
+{
+  "id": "arzopa-d14",
+  "brand": "Arzopa",
+  "name": "D14",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "D14",
+    "screen": "14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。",
+    "design": "复古饰面，带桌架，可壁挂和横竖自动旋转。",
+    "sharing": "Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+    "subscription": "品牌公布 App 和无限云端存储免费，支持离线显示机内内容。",
+    "insight": "售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。",
+    "priceAmount": 119.99,
+    "currency": "USD"
+  },
+  "tagline": "售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。",
+  "officialUrl": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+  "status": "on_sale",
+  "statusEvidence": "美国 Arzopa 官方目录列为有库存。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 119.99",
+    "note": "2026-11-27 美国 Arzopa 官网活动价，页面对照价 219.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。"
+  },
+  "highlights": [
+    "联网相框",
+    "D14",
+    "14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。",
+    "复古饰面，带桌架，可壁挂和横竖自动旋转。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。 Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。 内容路径为Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+    "aesthetics": "外观与摆放。复古饰面，带桌架，可壁挂和横竖自动旋转。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国 Arzopa 官方目录列为有库存。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "复古饰面，带桌架，可壁挂和横竖自动旋转。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arzopa D14 官方商品页",
+      "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+      "note": "屏幕、存储和指定地区零售报价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Arzopa 美国官方相框对比",
+      "url": "https://www.arzopa.com/collections/digital-photo-frames",
+      "note": "规格、官方款式和美国购买状态。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

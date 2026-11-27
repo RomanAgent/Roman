@@ -1,0 +1,100 @@
+{
+  "id": "aluratek-adpfd08f",
+  "brand": "Aluratek",
+  "name": "Aluratek 8 英寸做旧木纹离线相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "ADPFD08F",
+    "screen": "8 英寸彩色 LCD。",
+    "design": "做旧木纹外框，背面有控制按键及支架。",
+    "sharing": "用 USB 或 SD 卡启动照片轮播。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。",
+    "priceAmount": 44.99,
+    "currency": "USD"
+  },
+  "tagline": "家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。",
+  "officialUrl": "https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz",
+  "status": "needs_check",
+  "statusEvidence": "Walmart 美国目录可检索并显示价格，当前交付库存待确认。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 44.99",
+    "note": "Walmart 美国列表价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "用 USB 或 SD 卡启动照片轮播。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "ADPFD08F",
+    "8 英寸彩色 LCD。",
+    "做旧木纹外框，背面有控制按键及支架。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。用 USB 或 SD 卡启动照片轮播。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。8 英寸彩色 LCD。 用 USB 或 SD 卡启动照片轮播。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为8 英寸彩色 LCD。 内容路径为用 USB 或 SD 卡启动照片轮播。",
+    "aesthetics": "外观与摆放。做旧木纹外框，背面有控制按键及支架。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Walmart 美国目录可检索并显示价格，当前交付库存待确认。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "8 英寸彩色 LCD。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "用 USB 或 SD 卡启动照片轮播。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "做旧木纹外框，背面有控制按键及支架。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walmart Aluratek 目录",
+      "url": "https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz",
+      "note": "核对型号和美区挂牌价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Aluratek ADPFD08F 规格书",
+      "url": "https://files.bbystatic.com/b7p9FVUZQeAK273xizmMoA%3D%3D/777a08b4-1605-4f86-9b47-4687f3524048.pdf",
+      "note": "核对面板、背部按键和导入。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

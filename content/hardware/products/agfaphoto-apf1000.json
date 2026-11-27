@@ -1,0 +1,92 @@
+{
+  "id": "agfaphoto-apf1000",
+  "brand": "AgfaPhoto",
+  "name": "Realiview APF1000",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "APF1000",
+    "screen": "10 英寸 1280×800 LCD",
+    "design": "哑光黑框",
+    "sharing": "microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "保留日历与显示功能，可以按本地离线用途与 ONE 版比价。",
+    "priceAmount": 69.99,
+    "currency": "EUR"
+  },
+  "tagline": "保留日历与显示功能，可以按本地离线用途与 ONE 版比价。",
+  "officialUrl": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+  "status": "on_sale",
+  "statusEvidence": "品牌官方欧洲商品页列有一键购买。",
+  "regions": [
+    "法国",
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "EUR 69.99",
+    "note": "欧洲品牌官网价，促销与配送地区会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "APF1000",
+    "10 英寸 1280×800 LCD",
+    "哑光黑框"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是保留日历与显示功能，可以按本地离线用途与 ONE 版比价。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。10 英寸 1280×800 LCD microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280×800 LCD 内容路径为microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+    "aesthetics": "外观与摆放。哑光黑框 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌官方欧洲商品页列有一键购买。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。保留日历与显示功能，可以按本地离线用途与 ONE 版比价。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 保留日历与显示功能，可以按本地离线用途与 ONE 版比价。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280×800 LCD",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "microSD（最高 32 GB）或 USB；支持照片／视频、时钟和日历。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "哑光黑框",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AgfaPhoto Realiview APF1000 官网",
+      "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+      "note": "核对型号、屏幕、传输方式和品牌站价格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

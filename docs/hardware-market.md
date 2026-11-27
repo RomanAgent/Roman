@@ -1,14 +1,14 @@
 # 智能硬件目录
 
-核查日期：2026-11-06 · 收录 331 款 / 系列
+核查日期：2026-11-27 · 收录 636 款 / 系列
 
-> 面向个人、家庭和个人创作者的全球消费级AI硬件。销售、个人验配、正式预售、硬件租赁、付费预约与资格资助分别标明；预约和资助观察不计可订购数量。不同颜色、容量和同款套装合并，按独立需求与使用场景比较差异。企业专用设备及纯开发板保留专业档案。
+> 面向个人、家庭和个人创作者的全球消费级 AI 硬件，并设智能相框专题。销售、个人验配、正式预售、硬件租赁、付费预约与资格资助分别标明；预约和资助观察不计可订购数量。不同颜色、容量和同款套装合并，按独立需求与使用场景比较差异。企业专用设备及纯开发板保留专业档案。
 
 以核查日官方商店、消费购买/验配渠道与交付说明核验状态。C端身份依据最终个人/家庭使用场景及消费渠道，不因价格高或需要安装而自动排除。纯APP、无电子的识别道具、企业专用设备、普通自动化、只有发布或候补名单的项目不计入可订购消费产品统计。
 
 > 分析为基于公开资料的案头研究与 AI 辅助判断，未经用户访谈、销量审计或实物拆机。需求、画像、竞争冷门度、审美及商业机会均为研究假设，不是投资结论。
 
-[打开可筛选、对比的网页目录](https://romanagent.github.io/Roman/#hardware)
+[打开可筛选、对比的网页目录](https://romanagent.github.io/Roman/#hardware) · [智能相框专题](smart-frames.md)
 
 ## AI玩具
 
@@ -403,12 +403,322 @@
 | --- | --- | --- | --- |
 | [Amazon Echo Dot（2026）](hardware/amazon-echo-dot-2026.md) | 在售 | 美国Amazon官方渠道 | US$99.99 |
 | [Amazon Echo Studio with Home Camera](hardware/amazon-echo-studio-home-camera.md) | 在售 | 美国Amazon官方渠道 | US$249.99 |
-| [Amazon Echo Show 16](hardware/amazon-echo-show-16.md) | 预售 / 接受延期订单 | 美国Amazon预订 | 标准屏US$499.99；预售活动减US$100 |
-| [Amazon Alexa Photo Frame](hardware/amazon-alexa-photo-frame.md) | 在售 | 美国Amazon官方渠道 | US$199.99起 |
+| [Amazon Echo Show 16（2026）](hardware/amazon-echo-show-16.md) | 预售 / 接受延期订单 | 美国 | USD 499.99 |
 | [Enabot EBO Max](hardware/enabot-ebo-max.md) | 在售 | 新加坡品牌渠道 | S$889 |
 | [Google Home Speaker（2026）](hardware/google-home-speaker-2026.md) | 在售 | 美国Google Store | US$79.99（核查时活动价） |
 | [Hearth Display](hardware/hearth-family-display.md) | 在售 | 美国官网销售 | 硬件标价 US$699；页面促销 US$629.10 |
 | [Home Assistant Voice Preview Edition](hardware/home-assistant-voice-pe.md) | 在售 | Seeed全球渠道（配送地以结账为准） | US$59（所查Seeed渠道） |
+
+## 智能相框
+
+| 产品 | 销售状态 | 已查地区 | 价格参考 |
+| --- | --- | --- | --- |
+| [EDK-11T 数码相框](hardware/acronet-edk-11t.md) | 在售 | 韩国 | KRW 80,000 |
+| [AiMOR 10.1″ 32GB](hardware/aeezo-aimor-101.md) | 待复核 | 美国 | USD 68.99 |
+| [Frameo 10.1″ 16GB](hardware/aeezo-frameo-101.md) | 在售 | 美国 | USD 43.69 |
+| [AiMOR 15.6″ 32GB](hardware/aeezo-aimor-156.md) | 在售 | 美国 | USD 129.99 |
+| [Realiview APF700](hardware/agfaphoto-apf700.md) | 在售 | 法国、欧洲 | EUR 34.99 |
+| [Realiview APF700WIFI](hardware/agfaphoto-apf700wifi.md) | 在售 | 法国、欧洲 | EUR 59.99 |
+| [Realiview APF1000](hardware/agfaphoto-apf1000.md) | 在售 | 法国、欧洲 | EUR 69.99 |
+| [Realiview APF1000 Wi-Fi ONE](hardware/agfaphoto-apf1000-wi-fi-one.md) | 在售 | 法国、欧洲 | EUR 79.99 |
+| [Realiview APF1000WIFI](hardware/agfaphoto-apf1000wifi.md) | 在售 | 法国、欧洲 | EUR 119.99 |
+| [Realiview APF1000WIFIGL](hardware/agfaphoto-apf1000wifigl.md) | 在售 | 法国、欧洲 | EUR 99.99 |
+| [Realiview APF1560WIFI](hardware/agfaphoto-apf1560wifi.md) | 在售 | 法国、欧洲 | EUR 219.99 |
+| [Realiview APF1700WIFI](hardware/agfaphoto-apf1700wifi.md) | 在售 | 法国、欧洲 | EUR 249.99 |
+| [Realiview APF2400WIFI](hardware/agfaphoto-apf2400wifi.md) | 在售 | 法国、欧洲 | EUR 349.99 |
+| [Realiview APF3200WIFI](hardware/agfaphoto-apf3200wifi.md) | 在售 | 法国、欧洲 | EUR 499.99 |
+| [17″ 双频 Wi-Fi 触屏 32GB](hardware/aluratek-aws217f.md) | 在售 | 美国 | USD 149.99 |
+| [15″ 感应 Wi-Fi 触屏 32GB](hardware/aluratek-aws215f.md) | 在售 | 美国 | USD 127.49 |
+| [13.3″ 仿旧木框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf13f.md) | 在售 | 美国 | USD 97.49 |
+| [10.1″ Wi-Fi 触屏 16GB](hardware/aluratek-aws210f.md) | 在售 | 美国 | USD 74.99 |
+| [10.1″ 感应 Wi-Fi 触屏 32GB](hardware/aluratek-ackws10f.md) | 在售 | 美国 | USD 74.99 |
+| [10″ Wi-Fi 触屏 16GB](hardware/aluratek-aws10f.md) | 在售 | 美国 | USD 74.99 |
+| [10″ Wi-Fi 触屏 32GB](hardware/aluratek-awdmpf110f.md) | 在售 | 美国 | USD 74.99 |
+| [10″ Frametime Wi-Fi 触屏 8GB](hardware/aluratek-ashdpwm10s.md) | 在售 | 美国 | USD 59.99 |
+| [9″ 感应 Wi-Fi 触屏 16GB](hardware/aluratek-aws09f.md) | 在售 | 美国 | USD 52.49 |
+| [8″ Frametime Wi-Fi 触屏 16GB](hardware/aluratek-aws08f.md) | 在售 | 美国 | USD 44.99 |
+| [8″ 白框 Wi-Fi 触屏 16GB](hardware/aluratek-awdmpf8bb.md) | 在售 | 美国 | USD 44.99 |
+| [8″ Frametime Wi-Fi 触屏 8GB](hardware/aluratek-ashdpwm8s.md) | 在售 | 美国 | USD 44.99 |
+| [7″ Wi-Fi 触屏 8GB](hardware/aluratek-awdmpf107f.md) | 在售 | 美国 | USD 37.49 |
+| [15.6″ 全高清 Wi-Fi 触屏 16GB](hardware/aluratek-aws15f.md) | 待复核 | 美国 | USD 149.99 |
+| [13.5″ 3K 双频 Wi-Fi 触屏 32GB](hardware/aluratek-aws13f.md) | 待复核 | 美国 | USD 199.99 |
+| [10″ 仿旧木框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf10f.md) | 待复核 | 美国 | USD 79.99 |
+| [10″ 银色外框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf210f.md) | 待复核 | 美国 | USD 79.99 |
+| [11.6″ Wi-Fi 相框与实时视频通话](hardware/aluratek-aft11f.md) | 待复核 | 美国 | 暂无可核价格 |
+| [Aluratek 7 英寸离线相框](hardware/aluratek-adpf07sf.md) | 待复核 | 美国 | USD 34.99 |
+| [Aluratek 8 英寸离线相框](hardware/aluratek-adpf08sf.md) | 在售 | 美国 | USD 34.99 |
+| [Aluratek 8 英寸多媒体离线相框](hardware/aluratek-admpf108f.md) | 在售 | 美国 | USD 55.13 |
+| [Aluratek 8 英寸做旧木纹离线相框](hardware/aluratek-adpfd08f.md) | 待复核 | 美国 | USD 44.99 |
+| [Aluratek 10 英寸做旧木纹离线相框](hardware/aluratek-adpfd10f.md) | 在售 | 美国 | USD 52.49 |
+| [Aluratek 10 英寸 4GB 多媒体相框](hardware/aluratek-admpf310f.md) | 预售 / 接受延期订单 | 美国 | USD 79.99 |
+| [Aluratek 13.3 英寸换框离线相框](hardware/aluratek-admpfd13f.md) | 在售 | 美国 | USD 99.99 |
+| [Aluratek 15 英寸多媒体离线相框](hardware/aluratek-admpf315f.md) | 在售 | 美国 | USD 118.99 |
+| [Aluratek ePaper 13.3](hardware/aluratek-aeink13f.md) | 在售 | 美国 | USD 262.49 |
+| [Amazon Alexa Photo Frame](hardware/amazon-alexa-photo-frame.md) | 在售 | 美国 | USD 199.99 |
+| [Amazon Echo Show 15（2024）](hardware/amazon-echo-show-15-2024.md) | 待复核 | 美国 | USD 299.99 |
+| [Amazon Echo Show 21（2024）](hardware/amazon-echo-show-21-2024.md) | 待复核 | 美国 | USD 399.99 |
+| [AI Digital Photo Frame 10.1″](hardware/amivo-ai-frame-101.md) | 在售 | 美国 | USD 169 |
+| [Frameo WiFi Digital Picture Frame 10.1″](hardware/ankovo-frameo-10-1.md) | 待复核 | 沙特阿拉伯 | 暂无可核价格 |
+| [Neon Light Digital Photo Frame 10.1″](hardware/apolosign-neon-101.md) | 在售 | 美国 | USD 59 |
+| [Frameo 21.5″ 32GB](hardware/arktronic-frameo-215.md) | 在售 | 美国 | USD 219.99 |
+| [D10](hardware/arzopa-d10.md) | 在售 | 美国 | USD 89.99 |
+| [D14](hardware/arzopa-d14.md) | 在售 | 美国 | USD 119.99 |
+| [D14 Pro](hardware/arzopa-d14-pro.md) | 在售 | 美国 | USD 199.99 |
+| [D15](hardware/arzopa-d15.md) | 在售 | 欧洲 | EUR 159.99 |
+| [Carver 10″](hardware/aura-carver-10.md) | 在售 | 美国 | USD 139 |
+| [Carver Mat 10″](hardware/aura-carver-mat-10.md) | 在售 | 美国 | USD 139 |
+| [Parker 10″](hardware/aura-parker-10.md) | 在售 | 美国 | USD 199 |
+| [Aspen 12″](hardware/aura-aspen-12.md) | 在售 | 美国 | USD 199 |
+| [Walden 15″](hardware/aura-walden-15.md) | 在售 | 美国 | USD 249 |
+| [Stone 10″](hardware/aura-stone-10.md) | 在售 | 美国 | USD 129 |
+| [Astra 12″](hardware/aura-astra-12.md) | 在售 | 美国 | USD 399 |
+| [Aura Ink 10″](hardware/aura-ink-10.md) | 在售 | 美国 | USD 299 |
+| [Aura Ink 13″](hardware/aura-ink-13.md) | 在售 | 美国 | USD 449 |
+| [DigiFrame 1011 WiFi mobil](hardware/braun-1011.md) | 在售 | 德国、欧洲 | EUR 89.9 |
+| [DigiFrame 1020 WiFi Acryl](hardware/braun-1020.md) | 在售 | 德国、欧洲 | EUR 107 |
+| [DigiFrame 10B / 10W WiFi](hardware/braun-10b-10w.md) | 在售 | 德国、欧洲 | EUR 89.9 |
+| [DigiFrame 1019 WiFi](hardware/braun-1019.md) | 在售 | 德国、欧洲 | EUR 75.9 |
+| [DigiFrame 10X WiFi](hardware/braun-10x.md) | 在售 | 德国、欧洲 | EUR 119.01 |
+| [DigiFrame 1518 WiFi](hardware/braun-1518.md) | 在售 | 德国、欧洲 | EUR 179 |
+| [PhotoShare Frame v2 10.1″](hardware/brookstone-photoshare-101.md) | 待复核 | 美国 | 暂无可核价格 |
+| [PhotoShare Friends and Family 14″](hardware/brookstone-photoshare-14.md) | 待复核 | 美国 | USD 288.74 |
+| [DCF-010V(E) 无线数码相框](hardware/cabin-dcf-010v-e.md) | 在售 | 日本 | JPY 19,800 |
+| [DCF-010V2 无线数码相框](hardware/cabin-dcf-010v2.md) | 在售 | 日本 | JPY 26,400 |
+| [CPF1010IPS 触控云相框](hardware/camel-cpf1010ips.md) | 待复核 | 韩国 | KRW 110,420 |
+| [CPF1320IPS 云相框](hardware/camel-cpf1320ips.md) | 待复核 | 韩国 | KRW 189,050 |
+| [CEC1010W 智能日历电子相框](hardware/camel-cec1010w.md) | 待复核 | 韩国 | KRW 169,000 |
+| [PF8050IPS 8 英寸数字相框](hardware/camel-pf8050ips.md) | 在售 | 韩国 | KRW 65,000 |
+| [PF1040IPS 10 英寸数字相框](hardware/camel-pf1040ips.md) | 在售 | 韩国 | KRW 120,630 |
+| [PF1530IPS 15.6 英寸数字相框](hardware/camel-pf1530ips.md) | 在售 | 韩国 | KRW 203,150 |
+| [Frameo 16″ 32GB](hardware/canupdog-frameo-16.md) | 待复核 | 美国 | 暂无可核价格 |
+| [Canvia Digital Art Canvas](hardware/canvia-digital-art-canvas.md) | 待复核 | 美国 | USD 521 |
+| [Frame 10″](hardware/cozyla-frame-10.md) | 在售 | 美国 | USD 112 |
+| [Frame 17″](hardware/cozyla-frame-17.md) | 在售 | 美国 | USD 215.99 |
+| [Frame 32″](hardware/cozyla-frame-32.md) | 在售 | 美国 | USD 479.99 |
+| [PFF-725B](hardware/denver-pff-725b.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-3260](hardware/denver-pff-3260.md) | 在售 | 欧洲、德国 | EUR 398.99 |
+| [PFF-3263LW](hardware/denver-pff-3263lw.md) | 在售 | 欧洲、芬兰 | EUR 448.99 |
+| [PFF-1970](hardware/denver-pff-1970.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1503MK3](hardware/denver-pff-1503mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1012MK3](hardware/denver-pff-1012mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-2160](hardware/denver-pff-2160.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1504](hardware/denver-pff-1504.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-2162LW](hardware/denver-pff-2162lw.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1015MK2](hardware/denver-pff-1015mk2.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-2162LWMK2](hardware/denver-pff-2162lwmk2.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1505LW](hardware/denver-pff-1505lw.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1018](hardware/denver-pff-1018.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1021MK3](hardware/denver-pff-1021mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1515B](hardware/denver-pff-1515b.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1516](hardware/denver-pff-1516.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1519](hardware/denver-pff-1519.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1543](hardware/denver-pff-1543.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1023](hardware/denver-pff-1023.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1024MK3](hardware/denver-pff-1024mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1026](hardware/denver-pff-1026.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1034](hardware/denver-pff-1034.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1037MK3](hardware/denver-pff-1037mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1040](hardware/denver-pff-1040.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1042MK3](hardware/denver-pff-1042mk3.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1044](hardware/denver-pff-1044.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1063MK2](hardware/denver-pff-1063mk2.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1070](hardware/denver-pff-1070.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1081](hardware/denver-pff-1081.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [PFF-1082](hardware/denver-pff-1082.md) | 待复核 | 欧洲、丹麦 | 暂无可核价格 |
+| [SmartWiz+ art 电子纸相框](hardware/disign-smartwiz-art.md) | 待复核 | 美国、英国、德国 | 暂无可核价格 |
+| [Modern 10 Charm 10.1″ 16GB](hardware/dragon-touch-modern-10-charm.md) | 在售 | 美国 | USD 69.99 |
+| [WiFi Touch Screen 10.1″ 32GB](hardware/dragon-touch-10-1-32gb.md) | 在售 | 美国 | USD 79.99 |
+| [Classic 15 15.6″](hardware/dragon-touch-classic-15.md) | 在售 | 美国 | USD 99.99 |
+| [Classic 10 Elite 10″](hardware/dragon-touch-classic-10-elite.md) | 在售 | 美国 | USD 99.99 |
+| [Classic 21 21.5″](hardware/dragon-touch-classic-21-5.md) | 待复核 | 美国 | USD 249.99 |
+| [21.5″ WiFi Art Photo Frame](hardware/eco4life-cpf2210.md) | 在售 | 美国 | USD 299.99 |
+| [4G Photo Frame 10″](hardware/familink-4g-10.md) | 在售 | 美国、欧洲 | USD 189.9 |
+| [4G Photo Frame 7″](hardware/familink-4g-7.md) | 待复核 | 欧洲 | EUR 169.9 |
+| [10.1″ Wi-Fi 三边框版](hardware/fotostream-frameo-10-1.md) | 在售 | 澳大利亚 | AUD 148 |
+| [10.1″ Rechargeable Digital Photo Frame](hardware/fotostream-frameo-rechargeable.md) | 在售 | 澳大利亚 | AUD 269.95 |
+| [15.6″ Wi-Fi 三边框版](hardware/fotostream-frameo-15-6.md) | 待复核 | 澳大利亚 | AUD 229.95 |
+| [10.1 英寸 32 GB 智能电子相框](hardware/fpd-101-32-frame.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [VISO PHOTO 10](hardware/geemarc-visophoto10.md) | 待复核 | 英国、欧洲 | 暂无可核价格 |
+| [Google Nest Hub（第 2 代）](hardware/google-nest-hub-2.md) | 在售 | 美国 | USD 99.99 |
+| [Google Nest Hub Max](hardware/google-nest-hub-max.md) | 待复核 | 美国 | USD 229 |
+| [GH-WDF10A 无线数码相框](hardware/green-house-gh-wdf10a.md) | 在售 | 日本 | JPY 16,020 |
+| [GH-DF10A 10.1 英寸数码相框](hardware/green-house-gh-df10a.md) | 在售 | 日本 | JPY 9,980 |
+| [S7 CanvasTV（2026）](hardware/hisense-canvastv-s7sg.md) | 在售 | 美国 | USD 699.99 |
+| [Magic Frame Classic 10.1″](hardware/homture-magic-frame-classic-101.md) | 在售 | 美国 | USD 69.99 |
+| [Magic Frame 10.1″](hardware/homture-magic-frame-101.md) | 在售 | 美国 | USD 139.99 |
+| [13.3″ Color E-Paper Art Frame](hardware/huessen-color-epaper-133.md) | 在售 | 美国 | USD 299.99 |
+| [Nest 7.09 英寸](hardware/inkjoy-nest-7.md) | 待复核 | 跨境官网 | USD 149 |
+| [Muse 10 英寸](hardware/inkjoy-muse-10.md) | 待复核 | 跨境官网 | USD 379 |
+| [Muse 13.3 英寸](hardware/inkjoy-muse-133.md) | 待复核 | 跨境官网 | USD 469 |
+| [Gallery 28.5 英寸](hardware/inkjoy-gallery-285.md) | 待复核 | 跨境官网 | USD 1,999 |
+| [Affresco 13.3″](hardware/inkposter-affresco-13-3.md) | 待复核 | 美国、欧洲 | USD 449 |
+| [Affresco 31.5″](hardware/inkposter-affresco-31-5.md) | 在售 | 美国、欧洲 | USD 1,549 |
+| [Tela 28.5″](hardware/inkposter-tela-28-5.md) | 在售 | 美国、欧洲 | USD 2,199 |
+| [Tela 40.5″](hardware/inkposter-tela-40-5.md) | 在售 | 美国、欧洲 | USD 4,200 |
+| [Duna 40.5″](hardware/inkposter-duna-40-5.md) | 付费预约 · 非正式订单 | 美国、欧洲 | USD 6,500 |
+| [Kodak SlideTag](hardware/kodak-slidetag.md) | 在售 | 美国、中国台湾 | USD 34.99 |
+| [Frameo 10.1 英寸三边框款（16 GB）](hardware/kogan-frameo-10-1-3-frames.md) | 在售 | 澳大利亚 | AUD 79.99 |
+| [Frameo 10.1 英寸 Slim Bezel（32 GB）](hardware/kogan-frameo-10-1-slim-32gb.md) | 在售 | 澳大利亚 | AUD 79.99 |
+| [Frameo 15.6 英寸 黑框（16 GB）](hardware/kogan-frameo-15-6-16gb.md) | 在售 | 澳大利亚 | AUD 159 |
+| [Frameo 15.6 英寸 棕框（32 GB）](hardware/kogan-frameo-15-6-32gb.md) | 在售 | 澳大利亚 | AUD 139 |
+| [Frameo 21.5 英寸 Blackened Oak（32 GB）](hardware/kogan-frameo-21-5-32gb.md) | 在售 | 澳大利亚 | AUD 239 |
+| [Frameo 32 英寸 木框（32 GB）](hardware/kogan-frameo-32-32gb.md) | 在售 | 澳大利亚 | AUD 439 |
+| [Frameo 10.1 英寸可充电木框（32 GB）](hardware/kogan-frameo-10-1-battery.md) | 在售 | 澳大利亚 | AUD 159 |
+| [Frameo 10.1 英寸木框（32 GB）](hardware/kogan-frameo-10-1-32gb-wood.md) | 待复核 | 澳大利亚 | 暂无可核价格 |
+| [AI 电子纸画框 4 英寸迷你款](hardware/kokonna-ai-e-ink-4.md) | 在售 | 澳大利亚 | USD 124 |
+| [AI 电子纸画框 7.3 英寸款](hardware/kokonna-ai-e-ink-73.md) | 在售 | 中国大陆、澳大利亚 | USD 249 |
+| [AI 电子纸画框 13.3 英寸款](hardware/kokonna-ai-e-ink-133.md) | 在售 | 中国大陆、澳大利亚 | USD 499 |
+| [AI 电子纸画框 28.5 英寸 Gallery 款](hardware/kokonna-ai-e-ink-285.md) | 在售 | 澳大利亚 | USD 2,399 |
+| [Layer Canvas](hardware/layer-canvas.md) | 付费预约 · 非正式订单 | 美国 | USD 6,999 |
+| [Gallery TV with Frame（2026）](hardware/lg-gallery-tv-frame-2026.md) | 在售 | 美国 | USD 1,299.99 |
+| [10.1″ Wi-Fi Digital Photo Frame](hardware/lifelong-llepf09.md) | 待复核 | 印度 | INR 5,199 |
+| [Looking Glass musubi](hardware/looking-glass-musubi.md) | 待复核 | 美国 | USD 149 |
+| [Loop 10.1″](hardware/loop-10.md) | 待复核 | 美国 | USD 149.99 |
+| [Loop Pro 11″](hardware/loop-pro-11.md) | 待复核 | 美国 | USD 199.99 |
+| [Loop Pro 15.6″](hardware/loop-pro-15.md) | 待复核 | 美国 | USD 299.99 |
+| [Marco Digital 10.1″](hardware/lovesmart-zn-dp1002.md) | 在售 | 智利 | CLP 62,990 |
+| [Smart Wi-Fi LCD 10″](hardware/minolta-mn632.md) | 待复核 | 巴西 | 暂无可核价格 |
+| [mnk020 人感 Wi-Fi 数码相框](hardware/moonka-mnk020.md) | 在售 | 日本 | JPY 10,500 |
+| [mnk025-N 10.1 英寸 Wi-Fi 数码相框](hardware/moonka-mnk025-n.md) | 在售 | 日本 | JPY 9,990 |
+| [mnk028 10.1 英寸 Frameo 相框](hardware/moonka-mnk028.md) | 在售 | 日本 | JPY 10,800 |
+| [mnk029 15.6 英寸 Wi-Fi 相框](hardware/moonka-mnk029.md) | 在售 | 日本 | JPY 24,800 |
+| [mnk029-F-32 15.6 英寸 Frameo 相框](hardware/moonka-mnk029-f-32.md) | 在售 | 日本 | JPY 24,800 |
+| [mnk041 21.5 英寸 Frameo 相框](hardware/moonka-mnk041.md) | 在售 | 日本 | JPY 36,800 |
+| [mnk023-n 7 英寸数码相框](hardware/moonka-mnk023-n.md) | 在售 | 日本 | JPY 6,580 |
+| [Gallery T2 MBSSP01](hardware/morningblues-t2.md) | 在售 | 美国、国际 | USD 649 |
+| [Muse Frame 2 10 英寸](hardware/muse-frame-2-10.md) | 在售 | 美国、跨境直邮 | USD 299.25 |
+| [Muse Frame 2 32 英寸](hardware/muse-frame-2-32.md) | 在售 | 美国、跨境直邮 | USD 1,019.15 |
+| [Muse Frame 2 55 英寸](hardware/muse-frame-2-55.md) | 在售 | 美国、跨境直邮 | USD 1,799.25 |
+| [Muse Frame 2 33 英寸方形](hardware/muse-frame-2-33-square.md) | 在售 | 美国、跨境直邮 | USD 1,999.2 |
+| [Frame Clario](hardware/myfirst-frame-clario.md) | 在售 | 美国 | USD 79.99 |
+| [Frame Live](hardware/myfirst-frame-live.md) | 在售 | 美国 | USD 89.99 |
+| [Frame Doodle](hardware/myfirst-frame-doodle.md) | 在售 | 美国 | USD 79.99 |
+| [Meural WiFi Photo Frame MC315GDW](hardware/netgear-meural-mc315.md) | 待复核 | 英国、美国 | 暂无可核价格 |
+| [Meural Canvas II MC321](hardware/netgear-meural-mc321.md) | 待复核 | 美国 | 暂无可核价格 |
+| [Meural Canvas II MC327](hardware/netgear-meural-mc327.md) | 待复核 | 美国 | USD 699.99 |
+| [Classic 10.1″](hardware/nixplay-w10p.md) | 在售 | 美国 | USD 99.99 |
+| [Modern 10.1″](hardware/nixplay-w10k.md) | 在售 | 美国 | USD 152 |
+| [Big Classic 15.6″](hardware/nixplay-w15p.md) | 在售 | 美国 | USD 329.99 |
+| [Frameo 15.6″ 64GB](hardware/nusican-frameo-156-64gb.md) | 在售 | 美国 | USD 99.99 |
+| [2K 11″](hardware/pexar-2k-11.md) | 在售 | 美国 | USD 129.19 |
+| [VivKeep Pro 11″](hardware/pexar-vivkeep-pro-11.md) | 在售 | 美国 | USD 149.99 |
+| [VivKeep Pro 12.5″](hardware/pexar-vivkeep-pro-125.md) | 在售 | 美国 | USD 249.99 |
+| [Starlight 15.6″](hardware/pexar-starlight-156.md) | 在售 | 美国 | USD 299.99 |
+| [Terra 10.1″](hardware/pexar-terra-101.md) | 在售 | 美国 | USD 113.99 |
+| [Frame 10.1″](hardware/pexar-frame-101.md) | 待复核 | 美国 | USD 149.99 |
+| [Lite 10″](hardware/photospring-lite-10.md) | 在售 | 美国 | USD 89 |
+| [Classic 10″](hardware/photospring-classic-10.md) | 在售 | 美国 | USD 109 |
+| [View Battery Powered 10″](hardware/photospring-view-10.md) | 在售 | 美国 | USD 139 |
+| [PicPak 迷你电子纸相框](hardware/picpak-e-ink-photo-frame.md) | 在售 | 中国香港、跨境官网 | HKD 568 |
+| [Pinpin 10.1 英寸云相框](hardware/pintura-pinpin-101.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [Pinpin 10.1 英寸旗舰电池升级款](hardware/pintura-pinpin-101-battery.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [Pinpin 13.3 英寸云相框](hardware/pintura-pinpin-133.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [Pinpin 16 英寸云相框](hardware/pintura-pinpin-16.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [LUX 10″](hardware/pix-star-lux-10.md) | 在售 | 美国 | USD 139.99 |
+| [LUX 15″](hardware/pix-star-lux-15.md) | 预售 / 接受延期订单 | 美国 | USD 219.99 |
+| [LUX 17″](hardware/pix-star-lux-17.md) | 预售 / 接受延期订单 | 美国 | USD 259.99 |
+| [14.1″ Wi-Fi Digital Picture Frame](hardware/proscan-elite-pedpf1400.md) | 在售 | 美国 | USD 84.99 |
+| [10.1″ Wi-Fi Digital Photo Frame](hardware/radioshack-6301722.md) | 在售 | 美国 | USD 77.99 |
+| [Uhale WiFi Digital Photo Frame 10.1″](hardware/rca-uhale-101.md) | 在售 | 美国 | USD 63.99 |
+| [Ringlet 10″](hardware/reflection-ringlet-10.md) | 在售 | 美国、英国、欧洲、中国台湾 | USD 199 |
+| [Skipper 13.3″](hardware/reflection-skipper-13-3.md) | 在售 | 美国、英国、欧洲、中国台湾 | USD 299.99 |
+| [Smart Frame WiFi 100](hardware/rollei-100.md) | 在售 | 德国、欧洲 | EUR 63.95 |
+| [Smart Frame WiFi 103](hardware/rollei-103.md) | 待复核 | 德国、欧洲 | EUR 69.99 |
+| [Smart Frame WiFi 105](hardware/rollei-105.md) | 在售 | 德国、欧洲 | EUR 177 |
+| [Smart Frame WiFi 107](hardware/rollei-107.md) | 在售 | 德国、欧洲 | EUR 153 |
+| [Smart Frame WiFi 108](hardware/rollei-108.md) | 待复核 | 德国、欧洲 | EUR 177 |
+| [Smart Frame WiFi 109](hardware/rollei-109.md) | 在售 | 德国、欧洲 | EUR 99.99 |
+| [Smart Frame WiFi 110](hardware/rollei-110.md) | 在售 | 德国、欧洲 | EUR 99.99 |
+| [Smart Frame WiFi 1010](hardware/rollei-1010.md) | 在售 | 德国、欧洲 | EUR 153 |
+| [Smart Frame WiFi 151](hardware/rollei-151.md) | 待复核 | 德国、欧洲 | EUR 199 |
+| [Smart Frame WiFi 152](hardware/rollei-152.md) | 待复核 | 德国、欧洲 | EUR 143.95 |
+| [Smart Frame WiFi 212](hardware/rollei-212.md) | 在售 | 德国、欧洲 | EUR 272.95 |
+| [The Frame（2026）](hardware/samsung-the-frame-2026.md) | 在售 | 美国 | USD 1,199.99 |
+| [The Frame Pro（2026）](hardware/samsung-the-frame-pro-2026.md) | 在售 | 美国 | USD 1,499.99 |
+| [Frameo 15.6″ 32GB](hardware/sbusfgt-frameo-156.md) | 待复核 | 美国 | 暂无可核价格 |
+| [PhotoShare Gallery 10.1″](hardware/simply-smart-home-gallery-101.md) | 待复核 | 美国 | 暂无可核价格 |
+| [MyLuma LED PhotoShare 7″](hardware/simply-smart-home-myluma-7.md) | 在售 | 美国 | 暂无可核价格 |
+| [PhotoShare Resin 10″](hardware/simply-smart-home-resin-10.md) | 待复核 | 美国 | 暂无可核价格 |
+| [PhotoShare Original 8″](hardware/simply-smart-home-photoshare-original-8.md) | 待复核 | 美国 | 暂无可核价格 |
+| [Frame 10″](hardware/skylight-frame-10.md) | 在售 | 美国 | USD 139.99 |
+| [Frame 15″](hardware/skylight-frame-15.md) | 在售 | 美国 | USD 299.99 |
+| [Frame 2 10″](hardware/skylight-frame-2-10.md) | 在售 | 美国 | USD 189.99 |
+| [10″ WiFi Digital Photo Frame（16 GB）](hardware/snug-frameo-10.md) | 在售 | 南非 | ZAR 1,899 |
+| [10.1″ Digital Photo Frame](hardware/sonicgrace-sdpf10s.md) | 在售 | 美国 | USD 49.99 |
+| [Portarretratos digital Wi-Fi 10″](hardware/steren-dfr-101ne.md) | 在售 | 墨西哥 | MXN 1,249 |
+| [AI Art Frame 7.3 英寸](hardware/switchbot-ai-art-frame-73.md) | 在售 | 日本 | JPY 24,800 |
+| [AI Art Frame 13.3 英寸](hardware/switchbot-ai-art-frame-133.md) | 在售 | 日本 | JPY 59,800 |
+| [AI Art Frame 31.5 英寸](hardware/switchbot-ai-art-frame-315.md) | 在售 | 日本 | JPY 249,800 |
+| [AI Art Frame 2 7.1 英寸](hardware/switchbot-ai-art-frame-2-71.md) | 预售 / 接受延期订单 | 日本 | JPY 29,980 |
+| [AI Art Frame 2 13.3 英寸](hardware/switchbot-ai-art-frame-2-133.md) | 预售 / 接受延期订单 | 日本 | JPY 69,800 |
+| [AI Art Frame 2 31.5 英寸](hardware/switchbot-ai-art-frame-2-315.md) | 预售 / 接受延期订单 | 日本 | JPY 269,800 |
+| [A300L Designer Series Picture Frame TV（2026）](hardware/tcl-a300l-designer.md) | 在售 | 美国 | USD 799.99 |
+| [Frame](hardware/trmnl-frame.md) | 预售 / 接受延期订单 | 美国、加拿大、澳大利亚、墨西哥 | USD 1,299 |
+| [Snap 无电池磁吸电子相框](hardware/vidabay-snap.md) | 在售 | 日本、美国、跨境官网 | JPY 5,999 |
+| [Duo](hardware/vidabay-duo.md) | 预售 / 接受延期订单 | 美国、国际 | USD 52.24 |
+| [Textura 27″](hardware/vieunite-textura-27.md) | 在售 | 英国 | GBP 490 |
+| [Scene Series 10.1″](hardware/volkano-scene-10-1.md) | 在售 | 南非 | ZAR 1,099 |
+| [10.1″ WiFi Digital Photo Frame](hardware/xelectron-wifi-10-1.md) | 待复核 | 印度 | INR 5,990 |
+| [15.6″ Large Digital Photo Frame](hardware/xelectron-frameo-15-6.md) | 在售 | 印度 | INR 11,990 |
+| [21.5″ Large Digital Photo Frame](hardware/xelectron-frameo-21-5.md) | 待复核 | 印度 | INR 17,990 |
+| [7″ Digital Photo Frame with HD Display](hardware/xelectron-offline-7.md) | 在售 | 印度 | INR 2,490 |
+| [8″ IPS LED Digital Photo Frame](hardware/xelectron-offline-8-wood.md) | 在售 | 印度 | INR 3,999 |
+| [Frameo WiFi Digital Picture Frame 10.1″](hardware/xiuwoo-frameo-10-1.md) | 在售 | 阿联酋 | 暂无可核价格 |
+| [쑥쑥찰칵 自动同步数码相框](hardware/jejememe-jmf-10a1.md) | 在售 | 韩国 | KRW 159,000 |
+| [Wibaily 家庭云相框](hardware/wibaily-frame.md) | 待复核 | 韩国 | KRW 147,000 |
+| [10 英寸 Wi-Fi 智能相框](hardware/premio-ym-df1003.md) | 待复核 | 韩国 | KRW 114,400 |
+| [15.6 英寸大屏 Wi-Fi 智能相框](hardware/premio-ym-df1501.md) | 待复核 | 韩国 | KRW 199,000 |
+| [BOE 画屏 S3 Pro](hardware/boe-igallery-s3-pro.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [BOE 画屏 S3](hardware/boe-igallery-s3.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [BOE 画屏 S2](hardware/boe-igallery-s2.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [BOE 画屏 P1](hardware/boe-igallery-p1.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [BOE 画屏 M1](hardware/boe-igallery-m1.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [BOE 画屏 E1](hardware/boe-igallery-e1.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [10.1 英寸 AI 日历数码相框](hardware/aoc-ai-calendar-frame-101.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [F7 彩色电子纸相框](hardware/bigme-f7.md) | 在售 | 跨境官网 | USD 89 |
+| [F7 Pro 彩色电子纸相框](hardware/bigme-f7-pro.md) | 在售 | 跨境官网 | USD 99 |
+| [F8 彩色电子纸相框](hardware/bigme-f8.md) | 在售 | 跨境官网 | USD 109 |
+| [F13 彩色电子纸相框](hardware/bigme-f13.md) | 在售 | 跨境官网 | USD 269 |
+| [Toast 墨水屏相纸](hardware/insta360-toast.md) | 在售 | 中国大陆 | CNY 429 |
+| [KDP07-N01 离线数码相框](hardware/keian-kdp07-n01.md) | 在售 | 日本 | JPY 5,220 |
+| [KDP10.1-N01 离线数码相框](hardware/keian-kdp101-n01.md) | 在售 | 日本 | JPY 5,830 |
+| [KDP10-H01 离线数码相框](hardware/keian-kdp10-h01.md) | 在售 | 日本 | JPY 7,150 |
+| [RCF-1561P 数码相框](hardware/kodak-rcf-1561p.md) | 在售 | 中国香港 | HKD 980 |
+| [RCF-1012W 数码相框](hardware/kodak-rcf-1012w.md) | 在售 | 中国香港、中国台湾 | HKD 690 |
+| [RCF-1005P 数码相框](hardware/kodak-rcf-1005p.md) | 在售 | 中国香港、中国大陆 | HKD 780 |
+| [RWF-141 数码相框](hardware/kodak-rwf-141.md) | 在售 | 中国香港 | HKD 1,289 |
+| [RDPF-1028C 数码相框](hardware/kodak-rdpf-1028c.md) | 在售 | 中国香港 | HKD 450 |
+| [RCF-1013 数码相框](hardware/kodak-rcf-1013.md) | 在售 | 中国香港 | HKD 799 |
+| [RWF-127V 数码相框](hardware/kodak-rwf-127v.md) | 在售 | 中国香港 | HKD 979 |
+| [WF-173V 数码相框](hardware/kodak-wf-173v.md) | 在售 | 中国香港 | HKD 2,299 |
+| [RCF-1029 数码相框](hardware/kodak-rcf-1029.md) | 在售 | 中国香港 | HKD 999 |
+| [RCF-1018W 数码相框](hardware/kodak-rcf-1018w.md) | 在售 | 中国台湾 | TWD 4,500 |
+| [RWF-109V 数码相框](hardware/kodak-rwf-109v.md) | 在售 | 中国台湾 | TWD 6,990 |
+| [RCF-1013W 数码相框](hardware/kodak-rcf-1013w.md) | 在售 | 中国台湾 | TWD 4,990 |
+| [RDPF-708C 数码相框](hardware/kodak-rdpf-708c.md) | 在售 | 中国台湾 | TWD 2,699 |
+| [RCF-702W 数码相框](hardware/kodak-rcf-702w.md) | 在售 | 中国台湾 | TWD 3,699 |
+| [13.3 英寸全彩墨水屏艺术相框](hardware/qiyi-art-frame-133.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [28.5 英寸全彩墨水屏艺术相框](hardware/qiyi-art-frame-285.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [1001p 云相框](hardware/thomson-1001p.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [Times Frame 透明智能桌面相框](hardware/divoom-times-frame.md) | 在售 | 跨境官网 | USD 199.99 |
+| [DPS10 智能云相框](hardware/aigo-dps10.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [DPS10PRO 触屏数码相框](hardware/aigo-dps10-pro.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [DPS80 数码相框](hardware/aigo-dps80.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [DPS85 复古智能云相框](hardware/aigo-dps85.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [DP16 15.6 英寸智能相框](hardware/aigo-dp16.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [702P 数码相框](hardware/urain-702p.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [106F 触屏数码相框](hardware/urain-106f.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [106P 数码相框](hardware/urain-106p.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [102 数码相框](hardware/urain-102.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [105W 实木数码相框](hardware/urain-105w.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [15.6 英寸触屏云相框](hardware/urain-156-wifi.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [D10 智能相框](hardware/lenovo-d10.md) | 在售 | 中国大陆 | CNY 539 |
+| [10.1 英寸 Wi-Fi 数码相框 32 GB](hardware/greatwall-101-wifi-frame.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [15.6 英寸 Wi-Fi 数码相框 32 GB](hardware/greatwall-156-wifi-frame.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [10.1 英寸木框智能云相册](hardware/nishi-frame-101.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [10.1 英寸 Pro 电池款智能云相册](hardware/nishi-frame-101-pro.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [13.5 英寸 3K 智能云相册](hardware/nishi-frame-135-3k.md) | 待复核 | 中国大陆 | 暂无可核价格 |
+| [15.6 英寸 64 GB 智能云相册](hardware/nishi-frame-156.md) | 待复核 | 中国大陆 | 暂无可核价格 |
 
 ## 家庭能源
 
@@ -507,7 +817,7 @@
 
 | 产品 | 销售状态 | 已查地区 | 价格参考 |
 | --- | --- | --- | --- |
-| [Looking Glass Go（白色版）](hardware/looking-glass-go.md) | 在售 | 美国、加拿大、欧洲、日本等商店支持地区 | 官方白色版US$199（参考US$299） |
+| [Looking Glass Go](hardware/looking-glass-go.md) | 在售 | 美国 | USD 199 |
 | [Samsung Odyssey 3D G90XF（27英寸）](hardware/samsung-odyssey-3d-g90xf.md) | 在售 | 英国（本轮核实官方可购） | 英国官网£1,499 |
 
 ## 灯光与环境表达
@@ -523,5 +833,7 @@
 - **用户与供应链实证**：尚未开展实物拆机、销量审计和用户访谈；公开资料与需求假设保持区分。
 
 - **消费适配边界**：医疗/助听类只收个人最终使用且有消费或验配渠道的设备，不能将厂商效果宣称当临床验证。
+
+- **智能相框**：优先核查公开型号、价格和交付条件。区域零售、白牌及换牌商品数量随渠道波动。
 
 [研究方法](hardware-methodology.md) · [项目首页](../README.md)

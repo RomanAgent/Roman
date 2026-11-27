@@ -1,0 +1,3030 @@
+[
+  {
+    "id": "aura-carver-10",
+    "brand": "Aura",
+    "name": "Carver 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 139,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价，原价 149 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 LCD，触控条，内置扬声器。",
+    "design": "炭黑或粉白边框，横向桌摆；可将两张竖图并排。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "用横向面板并排显示竖图，适合混合手机拍摄方向的家庭相册。",
+    "sources": [
+      {
+        "title": "Aura Carver 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-gravel",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/CARVER_GRAVEL/product-image--1-57c477c999ae6a4cb64a0f24c6e7184da557d2e3e71d792f75e87bebc56bf3ac.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-carver-mat-10",
+    "brand": "Aura",
+    "name": "Carver Mat 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 139,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价，原价 179 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 LCD，触控条，内置扬声器。",
+    "design": "炭黑或砂岩色外框，纸纹卡纸内衬，横向桌摆。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "与 Carver 的屏幕和分享功能相同，纸纹内衬更接近冲印照片的装裱效果。",
+    "sources": [
+      {
+        "title": "Aura Carver Mat 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-mat",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/CARVER_MAT/product-image--1-6ca5558154e7621a97451bfab9ea1f8aff94acf32968ae55e8d1226e5f106733.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-parker-10",
+    "brand": "Aura",
+    "name": "Parker 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 199,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价。"
+    },
+    "screen": "10.2 英寸 1280 × 960 防眩光 LCD，4:3，自动旋转。",
+    "design": "石板色或石灰石色竖纹边框，支持横竖桌摆。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "比同尺寸横摆的 Carver 更适合展示整张竖向人像。",
+    "sources": [
+      {
+        "title": "Aura Parker 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/PARKER_REEDED_SLATE/product-image--1-8afdcc3db6595f4292c0d5461caddb7085a6b23dc12da4ad39a8934ba4e29371.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-aspen-12",
+    "brand": "Aura",
+    "name": "Aspen 12″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 199,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价，原价 229 美元。"
+    },
+    "screen": "12 英寸 1600 × 1200 防眩光 LCD，4:3，自动旋转。",
+    "design": "碳黑或砂岩色外框，纸纹卡纸，约 1.1 英寸厚，横竖桌摆。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "1600 × 1200 和 4:3 组合适合以家庭手机照片为主、摆放空间有限的用户。",
+    "sources": [
+      {
+        "title": "Aura Aspen 12″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/ASPEN_INK_MAT/product-image--1-70ca7fa431bf4c69d9ffa4d32d806de9cf22b44d2992d891a5185a87e4fdcc9c.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-walden-15",
+    "brand": "Aura",
+    "name": "Walden 15″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 249,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价，原价 299 美元。"
+    },
+    "screen": "15 英寸 1600 × 1200 防眩光 LCD，4:3，自动旋转。",
+    "design": "碳黑或砂岩色外框，纸纹卡纸，横竖桌摆或使用随附挂钩壁挂。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "比 Aspen 更适合隔着客厅观看或壁挂，同分辨率意味着近看像素密度较低。",
+    "sources": [
+      {
+        "title": "Aura Walden 15″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/WALDEN_INK_MAT/product-image--1-00abb7e0480f9ede62cf6be5bbbb5991e881ebab6719b42d7bec5742d403fd24.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-stone-10",
+    "brand": "Aura",
+    "name": "Stone 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国 Aura 官网标注已补货、库存仅剩少量。",
+    "price": {
+      "amount": 129,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价，原价 199 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 LCD，横向显示。",
+    "design": "Boulder 石感纹理限量外框，横向桌摆；包装可能标 Carver。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "与 Carver 同规格，单独收录限量外框设计；补货为少量，价格按商品页快照。",
+    "sources": [
+      {
+        "title": "Aura Stone 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/stone-boulder",
+        "note": "官方产品定价及设计。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/STONE_BOULDER/product-image--1-2452714e06bc2ac0aee3730ad2d9f21792fc54a345e6dd84ace84b7ffa31f602.jpg"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-astra-12",
+    "brand": "Aura",
+    "name": "Astra 12″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 399,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网显示价。"
+    },
+    "screen": "12 英寸 1600 × 1200 防眩光 LCD，4:3。",
+    "design": "月光石白金属质感外框，纸纹内衬镶 Swarovski 水晶，附专用桌架。",
+    "sharing": "Aura App 邀请多人上传照片和短视频；支持相框邮件、网页上传，以及 iCloud 或 Google Photos 相簿同步，美国和加拿大支持短信传照片。",
+    "subscription": "免费无限相片和视频存储，无需订阅。",
+    "insight": "相比 Aspen，价格差主要体现于水晶装饰与专用支架，适合婚礼礼赠及陈设。",
+    "sources": [
+      {
+        "title": "Aura Astra 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+        "note": "售价、屏幕分辨率及水晶边饰。"
+      },
+      {
+        "title": "Aura Astra 官方发布",
+        "url": "https://ca.auraframes.com/news/meet-astra-our-brilliant-12-frame-featuring-swarovski-r-crystals",
+        "note": "品牌发布稿确认 Aura 官网及 Bloomingdale’s 发售、售价以及饰面。"
+      },
+      {
+        "title": "Aura 美国官网相框商城",
+        "url": "https://auraframes.com/shop-frames?country_set=US",
+        "note": "美国官方在售系列及报价。"
+      }
+    ]
+  },
+  {
+    "id": "aura-ink-10",
+    "brand": "Aura",
+    "name": "Aura Ink 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 299,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网活动价，原价 349 美元。"
+    },
+    "screen": "10 英寸彩色 E Ink 电子纸，1600 × 1200，200 PPI，自适应前光。",
+    "design": "石墨色边框、深色亚麻纹内衬，约 0.8 英寸厚，横竖桌摆或壁挂；可充电无线使用。",
+    "sharing": "用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "subscription": "免费无限相片存储，无需订阅。",
+    "insight": "与 13 英寸同分辨率，较小的面板更适合近看；刷新次数和前光设置会影响续航。",
+    "sources": [
+      {
+        "title": "Aura Ink 10 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+        "note": "售价、材质、刷新频率及标称续航。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE_10/product-image--1-8ad52b0e071420c2cf36abeff80ef21bcfc922f2d20496fb1dd7a5e50dfe492e.jpg"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "aura-ink-13",
+    "brand": "Aura",
+    "name": "Aura Ink 13″",
+    "market": [
+      "美国"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 449,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Aura 官网活动价，原价 499 美元。"
+    },
+    "screen": "13 英寸彩色 E Ink 电子纸，1600 × 1200，150 PPI，自适应前光。",
+    "design": "石墨色边框、纸纹卡纸内衬，约 0.6 英寸厚，横竖桌摆或壁挂；可充电无线使用。",
+    "sharing": "用 Aura App 管理照片；每日可设 1 至 12 次换图。不播放视频。",
+    "subscription": "免费无限相片存储，无需订阅。",
+    "insight": "尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。",
+    "sources": [
+      {
+        "title": "Aura Ink 13 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+        "note": "售价、材质、刷新频率及标称续航。",
+        "imageUrl": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE/product-image--1-23351070a67b46b79ddba86c2b58abedae2015ae2a128bd9127e47b43b5b8250.jpg"
+      },
+      {
+        "title": "Aura 官方机型对比",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose",
+        "note": "各型号面板、分辨率、摆放、连接和分享功能。"
+      }
+    ]
+  },
+  {
+    "id": "skylight-frame-10",
+    "brand": "Skylight",
+    "name": "Frame 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 139.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Skylight 官网商品展示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏。",
+    "design": "宽边框与支架，横竖自动旋转，可选黑、银、白、金色。",
+    "sharing": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "subscription": "基础照片传输免费；视频、相册组织和高级 App 控制属于可选 Frame Plus。",
+    "insight": "家人可用邮件发照片，送礼时也可以先预载，收件人设置步骤较少。",
+    "sources": [
+      {
+        "title": "Skylight Frame 10″ 美国官方商品页",
+        "url": "https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame",
+        "note": "官方商品报价、购买入口和设备规格。",
+        "imageUrl": "https://us.manage.myskylight.com/cdn/shop/files/00_Close-Up_10_Black_Frame_600x800.jpg?v=1765486753"
+      },
+      {
+        "title": "Skylight 官方 Frame 与 Frame 2 对比",
+        "url": "https://myskylight.com/en-ca/frame-2",
+        "note": "尺寸、磁吸框、抗眩光、触控和 Frame Plus 功能。"
+      }
+    ]
+  },
+  {
+    "id": "skylight-frame-15",
+    "brand": "Skylight",
+    "name": "Frame 15″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Skylight 官网商品展示价。"
+    },
+    "screen": "15 英寸 1920 × 1080 触屏，16GB 机内存储。",
+    "design": "黑色宽边框与支架，支持横竖自动旋转。",
+    "sharing": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "subscription": "基础照片传输免费；视频、相册组织和高级 App 控制属于可选 Frame Plus。",
+    "insight": "适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。",
+    "sources": [
+      {
+        "title": "Skylight Frame 15″ 美国官方商品页",
+        "url": "https://myskylight.com/products/the-skylight-frame-15/",
+        "note": "官方商品报价、购买入口和设备规格。"
+      },
+      {
+        "title": "Skylight 官方 Frame 与 Frame 2 对比",
+        "url": "https://myskylight.com/en-ca/frame-2",
+        "note": "尺寸、磁吸框、抗眩光、触控和 Frame Plus 功能。"
+      }
+    ]
+  },
+  {
+    "id": "skylight-frame-2-10",
+    "brand": "Skylight",
+    "name": "Frame 2 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 189.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Skylight 官网商品展示价。"
+    },
+    "screen": "10 英寸 1920 × 1200 防眩光 IPS 触屏。",
+    "design": "Snap Frame 可替换磁吸外框，支持横竖摆放。",
+    "sharing": "Skylight App 或相框专用邮箱远程传照片，可在赠送前预载；已有照片可离线播放，收新图需要 Wi-Fi。",
+    "subscription": "基础照片传输免费；视频、相册组织和高级 App 控制属于可选 Frame Plus。",
+    "insight": "相同占地内比初代 10 英寸增加像素，磁吸外框也可随陈设调整。",
+    "sources": [
+      {
+        "title": "Skylight Frame 2 10″ 美国官方商品页",
+        "url": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+        "note": "官方商品报价、购买入口和设备规格。",
+        "imageUrl": "https://us.manage.myskylight.com/cdn/shop/files/frame2-cover-black-01_600x800.jpg?v=1727739299"
+      },
+      {
+        "title": "Skylight 官方 Frame 与 Frame 2 对比",
+        "url": "https://myskylight.com/en-ca/frame-2",
+        "note": "尺寸、磁吸框、抗眩光、触控和 Frame Plus 功能。"
+      }
+    ]
+  },
+  {
+    "id": "nixplay-w10p",
+    "brand": "Nixplay",
+    "name": "Classic 10.1″",
+    "model": "W10P",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国公开在售列表出现该型号并列价，库存随渠道与收货地址变化。",
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "2026-11-27 Walmart 美国黑五页面展示价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，自动旋转。",
+    "design": "黑色外框配浅色卡纸衬边，横竖桌摆。",
+    "sharing": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "subscription": "Basic 含 500 MB 云存储和短视频；可选 Lite 或 Plus 增加额度或功能，官方比较页列 Plus 为 29.99 美元/年。",
+    "insight": "入门型号适合多家庭成员共同分享；长期视频使用先核对免费的短片上限。",
+    "sources": [
+      {
+        "title": "Nixplay Classic 10.1″ 官方商品页",
+        "url": "https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame",
+        "note": "型号、规格、饰面和分享功能。",
+        "imageUrl": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W10PM_a75452da-2b15-42f2-96a8-cc00c83953ff.png?v=1775545645&width=1600"
+      },
+      {
+        "title": "Walmart 美国 Nixplay 产品列表",
+        "url": "https://www.walmart.com/browse/photo-center/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+        "note": "同页列出 W10P、W10K、15.6 英寸型号及其零售报价。"
+      },
+      {
+        "title": "Nixplay 官方订阅与对比",
+        "url": "https://www.nixplay.com/pages/why-nixplay",
+        "note": "官方免费额度和 Plus 年费。"
+      }
+    ]
+  },
+  {
+    "id": "nixplay-w10k",
+    "brand": "Nixplay",
+    "name": "Modern 10.1″",
+    "model": "W10K",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国公开在售列表出现该型号并列价，库存随渠道与收货地址变化。",
+    "price": {
+      "amount": 152,
+      "currency": "USD",
+      "note": "2026-11-27 Walmart 美国零售页面展示价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，自动旋转。",
+    "design": "现代窄边，官方有黑银及白色，支持横竖放置。",
+    "sharing": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "subscription": "Basic 含 500 MB 云存储和短视频；可选 Lite 或 Plus 增加额度或功能，官方比较页列 Plus 为 29.99 美元/年。",
+    "insight": "屏幕与 W10P 同尺寸同分辨率，主要区别是边框和内衬风格。",
+    "sources": [
+      {
+        "title": "Nixplay Modern 10.1″ 官方商品页",
+        "url": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
+        "note": "型号、规格、饰面和分享功能。",
+        "imageUrl": "https://www.nixplay.com/cdn/shop/files/01_Box_frame__W10K_Black_Silver.png?v=1776130788&width=1600"
+      },
+      {
+        "title": "Walmart 美国 Nixplay 产品列表",
+        "url": "https://www.walmart.com/browse/photo-center/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+        "note": "同页列出 W10P、W10K、15.6 英寸型号及其零售报价。"
+      },
+      {
+        "title": "Nixplay 官方订阅与对比",
+        "url": "https://www.nixplay.com/pages/why-nixplay",
+        "note": "官方免费额度和 Plus 年费。"
+      }
+    ]
+  },
+  {
+    "id": "nixplay-w15p",
+    "brand": "Nixplay",
+    "name": "Big Classic 15.6″",
+    "model": "W15P",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国公开在售列表出现该型号并列价，库存随渠道与收货地址变化。",
+    "price": {
+      "amount": 329.99,
+      "currency": "USD",
+      "note": "2026-11-27 Walmart 美国零售页面展示价。"
+    },
+    "screen": "15.6 英寸 1080p 全高清 IPS 触屏，16:9，自动旋转。",
+    "design": "黑色外框配浅色卡纸衬边，可横竖桌摆。",
+    "sharing": "Wi-Fi 下可通过 Nixplay App、专用邮箱和网页投送，可邀请家人加入相册。",
+    "subscription": "Basic 含 500 MB 云存储和短视频；可选 Lite 或 Plus 增加额度或功能，官方比较页列 Plus 为 29.99 美元/年。",
+    "insight": "宽屏显示视频和横向合照更占优势；较窄的竖向照片需留边或裁切。",
+    "sources": [
+      {
+        "title": "Nixplay Big Classic 15.6″ 官方商品页",
+        "url": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
+        "note": "型号、规格、饰面和分享功能。",
+        "imageUrl": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W15P_ee4a8487-234d-4ed3-8df2-531982f0bea2.png?v=1767604271&width=1600"
+      },
+      {
+        "title": "Walmart 美国 Nixplay 产品列表",
+        "url": "https://www.walmart.com/browse/photo-center/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+        "note": "同页列出 W10P、W10K、15.6 英寸型号及其零售报价。"
+      },
+      {
+        "title": "Nixplay 官方订阅与对比",
+        "url": "https://www.nixplay.com/pages/why-nixplay",
+        "note": "官方免费额度和 Plus 年费。"
+      }
+    ]
+  },
+  {
+    "id": "pix-star-lux-10",
+    "brand": "Pix-Star",
+    "name": "LUX 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国官方商品页可加入购物车。",
+    "price": {
+      "amount": 139.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Pix-Star 官网优惠报价，页面对照价 159.99 美元。"
+    },
+    "screen": "10.4 英寸 1024 × 768 IPS，4:3，16GB 本地存储。",
+    "design": "黑色外框，附遥控器，横竖桌摆，可用 VESA 支架壁挂。",
+    "sharing": "Wi-Fi 6，支持邮件、手机 App、网页控制台及 USB、SD；照片下载后可离线播放。",
+    "subscription": "品牌公布相框云相册和基础功能免费。",
+    "insight": "照片留在机内且有遥控、USB 和 SD，适合同时需要远程代管和离线输入的家庭。",
+    "sources": [
+      {
+        "title": "Pix-Star LUX 10 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
+        "note": "购买状态、首批出货月、报价及配送条款。"
+      },
+      {
+        "title": "Pix-Star LUX 系列官方对比",
+        "url": "https://www.pix-star.com/frames",
+        "note": "对比全系列分辨率、存储、联网与壁挂配置。"
+      }
+    ]
+  },
+  {
+    "id": "pix-star-lux-15",
+    "brand": "Pix-Star",
+    "name": "LUX 15″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "preorder",
+    "statusNote": "美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。",
+    "price": {
+      "amount": 219.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Pix-Star 官网预售价报价，页面对照价 249.99 美元。"
+    },
+    "screen": "15 英寸 1024 × 768 IPS，4:3，16GB 本地存储。",
+    "design": "黑色外框，附遥控器，横竖桌摆，可用 VESA 支架壁挂。",
+    "sharing": "Wi-Fi 6，支持邮件、手机 App、网页控制台及 USB、SD；照片下载后可离线播放。",
+    "subscription": "品牌公布相框云相册和基础功能免费。",
+    "insight": "相比 10.4 英寸扩大显示面积但像素数一样，适合较远观看。",
+    "sources": [
+      {
+        "title": "Pix-Star LUX 15 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-15-wi-fi-cloud-digital-photo-frame",
+        "note": "购买状态、首批出货月、报价及配送条款。"
+      },
+      {
+        "title": "Pix-Star LUX 系列官方对比",
+        "url": "https://www.pix-star.com/frames",
+        "note": "对比全系列分辨率、存储、联网与壁挂配置。"
+      }
+    ]
+  },
+  {
+    "id": "pix-star-lux-17",
+    "brand": "Pix-Star",
+    "name": "LUX 17″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "preorder",
+    "statusNote": "美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。",
+    "price": {
+      "amount": 259.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Pix-Star 官网预售价报价，页面对照价 299 美元。"
+    },
+    "screen": "17 英寸 1280 × 960 IPS，4:3，16GB 本地存储。",
+    "design": "黑色外框，附遥控器，横竖桌摆，可用 VESA 支架壁挂。",
+    "sharing": "Wi-Fi 6，支持邮件、手机 App、网页控制台及 USB、SD；照片下载后可离线播放。",
+    "subscription": "品牌公布相框云相册和基础功能免费。",
+    "insight": "比 15 英寸版多约 56% 像素，较适合大幅合照和横竖混播。",
+    "sources": [
+      {
+        "title": "Pix-Star LUX 17 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
+        "note": "购买状态、首批出货月、报价及配送条款。"
+      },
+      {
+        "title": "Pix-Star LUX 系列官方对比",
+        "url": "https://www.pix-star.com/frames",
+        "note": "对比全系列分辨率、存储、联网与壁挂配置。"
+      }
+    ]
+  },
+  {
+    "id": "photospring-lite-10",
+    "brand": "PhotoSpring",
+    "name": "Lite 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 89,
+      "currency": "USD",
+      "note": "2026-11-27 美国 PhotoSpring 官网单台显示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+    "design": "黑色边框，固定供电的桌摆相框。",
+    "sharing": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "subscription": "官方宣称使用相框无需订阅。",
+    "insight": "基础机型保留 32GB、SD 和 USB，不依赖联网才能访问已载入的照片。",
+    "sources": [
+      {
+        "title": "PhotoSpring Lite 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-lite-10-frame",
+        "note": "美国单台报价、分辨率、供电和分享。",
+        "imageUrl": "https://photospring.com/cdn/shop/files/PS-WB-168-1a.jpg?v=1764786826&width=1200"
+      },
+      {
+        "title": "PhotoSpring 官方系列对比",
+        "url": "https://photospring.com/",
+        "note": "型号、容量、供电、视频和分享功能对比。"
+      }
+    ]
+  },
+  {
+    "id": "photospring-classic-10",
+    "brand": "PhotoSpring",
+    "name": "Classic 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 109,
+      "currency": "USD",
+      "note": "2026-11-27 美国 PhotoSpring 官网单台显示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+    "design": "黑色或白色相框，传统宽边桌摆，适配器供电。",
+    "sharing": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "subscription": "官方宣称使用相框无需订阅。",
+    "insight": "照片和较长的家庭视频可以放在同一台设备，物理介质适合补传旧照片。",
+    "sources": [
+      {
+        "title": "PhotoSpring Classic 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-10-frame",
+        "note": "美国单台报价、分辨率、供电和分享。"
+      },
+      {
+        "title": "PhotoSpring 官方系列对比",
+        "url": "https://photospring.com/",
+        "note": "型号、容量、供电、视频和分享功能对比。"
+      }
+    ]
+  },
+  {
+    "id": "photospring-view-10",
+    "brand": "PhotoSpring",
+    "name": "View Battery Powered 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+    "price": {
+      "amount": 139,
+      "currency": "USD",
+      "note": "2026-11-27 美国 PhotoSpring 官网单台显示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+    "design": "桌摆相框，支持适配器或内置充电电池，官方称约 4 小时。",
+    "sharing": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "subscription": "官方宣称使用相框无需订阅。",
+    "insight": "可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。",
+    "sources": [
+      {
+        "title": "PhotoSpring View Battery Powered 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+        "note": "美国单台报价、分辨率、供电和分享。",
+        "imageUrl": "https://photospring.com/cdn/shop/files/PS-WB-168-2a.jpg?v=1762895398"
+      },
+      {
+        "title": "PhotoSpring 官方系列对比",
+        "url": "https://photospring.com/",
+        "note": "型号、容量、供电、视频和分享功能对比。"
+      }
+    ]
+  },
+  {
+    "id": "arzopa-d10",
+    "brand": "Arzopa",
+    "name": "D10",
+    "model": "D10",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国 Arzopa 官方目录列为有库存。",
+    "price": {
+      "amount": 89.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Arzopa 官网活动价，页面对照价 169.99 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 防眩光 LCD 触屏，16:10。",
+    "design": "复古边框，可选香槟金，带桌架，可壁挂和横竖自动旋转。",
+    "sharing": "Arzopa App 远程分享、32GB 机内存储，可用 SD 或 USB 从电脑传图。",
+    "subscription": "品牌公布 App 和无限云端存储免费，支持离线显示机内内容。",
+    "insight": "入门小屏适合床头，较低像素密度在近距离观看时更容易察觉。",
+    "sources": [
+      {
+        "title": "Arzopa D10 官方商品页",
+        "url": "https://www.arzopa.com/products/d10-gold",
+        "note": "屏幕、存储和指定地区零售报价。"
+      },
+      {
+        "title": "Arzopa 美国官方相框对比",
+        "url": "https://www.arzopa.com/collections/digital-photo-frames",
+        "note": "规格、官方款式和美国购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "arzopa-d14",
+    "brand": "Arzopa",
+    "name": "D14",
+    "model": "D14",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国 Arzopa 官方目录列为有库存。",
+    "price": {
+      "amount": 119.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Arzopa 官网活动价，页面对照价 219.99 美元。"
+    },
+    "screen": "14 英寸 1920 × 1200 防眩光 LCD 触屏，16:10，100% sRGB。",
+    "design": "复古饰面，带桌架，可壁挂和横竖自动旋转。",
+    "sharing": "Arzopa App 远程分享、32GB 机内存储，支持存储卡和电脑导入。",
+    "subscription": "品牌公布 App 和无限云端存储免费，支持离线显示机内内容。",
+    "insight": "售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。",
+    "sources": [
+      {
+        "title": "Arzopa D14 官方商品页",
+        "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+        "note": "屏幕、存储和指定地区零售报价。"
+      },
+      {
+        "title": "Arzopa 美国官方相框对比",
+        "url": "https://www.arzopa.com/collections/digital-photo-frames",
+        "note": "规格、官方款式和美国购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "arzopa-d14-pro",
+    "brand": "Arzopa",
+    "name": "D14 Pro",
+    "model": "D14 Pro",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国 Arzopa 官方目录列为有库存。",
+    "price": {
+      "amount": 199.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Arzopa 官网活动价，页面对照价 399.99 美元。"
+    },
+    "screen": "14 英寸 2160 × 1440 防眩光 LCD 触屏，3:2，100% sRGB、300 尼特。",
+    "design": "复古边框与桌架，支持壁挂和自动旋转。",
+    "sharing": "Arzopa App 远程分享、32GB 机内存储，另可用 SD 卡和 USB。",
+    "subscription": "品牌公布 App 和无限云端存储免费，支持离线显示机内内容。",
+    "insight": "3:2 与相机常见原片比例相匹配，适合展示原构图并保留更多细节。",
+    "sources": [
+      {
+        "title": "Arzopa D14 Pro 官方商品页",
+        "url": "https://www.arzopa.com/products/d14-pro",
+        "note": "屏幕、存储和指定地区零售报价。"
+      },
+      {
+        "title": "Arzopa 美国官方相框对比",
+        "url": "https://www.arzopa.com/collections/digital-photo-frames",
+        "note": "规格、官方款式和美国购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "arzopa-d15",
+    "brand": "Arzopa",
+    "name": "D15",
+    "model": "D15",
+    "market": [
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Arzopa 欧洲官网商品页列为可购买。",
+    "price": {
+      "amount": 159.99,
+      "currency": "EUR",
+      "note": "2026-11-27 欧洲 Arzopa 官网活动价，页面对照价 169.99 欧元。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 IPS 防眩光触屏，16:9。",
+    "design": "棕色外框、可桌摆或壁挂，横竖自动旋转。",
+    "sharing": "Arzopa App 远程共享，32GB 机内存储，支持 TF 卡及经 USB-C 从电脑导入。",
+    "subscription": "品牌公布 App 和无限云端存储免费，支持离线显示机内内容。",
+    "insight": "更大的 16:9 屏适合横向视频和远距观看。美国站规格有提及，核验到的是欧洲官店报价。",
+    "sources": [
+      {
+        "title": "Arzopa D15 官方商品页",
+        "url": "https://global.arzopa.com/products/d15-digital-photo-frame",
+        "note": "屏幕、存储和指定地区零售报价。"
+      },
+      {
+        "title": "Arzopa 美国官方相框对比",
+        "url": "https://www.arzopa.com/collections/digital-photo-frames",
+        "note": "规格、官方款式和美国购买状态。"
+      }
+    ]
+  },
+  {
+    "id": "loop-10",
+    "brand": "Loop",
+    "name": "Loop 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。",
+    "price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Loop 官方机型对比页报价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 触屏，16GB 本地存储。",
+    "design": "矩形桌面相框，附可拆支架，横竖摆。",
+    "sharing": "用短信发照片，或用 Loop App 批量发照片、短视频、管理共享相册。",
+    "subscription": "Loop App 免费。",
+    "insight": "对不想安装 App 的家人可开放短信投递，收件端设置简单。",
+    "sources": [
+      {
+        "title": "Loop Loop 10.1″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-10",
+        "note": "产品参数与品牌显示报价。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-10_landscape_tile_1600.jpg?v=1793730953"
+      },
+      {
+        "title": "Loop 美国官方相框全系列对比",
+        "url": "https://www.loopfamily.com/products/loop-digital-frame",
+        "note": "价格、分辨率、存储、短信和 App 分享。"
+      }
+    ]
+  },
+  {
+    "id": "loop-pro-11",
+    "brand": "Loop",
+    "name": "Loop Pro 11″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。",
+    "price": {
+      "amount": 199.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Loop 官方机型对比页报价。"
+    },
+    "screen": "11 英寸 1920 × 1200 触屏，16GB 本地存储。",
+    "design": "薄边桌面相框，附可拆支架，横竖摆。",
+    "sharing": "用短信发照片，或用 Loop App 批量发照片、短视频、管理共享相册。",
+    "subscription": "Loop App 免费。",
+    "insight": "相比 10.1 英寸版提高分辨率，适合沙发边或桌面近距离翻看。",
+    "sources": [
+      {
+        "title": "Loop Loop Pro 11″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-11",
+        "note": "产品参数与品牌显示报价。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-11_landscape_tile_1600.jpg?v=1793730953"
+      },
+      {
+        "title": "Loop 美国官方相框全系列对比",
+        "url": "https://www.loopfamily.com/products/loop-digital-frame",
+        "note": "价格、分辨率、存储、短信和 App 分享。"
+      }
+    ]
+  },
+  {
+    "id": "loop-pro-15",
+    "brand": "Loop",
+    "name": "Loop Pro 15.6″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Loop 官方机型对比页报价。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 触屏，16GB 本地存储。",
+    "design": "薄边大屏相框，附可拆支架，横竖摆。",
+    "sharing": "用短信发照片，或用 Loop App 批量发照片、短视频、管理共享相册。",
+    "subscription": "Loop App 免费。",
+    "insight": "适用于在多人空间显示多个共享相册，局域网断开时仍可看已有内容。",
+    "sources": [
+      {
+        "title": "Loop Loop Pro 15.6″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-15",
+        "note": "产品参数与品牌显示报价。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-15_landscape_tile_1600.jpg?v=1793730894"
+      },
+      {
+        "title": "Loop 美国官方相框全系列对比",
+        "url": "https://www.loopfamily.com/products/loop-digital-frame",
+        "note": "价格、分辨率、存储、短信和 App 分享。"
+      }
+    ]
+  },
+  {
+    "id": "dragon-touch-modern-10-charm",
+    "brand": "Dragon Touch",
+    "name": "Modern 10 Charm 10.1″ 16GB",
+    "model": "Modern 10 Charm",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。",
+    "price": {
+      "amount": 69.99,
+      "currency": "USD",
+      "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 79.99 美元。"
+    },
+    "screen": "10.1 英寸触屏，16GB。品牌正文写 1280 × 800，规格表另列 1080p。",
+    "design": "黑色外框，附支架，横竖摆放自动旋转。",
+    "sharing": "VPhoto App、电子邮件、SD 卡、USB；远程更新用 2.4GHz Wi-Fi。",
+    "subscription": "VPhoto App 免费。",
+    "insight": "适合较低预算又需要实体存储介质和多上传入口的家庭。下单前核验面板规格。",
+    "sources": [
+      {
+        "title": "Dragon Touch Modern 10 Charm 10.1″ 16GB 美国官方商品页",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+        "note": "购买状态、报价、机身与官方配置。",
+        "imageUrl": "https://dragontouch.com/cdn/shop/files/Modern10Charm-00.jpg?v=1777519656&width=2000"
+      },
+      {
+        "title": "Dragon Touch 官方机型与 App 支持",
+        "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+        "note": "型号与配套 App，注意同名机型有不同版本。"
+      }
+    ]
+  },
+  {
+    "id": "dragon-touch-10-1-32gb",
+    "brand": "Dragon Touch",
+    "name": "WiFi Touch Screen 10.1″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 89.99 美元。"
+    },
+    "screen": "10.1 英寸触屏，32GB。品牌正文写 1280 × 800，规格表另列 1920 × 1080。",
+    "design": "黑色框，横竖自动旋转，支持墙挂。",
+    "sharing": "通过免费 VPhoto App 远程分享照片和视频，可绑定多位发送者。",
+    "subscription": "VPhoto App 免费。",
+    "insight": "32GB 比 16GB 版更适合积累视频或多人持续发送照片。下单前核验面板规格。",
+    "sources": [
+      {
+        "title": "Dragon Touch WiFi Touch Screen 10.1″ 32GB 美国官方商品页",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb",
+        "note": "购买状态、报价、机身与官方配置。",
+        "imageUrl": "https://dragontouch.com/cdn/shop/files/20251113-021210.png?v=1777519546&width=1500"
+      },
+      {
+        "title": "Dragon Touch 官方机型与 App 支持",
+        "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+        "note": "型号与配套 App，注意同名机型有不同版本。"
+      }
+    ]
+  },
+  {
+    "id": "dragon-touch-classic-15",
+    "brand": "Dragon Touch",
+    "name": "Classic 15 15.6″",
+    "model": "Classic 15",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。",
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 129.99 美元。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 触屏，内置扬声器。",
+    "design": "黑色外框，可壁挂，也可用随附遥控操作。",
+    "sharing": "此购买页标注 VPhoto App、云端或邮箱，支持 SD、USB，远程更新用 2.4GHz Wi-Fi。",
+    "subscription": "VPhoto App 免费。",
+    "insight": "在入门价位提供 15.6 英寸全高清面板和遥控，适合家庭公共区域。",
+    "sources": [
+      {
+        "title": "Dragon Touch Classic 15 15.6″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+        "note": "购买状态、报价、机身与官方配置。",
+        "imageUrl": "https://dragontouch.com/cdn/shop/files/20251112-005508.png?v=1777519555&width=2000"
+      },
+      {
+        "title": "Dragon Touch 官方机型与 App 支持",
+        "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+        "note": "型号与配套 App，注意同名机型有不同版本。"
+      }
+    ]
+  },
+  {
+    "id": "dragon-touch-classic-10-elite",
+    "brand": "Dragon Touch",
+    "name": "Classic 10 Elite 10″",
+    "model": "Classic 10 Elite",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。",
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "2026-11-27 Dragon Touch 美国官网显示价。"
+    },
+    "screen": "10 英寸 LCD 触屏，16GB。品牌正文列 1280 × 800，规格表另列 1024 × 768。",
+    "design": "黑色外框配浅色内衬，带桌架。",
+    "sharing": "OurPhoto App、邮件或 FTP，官方说明无 USB 和 SD 卡槽。",
+    "insight": "提供 FTP 作为电脑导入路径。由于官网分辨率有冲突，下单前宜核验批次规格。",
+    "sources": [
+      {
+        "title": "Dragon Touch Classic 10 Elite 10″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+        "note": "购买状态、报价、机身与官方配置。",
+        "imageUrl": "https://dragontouch.com/cdn/shop/files/1_aedb73c1-50c5-4d02-96f9-a954bd39584f.png?v=1777519434&width=1785"
+      },
+      {
+        "title": "Dragon Touch 官方机型与 App 支持",
+        "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+        "note": "型号与配套 App，注意同名机型有不同版本。"
+      }
+    ]
+  },
+  {
+    "id": "dragon-touch-classic-21-5",
+    "brand": "Dragon Touch",
+    "name": "Classic 21 21.5″",
+    "model": "Classic 21",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Dragon Touch 美国官网标记 Sold out，尚未验证其他销售方现货。",
+    "price": {
+      "amount": 249.99,
+      "currency": "USD",
+      "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 299.99 美元。"
+    },
+    "screen": "21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。",
+    "design": "黑色大幅机身，可桌摆或壁挂，自动切换横竖。",
+    "sharing": "双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+    "subscription": "官方称 VPhoto App 可长期免费使用。",
+    "insight": "桌面与墙面均可放，遥控更适合挂在手够不到的高度。",
+    "sources": [
+      {
+        "title": "Dragon Touch Classic 21 21.5″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+        "note": "购买状态、报价、机身与官方配置。"
+      },
+      {
+        "title": "Dragon Touch 官方机型与 App 支持",
+        "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+        "note": "型号与配套 App，注意同名机型有不同版本。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-2k-11",
+    "brand": "Pexar",
+    "name": "2K 11″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Pexar 美国官方商品目录列价及购买入口。",
+    "price": {
+      "amount": 129.19,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "11 英寸 2000 × 1200 防眩光触屏。",
+    "design": "黑色或沙色边框，支持横竖摆放、按官方现行对比页可壁挂。",
+    "sharing": "Frameo App、SD、USB-A、USB-C；32GB 机内存储。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "和 VivKeep Pro 11 硬件相同，选择主要取决于是否已有使用 Frameo 的其他相框。",
+    "sources": [
+      {
+        "title": "Pexar 2K 11″ 官方商品页",
+        "url": "https://pexar.com/products/11-inch-digital-picture-frame",
+        "note": "美国产品及参数。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Featured_Products_11_Black_2_2x_7bc10d04-ce8c-43fc-a5c7-2ce585f8c8e0.webp?v=1772617425"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Pexar 官方系列对比",
+        "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+        "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。"
+      },
+      {
+        "title": "Frameo 官方免费与订阅功能",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "免费分享及付费增强功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-vivkeep-pro-11",
+    "brand": "Pexar",
+    "name": "VivKeep Pro 11″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Pexar 美国官方商品目录列价及购买入口。",
+    "price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "11 英寸 2000 × 1200 防眩光触屏。",
+    "design": "简洁边框，横竖桌摆，官方对比表列可壁挂。",
+    "sharing": "Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+    "subscription": "Pexar App 免费，无订阅。",
+    "insight": "由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。",
+    "sources": [
+      {
+        "title": "Pexar VivKeep Pro 11″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+        "note": "美国产品及参数。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Vivkeep_Pro_11.webp?v=1780913084"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Pexar 官方系列对比",
+        "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+        "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-vivkeep-pro-125",
+    "brand": "Pexar",
+    "name": "VivKeep Pro 12.5″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Pexar 美国官方商品目录列价及购买入口。",
+    "price": {
+      "amount": 249.99,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "12.5 英寸 2120 × 1590 防眩光触屏。",
+    "design": "4:3 画幅，蚀刻抗眩玻璃贴合面板，横竖桌摆。",
+    "sharing": "Frameo App、SD、USB-A、USB-C；64GB 机内存储。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "4:3 和 212 PPI 适合保留手机照片原比例，比 11 英寸型号有更大的展示面积。",
+    "sources": [
+      {
+        "title": "Pexar VivKeep Pro 12.5″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+        "note": "美国产品及参数。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Pexar_Vivkeep_12.5_4x_dbdab607-9ecc-40a8-9363-e28798082f2d.webp?v=1787635519"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Pexar 官方系列对比",
+        "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+        "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。"
+      },
+      {
+        "title": "Frameo 官方免费与订阅功能",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "免费分享及付费增强功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-starlight-156",
+    "brand": "Pexar",
+    "name": "Starlight 15.6″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Pexar 美国官方商品目录列价及购买入口。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 防眩光触屏。",
+    "design": "可横竖桌摆或壁挂，背部 Gallery Backlight 向墙打出光晕。",
+    "sharing": "Frameo App、SD、USB-A、USB-C；64GB 机内存储。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "墙面照明与画面分开，适合强调悬挂装饰效果的家庭。",
+    "sources": [
+      {
+        "title": "Pexar Starlight 15.6″ 官方商品页",
+        "url": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+        "note": "美国产品及参数。",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/15.6.png?v=1774431471"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Pexar 官方系列对比",
+        "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+        "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。"
+      },
+      {
+        "title": "Frameo 官方免费与订阅功能",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "免费分享及付费增强功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-terra-101",
+    "brand": "Pexar",
+    "name": "Terra 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Pexar 美国官方商品目录列价及购买入口。",
+    "price": {
+      "amount": 113.99,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 防眩光触屏。",
+    "design": "桌摆设计，支持横竖自动旋转。",
+    "sharing": "Frameo App、SD、USB-A、USB-C；32GB 机内存储。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "紧凑防眩触屏适合桌面和床头，外部介质可在无 Wi-Fi 时导入照片。",
+    "sources": [
+      {
+        "title": "Pexar Terra 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+        "note": "美国产品及参数。"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Pexar 官方系列对比",
+        "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+        "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。"
+      },
+      {
+        "title": "Frameo 官方免费与订阅功能",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "免费分享及付费增强功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "pexar-frame-101",
+    "brand": "Pexar",
+    "name": "Frame 10.1″",
+    "model": "PX101",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Pexar 美国商品目录列价，但未在型号商品页确认直购库存。",
+    "price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "note": "2026-11-27 Pexar 美国官网商城显示价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 防眩光触屏。",
+    "design": "传统边框，桌面、置物架或床头摆放。",
+    "sharing": "Frameo App、SD、USB 和电脑导入；32GB 安装在相框内。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。",
+    "sources": [
+      {
+        "title": "Pexar Frame 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-digital-picture-frame",
+        "note": "美国产品及参数。"
+      },
+      {
+        "title": "Pexar 美国官方相框商城",
+        "url": "https://pexar.com/collections/shop-frames",
+        "note": "同系列美国售价与销售入口。"
+      },
+      {
+        "title": "Lexar 官方 PX101 规格资料",
+        "url": "https://resources.lexar.com/download/2252/documents/14351/pexar-product-sheet-10-1-inch-digital-picture-frame-px101-20250604.pdf",
+        "note": "确认型号、自动旋转及其他规格。"
+      },
+      {
+        "title": "Frameo 官方免费与订阅功能",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "免费分享及付费增强功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws217f",
+    "brand": "Aluratek",
+    "name": "17″ 双频 Wi-Fi 触屏 32GB",
+    "model": "AWS217F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 199.99 美元。"
+    },
+    "screen": "17 英寸 1280 × 960 IPS 触屏，4:3，32GB，有人体活动感应。",
+    "design": "黑色边框，可横竖桌摆、壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，也支持电子邮件、USB 与 microSD。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "4:3 大屏、壁挂和感应唤醒兼顾客厅远看与待机节能。",
+    "sources": [
+      {
+        "title": "Aluratek AWS217F 美国官方商品页",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-17-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-17-inch-dual-band-ips-touchscreen-wifi-digital-photo-frame-auto-rotation-motion-sensor-32gb-main-min.jpg?v=1754948664&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws215f",
+    "brand": "Aluratek",
+    "name": "15″ 感应 Wi-Fi 触屏 32GB",
+    "model": "AWS215F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 127.49,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 169.99 美元。"
+    },
+    "screen": "15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。",
+    "design": "可拆桌架，横竖自动旋转，也可壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。",
+    "sources": [
+      {
+        "title": "Aluratek AWS215F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-auto-rotation-motion-sensor-32gb-main-hoirzontal-min.jpg?v=1754522802&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ashdpf13f",
+    "brand": "Aluratek",
+    "name": "13.3″ 仿旧木框 Wi-Fi 触屏 16GB",
+    "model": "ASHDPF13F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 97.49,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 129.99 美元。"
+    },
+    "screen": "13.3 英寸 1280 × 800 IPS 触屏，16GB。",
+    "design": "仿旧木框，桌摆或壁挂。",
+    "sharing": "Frametime App 远程上传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "仿旧木框适合传统家居，13.3 英寸带来更大的照片面积。",
+    "sources": [
+      {
+        "title": "Aluratek ASHDPF13F 美国官方商品页",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-lcd-display-and-16gb-built-in-memory-13-3-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-13-inch-distressed-wood-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754498556&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws210f",
+    "brand": "Aluratek",
+    "name": "10.1″ Wi-Fi 触屏 16GB",
+    "model": "AWS210F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 74.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 99.99 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，16GB。",
+    "design": "窄边、可拆桌架，横竖自动旋转或壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，可从 microSD 或 USB 连接电脑传图。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "薄机身适合小桌面和壁挂；支持定时启停。",
+    "sources": [
+      {
+        "title": "Aluratek AWS210F 美国官方商品页",
+        "url": "https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/10.1-inch-WiFi-Digital-Photo-Frame-with-Touchscreen-IPS-LCD-Display-and-16GB-Built-in-Memory-Main-min.jpg?v=1782855365&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ackws10f",
+    "brand": "Aluratek",
+    "name": "10.1″ 感应 Wi-Fi 触屏 32GB",
+    "model": "ACKWS10F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 74.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 99.99 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，32GB，活动感应。",
+    "design": "可拆桌架，横竖自动旋转和壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，可从 microSD 或 USB 连接电脑传图。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "与 AWS210F 的同日官网活动价相同，多出存储及活动触发唤醒。",
+    "sources": [
+      {
+        "title": "Aluratek ACKWS10F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-32gb-built-in-memory",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-lcd-touchscreen-wifi-digital-photo-frame-32gb-main-min.jpg?v=1752538334&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws10f",
+    "brand": "Aluratek",
+    "name": "10″ Wi-Fi 触屏 16GB",
+    "model": "AWS10F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 74.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 99.99 美元。"
+    },
+    "screen": "10 英寸 LCD 触屏，16GB；官方规格列 1280 × 800，FAQ 一处另列 1024 × 600。",
+    "design": "黑色边框，支持桌摆或壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "全尺寸 SD 和 USB 双入口适合把旧数码相机照片直接带到相框，买前可核对面板批次。",
+    "sources": [
+      {
+        "title": "Aluratek AWS10F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751476543&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-awdmpf110f",
+    "brand": "Aluratek",
+    "name": "10″ Wi-Fi 触屏 32GB",
+    "model": "AWDMPF110F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 74.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 99.99 美元。"
+    },
+    "screen": "10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。",
+    "design": "桌面支架及壁挂能力。",
+    "sharing": "Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。",
+    "sources": [
+      {
+        "title": "Aluratek AWDMPF110F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-motion-sensor-32gb-main-min.jpg?v=1751478827&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ashdpwm10s",
+    "brand": "Aluratek",
+    "name": "10″ Frametime Wi-Fi 触屏 8GB",
+    "model": "ASHDPWM10S",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 59.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 79.99 美元。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，8GB。",
+    "design": "黑色边框、桌摆，品牌 FAQ 列支持壁挂。",
+    "sharing": "Frametime App 远程上传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "内存较小，但仍可用 SD 或 USB 扩充播放来源，适合预算优先。",
+    "sources": [
+      {
+        "title": "Aluratek ASHDPWM10S 美国官方商品页",
+        "url": "https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-8gb-main-min.jpg?v=1751582555&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws09f",
+    "brand": "Aluratek",
+    "name": "9″ 感应 Wi-Fi 触屏 16GB",
+    "model": "AWS09F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 52.49,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 69.99 美元。"
+    },
+    "screen": "9 英寸 1024 × 768 IPS 触屏，4:3，16GB，活动感应。",
+    "design": "紧凑边框，适合床头及桌面。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，也支持邮件、USB 与 microSD。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "较低价位同时提供 4:3 和人体感应，适合白天间歇使用。",
+    "sources": [
+      {
+        "title": "Aluratek AWS09F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-9-inch-touchscreen-wifi-digital-photo-frame-motion-sensor-16gb-main-min.jpg?v=1751330046&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws08f",
+    "brand": "Aluratek",
+    "name": "8″ Frametime Wi-Fi 触屏 16GB",
+    "model": "AWS08F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 44.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 59.99 美元。"
+    },
+    "screen": "8 英寸 1280 × 800 IPS 触屏，16GB，自动旋转。",
+    "design": "横竖桌摆的小型边框。",
+    "sharing": "Frametime App 远程上传照片和视频，可用 SD 卡和 USB。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "一样的 8 英寸规格下，较 8GB 机型有更大的机内存储。",
+    "sources": [
+      {
+        "title": "Aluratek AWS08F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-16gb-built-in-memory-8-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-touchscreen-wifi-digital-photo-frame-auto-rotation-16gb-main-min.jpg?v=1751329291&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-awdmpf8bb",
+    "brand": "Aluratek",
+    "name": "8″ 白框 Wi-Fi 触屏 16GB",
+    "model": "AWDMPF8BB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 44.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 59.99 美元。"
+    },
+    "screen": "8 英寸 1024 × 768 LCD 触屏，4:3，16GB。",
+    "design": "白色外框，横竖摆放或壁挂。",
+    "sharing": "Aluratek 手机 App 或邮件发送，也可用 USB、SD 卡。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "与 AWS08F 同为 16GB，但该款为 4:3 白框并支持电子邮件，适合手机竖照与浅色陈设。",
+    "sources": [
+      {
+        "title": "Aluratek AWDMPF8BB 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751329420&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ashdpwm8s",
+    "brand": "Aluratek",
+    "name": "8″ Frametime Wi-Fi 触屏 8GB",
+    "model": "ASHDPWM8S",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 44.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 59.99 美元。"
+    },
+    "screen": "8 英寸 1280 × 800 IPS 触屏，8GB，自动旋转。",
+    "design": "薄型边框，附桌架，也可壁挂。",
+    "sharing": "Frametime App 远程上传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "8GB 机内储存较少，壁挂和 USB 或 SD 导入更能发挥小尺寸优势。",
+    "sources": [
+      {
+        "title": "Aluratek ASHDPWM8S 美国官方商品页",
+        "url": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-touchscreen-wifi-digital-photo-frame-auto-rotation-8gb-main-min.jpg?v=1751329918&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-awdmpf107f",
+    "brand": "Aluratek",
+    "name": "7″ Wi-Fi 触屏 8GB",
+    "model": "AWDMPF107F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+    "price": {
+      "amount": 37.49,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 49.99 美元。"
+    },
+    "screen": "7 英寸 1024 × 600 LCD 触屏，8GB。",
+    "design": "窄小机身、可拆支架，横竖桌摆或壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，也支持电子邮件、USB 和 SD。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "适合桌角等狭小位置，较小显示面积适合近看。",
+    "sources": [
+      {
+        "title": "Aluratek AWDMPF107F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-7-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-7-inch-ips-touchscreen-wifi-digital-photo-frame-8gb-main-min.jpg?v=1751327251&width=2000"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws15f",
+    "brand": "Aluratek",
+    "name": "15.6″ 全高清 Wi-Fi 触屏 16GB",
+    "model": "AWS15F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。",
+    "price": {
+      "amount": 149.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网显示价。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 IPS 触屏，16GB。",
+    "design": "黑色外框，桌摆，随附 VESA 壁挂配件。",
+    "sharing": "Aluratek 手机 App 远程更新，以及 USB、SD 卡导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "全高清面板比 AWS215F 更适合细节较多的横向组图。",
+    "sources": [
+      {
+        "title": "Aluratek AWS15F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754520696&width=2000"
+      },
+      {
+        "title": "Best Buy 美国 AWS15F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-15-6-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX954F",
+        "note": "零售商品资料确认型号和 1920 × 1080 配置。"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aws13f",
+    "brand": "Aluratek",
+    "name": "13.5″ 3K 双频 Wi-Fi 触屏 32GB",
+    "model": "AWS13F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。",
+    "price": {
+      "amount": 199.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网显示价。"
+    },
+    "screen": "13.5 英寸 3000 × 2000 IPS 触屏，3:2，32GB，光线感应。",
+    "design": "薄机身、可拆桌架，横竖桌摆和壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频，也支持电子邮件、USB 与 microSD。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "适合近距离看高分辨率相机照片，3:2 比例减少部分原片裁切。",
+    "sources": [
+      {
+        "title": "Aluratek AWS13F 美国官方商品页",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-13-inch-dual-band-3k-touchscreen-wifi-digital-photo-frame-light-sensor-32gb-main-min.jpg?v=1757976752&width=2000"
+      },
+      {
+        "title": "Best Buy 美国 AWS13F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-13-5-3k-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX9VX2/sku/11079005",
+        "note": "零售商品资料确认型号和 3K 面板。"
+      },
+      {
+        "title": "Aluratek 官方机型 App 绑定说明",
+        "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+        "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ashdpf10f",
+    "brand": "Aluratek",
+    "name": "10″ 仿旧木框 Wi-Fi 触屏 16GB",
+    "model": "ASHDPF10F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网显示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，16GB。",
+    "design": "仿旧木框，桌摆或壁挂。",
+    "sharing": "Frametime App 远程上传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "10 英寸复古木框适用于比 13.3 英寸版本更窄的置物架。",
+    "sources": [
+      {
+        "title": "Aluratek ASHDPF10F 美国官方商品页",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/10-inch-Distressed-wood-wifi-digital-Photo-Frame-with-touchscreen-IPS-16GB-built-in-Main-min_5f642070-f2bb-4113-a91d-bab57f6810ce.jpg?v=1764724423&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-ashdpf210f",
+    "brand": "Aluratek",
+    "name": "10″ 银色外框 Wi-Fi 触屏 16GB",
+    "model": "ASHDPF210F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "2026-11-27 Aluratek 美国品牌官网显示价。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，16GB。",
+    "design": "银色外框，支持桌摆和壁挂。",
+    "sharing": "Frametime App 远程上传照片和视频，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "适合需要银色成品外框和本地照片入口的陈设，官方店当前缺货。",
+    "sources": [
+      {
+        "title": "Aluratek ASHDPF210F 美国官方商品页",
+        "url": "https://aluratek.com/products/silver-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "note": "具体型号、美国售价、库存及参数。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-silver-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751477559&width=2000"
+      },
+      {
+        "title": "Aluratek 美国官方触屏相框目录",
+        "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+        "note": "触屏 Wi-Fi 系列在售清单和标价。"
+      }
+    ]
+  },
+  {
+    "id": "familink-4g-10",
+    "brand": "Familink",
+    "name": "4G Photo Frame 10″",
+    "market": [
+      "美国",
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 189.9,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Familink 官方价；欧洲官网列 219.90 欧元。"
+    },
+    "screen": "10 英寸 1280 × 800 显示。",
+    "design": "传统桌摆框，品牌店提供不同饰面，附电源适配器和已配置 4G SIM。",
+    "sharing": "可用 Wi-Fi 或 4G 连接，通过 Familink App、网页、专属邮箱及支持的通讯应用发照片；家人可以远程改轮播定时。",
+    "subscription": "Wi-Fi 模式免费，美国版前三个月含 4G，而后 6.90 美元/月或 75.90 美元/年；欧洲单列定价。",
+    "insight": "内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。",
+    "sources": [
+      {
+        "title": "Familink 美国官方 4G 相框商城",
+        "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+        "note": "美国硬件售价、SIM、规格和购买入口。"
+      },
+      {
+        "title": "Familink 美国官方资费页",
+        "url": "https://www.familink.io/en/pricing/",
+        "note": "美国硬件价及蜂窝服务方案。"
+      },
+      {
+        "title": "Familink 欧洲官方商城",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "note": "欧洲价格、款式和 SIM 服务。"
+      }
+    ]
+  },
+  {
+    "id": "familink-4g-7",
+    "brand": "Familink",
+    "name": "4G Photo Frame 7″",
+    "market": [
+      "欧洲"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。",
+    "price": {
+      "amount": 169.9,
+      "currency": "EUR",
+      "note": "2026-11-27 Familink 欧洲官方渠道页所列含税参考价。"
+    },
+    "screen": "7 英寸 1024 × 600 显示。",
+    "design": "小尺寸桌摆框，机身约 20 × 15 × 5 厘米。",
+    "sharing": "支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+    "subscription": "欧洲版 Wi-Fi 免费，4G 试用后需购买蜂窝服务。",
+    "insight": "更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。",
+    "sources": [
+      {
+        "title": "Familink 欧洲官方商城",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "note": "欧洲价格、款式和 SIM 服务。"
+      },
+      {
+        "title": "Familink 欧洲官方销售渠道",
+        "url": "https://www.familinkframe.com/en/where-to-buy/",
+        "note": "官方曾列欧洲 7 英寸含税硬件价格。"
+      },
+      {
+        "title": "Familink 7 英寸欧洲官方规格",
+        "url": "https://help.familinkframe.com/hc/en-us/articles/360013096420-What-is-the-size-of-the-Familink-frame",
+        "note": "两尺寸相框及分辨率。"
+      }
+    ]
+  },
+  {
+    "id": "homture-magic-frame-classic-101",
+    "brand": "Homture",
+    "name": "Magic Frame Classic 10.1″",
+    "model": "C10.1",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 69.99,
+      "currency": "USD",
+      "note": "2026-11-27 Homture 美国站活动价，原价 89.99 美元。"
+    },
+    "screen": "10.1 英寸 1280 × 800 触屏，32GB 本地存储。",
+    "design": "胡桃色、黑或白框，支持桌摆及壁挂。",
+    "sharing": "Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。",
+    "subscription": "品牌公布基础相框和云存储无需订阅；AI 生成消费点数，随设备附赠 2,000 点。",
+    "insight": "入门款保留旧照修复与照片动画，同时使用较低分辨率面板。",
+    "sources": [
+      {
+        "title": "Homture Magic Frame Classic 美国商品页",
+        "url": "https://homture.com/products/classic-magic-frame",
+        "note": "美国售价、屏幕、AI 功能、存储和饰面。",
+        "imageUrl": "https://img-va.myshopline.com/image/store/1757578740244/-2-1.jpg?h=2000&q=80&w=2000"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Magic 可以修复旧照片，并把静态照片转成动态短片。",
+      "dependency": "通过 Homture App 使用，生成消耗点数，基础相框和云存储见品牌服务规则。"
+    }
+  },
+  {
+    "id": "homture-magic-frame-101",
+    "brand": "Homture",
+    "name": "Magic Frame 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 139.99,
+      "currency": "USD",
+      "note": "2026-11-27 Homture 美国店活动价，页面对照价 179 美元。"
+    },
+    "screen": "10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。",
+    "design": "塑料加铝合金机身，约 12.5 毫米基本厚度，横竖显示。",
+    "sharing": "Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+    "subscription": "品牌公布基础相框和云存储无需订阅；AI 生成消费点数，随设备附赠 2,000 点。",
+    "insight": "相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。",
+    "sources": [
+      {
+        "title": "Homture Magic Frame 美国官方商品页",
+        "url": "https://store.homture.com/products/homture-magic-frame",
+        "note": "屏幕尺寸、材质、存储、感应交互及美国下单价。"
+      }
+    ],
+    "ai": {
+      "type": "generative",
+      "description": "AI Magic 可以修复旧照片，并把静态照片转成动态短片。",
+      "dependency": "通过 Homture App 使用，生成消耗点数，基础相框和云存储见品牌服务规则。"
+    }
+  },
+  {
+    "id": "amivo-ai-frame-101",
+    "brand": "Amivo",
+    "name": "AI Digital Photo Frame 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 169,
+      "currency": "USD",
+      "note": "2026-11-27 Amivo 美国官网硬件含一个月 Plus 套装活动价。"
+    },
+    "screen": "10.1 英寸哑光 HD In-cell 触屏，有环境光调节，16GB 本地存储。",
+    "design": "桌摆边框，物理开关可关闭 AI 功能。",
+    "sharing": "手机 App 上传照片和视频，可离线看片；设备可做语音互动，并把交流摘要提供给家人。",
+    "subscription": "基础相框功能无需订阅；可选 Plus，官网提供一个月 Plus 打包或长期 Plus 打包。",
+    "insight": "把远程相册延伸成家庭语音交流，物理开关让接收方能自行停用 AI。",
+    "sources": [
+      {
+        "title": "Amivo AI 相框官方下单页",
+        "url": "https://amivoframe.com/products/amivo-smart-digital-frame",
+        "note": "美国报价、显示屏、相册功能、AI 物理开关与发货时效。"
+      }
+    ]
+  },
+  {
+    "id": "simply-smart-home-gallery-101",
+    "brand": "Simply Smart Home",
+    "name": "PhotoShare Gallery 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。",
+    "screen": "10.1 英寸 1680 × 1050 HD 触屏，16GB。",
+    "design": "细边框和宽白卡纸，午夜黑或镀铬饰面，横竖展示。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。",
+    "sources": [
+      {
+        "title": "Simply Smart Home PhotoShare Gallery 10.1″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+        "note": "实际机型、饰面、分享办法和销售入口。",
+        "imageUrl": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/gallery_midnight-black_silo-front_02-scaled-100x100.jpg"
+      },
+      {
+        "title": "Simply Smart Home 官方 PhotoShare 产品目录",
+        "url": "https://www.mysimplysmarthome.com/product-category/photoshare-frames/simply-smart-home/",
+        "note": "品牌在售和缺货标识。"
+      }
+    ]
+  },
+  {
+    "id": "simply-smart-home-myluma-7",
+    "brand": "Simply Smart Home",
+    "name": "MyLuma LED PhotoShare 7″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "品牌店列为促销机型，商品页提供购买入口；公开文本未展示金额。",
+    "screen": "7 英寸 1280 × 800 LCD 触屏，横幅。",
+    "design": "桌面机身内置双 LED 灯条，提供 White Lightning 和 Stardust 饰面。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 官方列短信、SD 和 USB。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "LED 灯条可作为收到新照片时的视觉提示和装饰，适用于个人桌面。",
+    "sources": [
+      {
+        "title": "Simply Smart Home MyLuma LED PhotoShare 7″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/myluma/",
+        "note": "实际机型、饰面、分享办法和销售入口。"
+      },
+      {
+        "title": "Simply Smart Home 官方 PhotoShare 产品目录",
+        "url": "https://www.mysimplysmarthome.com/product-category/photoshare-frames/simply-smart-home/",
+        "note": "品牌在售和缺货标识。"
+      }
+    ]
+  },
+  {
+    "id": "simply-smart-home-resin-10",
+    "brand": "Simply Smart Home",
+    "name": "PhotoShare Resin 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。",
+    "screen": "10 英寸触屏，带环境光与方向传感器。",
+    "design": "树脂外框，云白或亮黑饰面，附桌面支架。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过 SD 与 USB 扩展。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。",
+    "sources": [
+      {
+        "title": "Simply Smart Home PhotoShare Resin 10″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+        "note": "实际机型、饰面、分享办法和销售入口。"
+      },
+      {
+        "title": "Simply Smart Home 官方 PhotoShare 产品目录",
+        "url": "https://www.mysimplysmarthome.com/product-category/photoshare-frames/simply-smart-home/",
+        "note": "品牌在售和缺货标识。"
+      }
+    ]
+  },
+  {
+    "id": "simply-smart-home-photoshare-original-8",
+    "brand": "Simply Smart Home",
+    "name": "PhotoShare Original 8″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Simply Smart Home 原版系列品牌商城标缺货。",
+    "screen": "8 英寸 1280 × 800 触屏，8GB 机内存储。",
+    "design": "传统框式设计，较小桌摆尺寸。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 可通过免费 App 同时发送到多个家庭相框。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "与同系列 10.1 和 14 英寸相比更适合床头和窄柜，但官方库存未核验到在售。",
+    "sources": [
+      {
+        "title": "Simply Smart Home 原版 PhotoShare 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+        "note": "8 英寸显示参数、系列储存和官网缺货。"
+      }
+    ]
+  },
+  {
+    "id": "brookstone-photoshare-101",
+    "brand": "Brookstone",
+    "name": "PhotoShare Frame v2 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。",
+    "screen": "10.1 英寸 HD 触屏，自动调光和旋转，8GB。",
+    "design": "黑色木框，横竖桌摆。",
+    "sharing": "免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+    "subscription": "基础分享 App 免费。",
+    "insight": "新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。",
+    "sources": [
+      {
+        "title": "Walmart Brookstone PhotoShare v2 美国商品页",
+        "url": "https://www.walmart.com/ip/17241870721",
+        "note": "新款 v2 App、木饰面、8GB 和本地输入。"
+      }
+    ]
+  },
+  {
+    "id": "brookstone-photoshare-14",
+    "brand": "Brookstone",
+    "name": "PhotoShare Friends and Family 14″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Office Depot 有零售报价，公开快照未确认当前在线库存。",
+    "price": {
+      "amount": 288.74,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Office Depot 美国公开页面标价，页面快照有时差。"
+    },
+    "screen": "14 英寸 HD 触屏，8GB，自动旋转，内置扬声器。",
+    "design": "Espresso 棕色木感外框，支持桌摆与壁挂。",
+    "sharing": "通过 PhotoShare App、邮件、SD 或 USB 导入照片。",
+    "subscription": "基础 PhotoShare App 免费。",
+    "insight": "相比 10.1 英寸机型更适合客厅远看；墙挂和存储卡能兼顾长期轮播。",
+    "sources": [
+      {
+        "title": "Office Depot 美国 Brookstone 14 英寸零售商品页",
+        "url": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+        "note": "北美零售报价、输入方式和安装方式。"
+      }
+    ]
+  },
+  {
+    "id": "aeezo-aimor-101",
+    "brand": "AEEZO",
+    "name": "AiMOR 10.1″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "品牌产品页公开列价，但库存模板同时显示有货、预购和无货，实际可售状态待核验。",
+    "price": {
+      "amount": 68.99,
+      "currency": "USD",
+      "note": "2026-11-27 AEEZO 美国官网展示价。"
+    },
+    "screen": "10.1 英寸 1280 × 800 IPS 触屏，32GB。",
+    "design": "黑色或白色边框，带桌面支架，支持自动旋转。",
+    "sharing": "AiMOR App 发照片和最长 15 秒视频，可用 microSD 导入；导入后从内存播放。",
+    "subscription": "AiMOR 基础分享可用。",
+    "insight": "与同品牌的 Frameo 版 App 不同，购买时可根据亲友已有账户选用。",
+    "sources": [
+      {
+        "title": "AEEZO 10.1 英寸 AiMOR 美国官网",
+        "url": "https://aeezo.com/products/10-1-digital-picture-frame",
+        "note": "美国售价、32GB、分辨率与短视频、microSD 使用方式。"
+      }
+    ]
+  },
+  {
+    "id": "aeezo-frameo-101",
+    "brand": "AEEZO",
+    "name": "Frameo 10.1″ 16GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国 AEEZO 列表提供购买入口，部分区域可能不同。",
+    "price": {
+      "amount": 43.69,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国 AEEZO 列表报价。"
+    },
+    "screen": "10.1 英寸 HD IPS 触屏，16GB。",
+    "design": "白色桌面框，横竖自动旋转，并可壁挂。",
+    "sharing": "Frameo App 分享照片或视频。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "比 32GB AiMOR 版机内空间少，但能复用家人现有 Frameo 连接和操作习惯。",
+    "sources": [
+      {
+        "title": "Walmart 美国 AEEZO 相框列表",
+        "url": "https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie",
+        "note": "零售报价及区分 AiMOR 与 Frameo 的规格。"
+      }
+    ]
+  },
+  {
+    "id": "aeezo-aimor-156",
+    "brand": "AEEZO",
+    "name": "AiMOR 15.6″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国品牌相框分类有销售入口，库存随收货地址变化。",
+    "price": {
+      "amount": 129.99,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国品牌列表报价，促销期间可能有不同价格。"
+    },
+    "screen": "15.6 英寸全高清 IPS 触屏，32GB。",
+    "design": "黑色大框，桌摆或壁挂，自动旋转。",
+    "sharing": "AiMOR App 远程发照片和视频。",
+    "subscription": "AiMOR 基础分享可用。",
+    "insight": "在中档价位提供大屏和 32GB，相比 10.1 英寸款更适合家庭公共区域。",
+    "sources": [
+      {
+        "title": "Walmart 美国 AEEZO 15.6 英寸商品页",
+        "url": "https://www.walmart.com/ip/5386446235",
+        "note": "售价与销售区、显示屏及 AiMOR 支持。"
+      },
+      {
+        "title": "Walmart 美国 AEEZO 相框列表",
+        "url": "https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie",
+        "note": "零售报价及区分 AiMOR 与 Frameo 的规格。"
+      }
+    ]
+  },
+  {
+    "id": "radioshack-6301722",
+    "brand": "RadioShack",
+    "name": "10.1″ Wi-Fi Digital Photo Frame",
+    "model": "6301722",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 77.99,
+      "currency": "USD",
+      "note": "2026-11-27 RadioShack 美国官网活动价，页面 MSRP 为 129.99 美元。"
+    },
+    "screen": "10.1 英寸 LCD 触屏，32GB；官方标 1080P，商品说明未列具体像素矩阵。",
+    "design": "深色边框，支持横竖摆放。",
+    "sharing": "连接 Wi-Fi 后通过 Frameo 配对码邀请亲友发送照片与短视频。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "定位是低价常规触屏相框，Frameo 适合已有同生态设备的家庭。",
+    "sources": [
+      {
+        "title": "RadioShack 6301722 美国官方商品页",
+        "url": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+        "note": "美国在售价格、型号及 Frameo 生态。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片和短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "aluratek-aft11f",
+    "brand": "Aluratek",
+    "name": "11.6″ Wi-Fi 相框与实时视频通话",
+    "model": "AFT11F",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "现有美国零售产品页面及品牌支持，当前新机库存或成交价待核验。",
+    "screen": "11.6 英寸 1366 × 768 IPS 触屏，16GB。",
+    "design": "黑色外框，桌面摆放，集成摄像头。",
+    "sharing": "支持家人发送照片与实时视频通话，也能通过 SD 或 USB 本地放图。",
+    "insight": "视频通话使接收者能从照片轮播切换为实时交流；实体存储依然可独立使用。",
+    "sources": [
+      {
+        "title": "Aluratek 官方 AFT11F 产品介绍",
+        "url": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
+        "note": "品牌说明实时视频及 11.6 英寸触屏。"
+      },
+      {
+        "title": "B&H 美国 AFT11F 商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1750149-REG/aluratek_aft11f_11_6_wifi_digital_photo.html",
+        "note": "型号、容量与 USB 或 SD 接口。"
+      }
+    ]
+  },
+  {
+    "id": "canupdog-frameo-16",
+    "brand": "Canupdog",
+    "name": "Frameo 16″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。",
+    "screen": "16 英寸 1920 × 1080 IPS 触屏，32GB，运动感应。",
+    "design": "黑色边框，横竖自动旋转，支持壁挂。",
+    "sharing": "Frameo App 远程分享，也支持 microSD 扩展。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "黑色壁挂大屏与人体活动感应适合公共区域使用。",
+    "sources": [
+      {
+        "title": "Walmart 美国 Canupdog 商品页",
+        "url": "https://business.walmart.com/ip/2875928392",
+        "note": "零售商展示的品牌、尺寸、联网及配置；库存按所在地区变化。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片和短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "nusican-frameo-156-64gb",
+    "brand": "NUSICAN",
+    "name": "Frameo 15.6″ 64GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国线上商品页有报价和配送入口，实际库存按地址。",
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国商品页面报价。"
+    },
+    "screen": "15.6 英寸 1920 × 1080 IPS 触屏，64GB。",
+    "design": "黑色外框，横竖自动旋转，支持壁挂。",
+    "sharing": "2.4 GHz Wi-Fi 下通过 Frameo 分享，可经 USB 或 SD 导入和备份。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "内置 64GB 能多存一部分视频，USB 和 SD 便于在断网地点维护媒体。",
+    "sources": [
+      {
+        "title": "Walmart 美国 NUSICAN 商品页",
+        "url": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
+        "note": "零售商展示的品牌、尺寸、联网及配置；库存按所在地区变化。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片和短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "arktronic-frameo-215",
+    "brand": "Arktronic",
+    "name": "Frameo 21.5″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Walmart 美国线上商品页有报价和配送入口，实际库存按地址。",
+    "price": {
+      "amount": 219.99,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国商品页面报价。"
+    },
+    "screen": "21.5 英寸 1920 × 1080 IPS 触屏，32GB。",
+    "design": "黑色外框，大屏可壁挂并支持横竖显示。",
+    "sharing": "Frameo App 远程共享，并支持 USB 或 microSD。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "客厅或走廊远看很醒目，1920 × 1080 在 21.5 英寸上近看像素密度低于常规 10 英寸高分屏。",
+    "sources": [
+      {
+        "title": "Walmart 美国 Arktronic 商品页",
+        "url": "https://business.walmart.com/ip/18443569665",
+        "note": "零售商展示的品牌、尺寸、联网及配置；库存按所在地区变化。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片和短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "sbusfgt-frameo-156",
+    "brand": "SBUSFGT",
+    "name": "Frameo 15.6″ 32GB",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "needs_check",
+    "statusNote": "Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。",
+    "screen": "15.6 英寸 1920 × 1080 IPS 触屏，32GB。",
+    "design": "横竖自动旋转，适用于桌面或壁挂。",
+    "sharing": "Wi-Fi 下用 Frameo App 接收照片和视频。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "相似屏幕规格下，比 64GB 方案更适合主要播照片的商品定位。",
+    "sources": [
+      {
+        "title": "Walmart 美国 SBUSFGT 商品页",
+        "url": "https://www.walmart.com/ip/17082807825",
+        "note": "零售商展示的品牌、尺寸、联网及配置；库存按所在地区变化。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片和短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "cozyla-frame-10",
+    "brand": "Cozyla",
+    "name": "Frame 10″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 112,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Cozyla 品牌店活动价，页面常规价 139.99 美元。"
+    },
+    "screen": "10 英寸 1280 × 800 IPS 触屏，16:10。",
+    "design": "黑色有无白色卡纸可选，带可拆支架，支持桌摆或壁挂。",
+    "sharing": "Cozyla+ App、电子邮件、Google Photos 或网页可上传；品牌称 App 或 Google Photos 可播约 10 分钟的视频。",
+    "subscription": "基础相框服务和无限云储存无需订阅。",
+    "insight": "既支持上传较长视频，也能预先配置收件人的 Wi-Fi，适合远程礼赠。",
+    "sources": [
+      {
+        "title": "Cozyla Frame 10 美国官方商品页",
+        "url": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+        "note": "美国购买入口、设备规格与当期活动价。"
+      },
+      {
+        "title": "Cozyla 美国官方相框系列",
+        "url": "https://www.cozyla.com/collections/digital-frame",
+        "note": "10、17、32 英寸在售系列、分享、安装和价格基准。"
+      }
+    ]
+  },
+  {
+    "id": "cozyla-frame-17",
+    "brand": "Cozyla",
+    "name": "Frame 17″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 215.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Cozyla 品牌店活动价，页面常规价 269.99 美元。"
+    },
+    "screen": "17 英寸 1280 × 960 IPS 触屏，4:3。",
+    "design": "矩形大边框、可拆桌架，支持壁挂。",
+    "sharing": "Cozyla+ App、电子邮件、Google Photos 或网页可上传；品牌称 App 或 Google Photos 可播约 10 分钟的视频。",
+    "subscription": "基础相框服务和无限云储存无需订阅。",
+    "insight": "4:3 屏和长视频分享适合多人参与的家庭相簿，也适合从稍远位置观看。",
+    "sources": [
+      {
+        "title": "Cozyla Frame 17 美国官方商品页",
+        "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+        "note": "美国购买入口、设备规格与当期活动价。"
+      },
+      {
+        "title": "Cozyla 美国官方相框系列",
+        "url": "https://www.cozyla.com/collections/digital-frame",
+        "note": "10、17、32 英寸在售系列、分享、安装和价格基准。"
+      }
+    ]
+  },
+  {
+    "id": "cozyla-frame-32",
+    "brand": "Cozyla",
+    "name": "Frame 32″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 479.99,
+      "currency": "USD",
+      "note": "2026-11-27 美国 Cozyla 品牌店活动价，页面常规价 599.99 美元。"
+    },
+    "screen": "32 英寸 1920 × 1080 大型防眩光屏。",
+    "design": "大幅方框机身，随附可旋转壁挂支架。",
+    "sharing": "Cozyla+ App、电子邮件、Google Photos 或网页可上传；品牌称 App 或 Google Photos 可播约 10 分钟的视频。",
+    "subscription": "基础相框服务和无限云储存无需订阅。",
+    "insight": "尺寸接近小型电视，专用壁挂方便照片和陈设进入更大的空间。",
+    "sources": [
+      {
+        "title": "Cozyla Frame 32 美国官方商品页",
+        "url": "https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame",
+        "note": "美国购买入口、设备规格与当期活动价。"
+      },
+      {
+        "title": "Cozyla 美国官方相框系列",
+        "url": "https://www.cozyla.com/collections/digital-frame",
+        "note": "10、17、32 英寸在售系列、分享、安装和价格基准。"
+      }
+    ]
+  },
+  {
+    "id": "myfirst-frame-clario",
+    "brand": "myFirst",
+    "name": "Frame Clario",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "2026-11-27 myFirst 美国官网活动价，页面对照价 99.99 美元。"
+    },
+    "screen": "7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。",
+    "design": "紧凑桌面机身，内置 2MP 摄像头、扬声器和麦克风。",
+    "sharing": "通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+    "insight": "照片播放与亲子通话集中在一台设备，联系名单可由家长管理。",
+    "sources": [
+      {
+        "title": "myFirst Frame Clario 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+        "note": "官方美国报价、显示方式和家庭分享功能。"
+      },
+      {
+        "title": "myFirst 美国官方相框目录",
+        "url": "https://us.myfirst.tech/collections/digital-frame",
+        "note": "三个家用相框型号、官方美国促销报价以及侧重点。"
+      }
+    ]
+  },
+  {
+    "id": "myfirst-frame-live",
+    "brand": "myFirst",
+    "name": "Frame Live",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 89.99,
+      "currency": "USD",
+      "note": "2026-11-27 myFirst 美国官网活动价，页面对照价 149 美元。"
+    },
+    "screen": "16:10 防眩光哑光显示屏，支持横竖自动旋转。",
+    "design": "黑白桌面相框外形，支持人体感应和闹钟。",
+    "sharing": "使用 myFirst Circle 分享照片或视频。",
+    "insight": "适合已使用 myFirst 相机或儿童手表的家庭，在常规相框外增加安静时段与自动唤醒。",
+    "sources": [
+      {
+        "title": "myFirst Frame Live 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-live",
+        "note": "官方美国报价、显示方式和家庭分享功能。"
+      },
+      {
+        "title": "myFirst 美国官方相框目录",
+        "url": "https://us.myfirst.tech/collections/digital-frame",
+        "note": "三个家用相框型号、官方美国促销报价以及侧重点。"
+      }
+    ]
+  },
+  {
+    "id": "myfirst-frame-doodle",
+    "brand": "myFirst",
+    "name": "Frame Doodle",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "2026-11-27 myFirst 美国官网活动价，页面对照价 109 美元。"
+    },
+    "screen": "9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。",
+    "design": "可在外框上用随附画笔涂画，兼有桌面床头闹钟形式。",
+    "sharing": "myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+    "insight": "可涂写外框让小孩参与装饰，4:3 画面适合手机照片。",
+    "sources": [
+      {
+        "title": "myFirst Frame Doodle 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+        "note": "官方美国报价、显示方式和家庭分享功能。"
+      },
+      {
+        "title": "myFirst 美国官方相框目录",
+        "url": "https://us.myfirst.tech/collections/digital-frame",
+        "note": "三个家用相框型号、官方美国促销报价以及侧重点。"
+      }
+    ]
+  },
+  {
+    "id": "apolosign-neon-101",
+    "brand": "Apolosign",
+    "name": "Neon Light Digital Photo Frame 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 59,
+      "currency": "USD",
+      "note": "2026-11-27 Apolosign 美国官网列结账优惠后 59 美元，页面在售标价 79 美元。"
+    },
+    "screen": "10.1 英寸 IPS 触屏，16:10，32GB；官方图列 1280 × 800，正文有 FHD 用语。",
+    "design": "带可调色 RGB 灯光的边框，接受横竖自动旋转。",
+    "sharing": "Frameo 远程接收图片和视频，可用 SD 卡导入；可同步家庭日历。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "环境灯可匹配照片颜色，适合希望相框同时充当氛围灯的家庭。",
+    "sources": [
+      {
+        "title": "Apolosign 美国 Neon Light 官方商品页",
+        "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+        "note": "灯效功能、帧规格、Frameo 和活动价。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片及短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "proscan-elite-pedpf1400",
+    "brand": "Proscan Elite",
+    "name": "14.1″ Wi-Fi Digital Picture Frame",
+    "model": "PEDPF1400",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 84.99,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国商品页活动价。"
+    },
+    "screen": "14.1 英寸 1280 × 800 触屏，16:10，32GB 本地存储。",
+    "design": "黑色宽边框，桌面支架。",
+    "sharing": "Frameo 远程接收照片和短视频，也支持 microSD。",
+    "subscription": "Frameo 基础免费，可选 Plus。",
+    "insight": "比常见 10.1 英寸扩大显示面积，仍维持 1280 × 800，适合以客厅远看为主。",
+    "sources": [
+      {
+        "title": "Walmart 美国 Proscan Elite 商品页",
+        "url": "https://www.walmart.com/ip/7772400285",
+        "note": "型号、显示、Frameo 支持、美国标价和购买入口。"
+      },
+      {
+        "title": "Frameo 官方免费版及附加订阅",
+        "url": "https://www.frameo.com/subscriptions/",
+        "note": "基础照片及短片投送与收费功能区别。"
+      }
+    ]
+  },
+  {
+    "id": "rca-uhale-101",
+    "brand": "RCA",
+    "name": "Uhale WiFi Digital Photo Frame 10.1″",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 63.99,
+      "currency": "USD",
+      "note": "2026-11-27 核验的 Walmart 美国页面展示价，配送价格随地址。"
+    },
+    "screen": "10.1 英寸 IPS 触屏，32GB，零售标题标 1080P。",
+    "design": "矩形边框，可壁挂，支持横竖自动旋转。",
+    "sharing": "通过 Uhale App 传照片或视频。",
+    "insight": "使用 Uhale，适合和同生态其他相框配对，家庭多人使用前可先核对现有 App。",
+    "sources": [
+      {
+        "title": "Walmart 美国 RCA Uhale 商品页",
+        "url": "https://www.walmart.com/ip/17528705141",
+        "note": "品牌机型、Uhale、32GB 与美国销售。",
+        "imageUrl": "https://i5.walmartimages.com/seo/RCA-10-1-WiFi-Digital-Photo-Frame_5792e141-2d8c-4b0d-8254-cd17eba54049.34b6ae9185f3a9151f13a77968ae55d8.jpeg?odnBg=FFFFFF&odnHeight=576&odnWidth=576"
+      },
+      {
+        "title": "Walmart 同渠道商品报价快照",
+        "url": "https://www.walmart.com/ip/10298564949",
+        "note": "同渠道推荐商品区显示 RCA Uhale 的 63.99 美元报价。"
+      }
+    ]
+  },
+  {
+    "id": "sonicgrace-sdpf10s",
+    "brand": "Sonicgrace",
+    "name": "10.1″ Digital Photo Frame",
+    "model": "SDPF10S",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 49.99,
+      "currency": "USD",
+      "note": "2026-11-27 品牌美国网店显示价，原价 69.99 美元。"
+    },
+    "screen": "10.1 英寸 1024 × 600 LCD。",
+    "design": "遥控器和桌架，支持壁挂。",
+    "sharing": "以 SD/SDHC 或 U 盘导入本地照片、播放幻灯片。",
+    "subscription": "无订阅。",
+    "insight": "给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。",
+    "sources": [
+      {
+        "title": "Sonicgrace SDPF10S 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+        "note": "品牌官网列型号、本地接口、分辨率与价格。"
+      }
+    ]
+  },
+  {
+    "id": "eco4life-cpf2210",
+    "brand": "eco4life",
+    "name": "21.5″ WiFi Art Photo Frame",
+    "model": "CPF2210",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "2026-11-27 eco4life 美国官方目录价，页面对照价 369.99 美元。"
+    },
+    "screen": "21.5 英寸 1920 × 1080 IPS 防眩光显示，32GB。",
+    "design": "大幅艺术相框，可作为墙面陈设。",
+    "sharing": "以 Wi-Fi 更新照片及艺术图像。",
+    "insight": "大尺寸抗眩显示兼顾个人相册与挂墙艺术图像，固定电源更适合连续轮播。",
+    "sources": [
+      {
+        "title": "eco4life CPF2210 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+        "note": "品牌确认机型、显示尺寸和销售入口。"
+      },
+      {
+        "title": "eco4life 美国官方相框目录",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame",
+        "note": "品牌列 21.5 英寸 LCD 和 Huessen 彩色电子纸在售与美国价格。"
+      }
+    ]
+  },
+  {
+    "id": "huessen-color-epaper-133",
+    "brand": "Huessen",
+    "name": "13.3″ Color E-Paper Art Frame",
+    "market": [
+      "美国"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国商品页显示购买入口，实际库存以结账时为准。",
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "2026-11-27 eco4life 美国官方目录所列 Huessen 价格。"
+    },
+    "screen": "13.3 英寸 1600 × 1200 彩色电子纸。",
+    "design": "装裱式边框，可展示私人照片或作为纸感艺术陈设。",
+    "sharing": "支持通过 Wi-Fi 和配套 App 控制照片与画作。",
+    "insight": "价位接近高端 LCD 相框，电子纸更适合希望长期呈现一张照片或艺术图像的墙面。",
+    "sources": [
+      {
+        "title": "Huessen 13.3 英寸电子纸美国商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+        "note": "官方经销店列彩色电子纸、应用控制与美国销售。"
+      },
+      {
+        "title": "eco4life 美国官方相框目录",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame",
+        "note": "品牌列 21.5 英寸 LCD 和 Huessen 彩色电子纸在售与美国价格。"
+      }
+    ]
+  }
+]

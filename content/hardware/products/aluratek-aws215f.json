@@ -1,0 +1,101 @@
+{
+  "id": "aluratek-aws215f",
+  "brand": "Aluratek",
+  "name": "15″ 感应 Wi-Fi 触屏 32GB",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "AWS215F",
+    "screen": "15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。",
+    "design": "可拆桌架，横竖自动旋转，也可壁挂。",
+    "sharing": "用 Aluratek Smart Frame App 远程传照片和视频。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。",
+    "priceAmount": 127.49,
+    "currency": "USD"
+  },
+  "tagline": "与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。",
+  "officialUrl": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+  "status": "on_sale",
+  "statusEvidence": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 127.49",
+    "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 169.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "用 Aluratek Smart Frame App 远程传照片和视频。"
+  },
+  "highlights": [
+    "联网相框",
+    "AWS215F",
+    "15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。",
+    "可拆桌架，横竖自动旋转，也可壁挂。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。用 Aluratek Smart Frame App 远程传照片和视频。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。 用 Aluratek Smart Frame App 远程传照片和视频。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。 内容路径为用 Aluratek Smart Frame App 远程传照片和视频。",
+    "aesthetics": "外观与摆放。可拆桌架，横竖自动旋转，也可壁挂。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Aluratek 美国官方商品页标注现货并显示加入购物车。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 与 15.6 英寸的 AWS15F 是不同型号。该款有人体感应和更大存储，分辨率较低。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "15 英寸 1024 × 768 IPS 触屏，32GB，有人体活动感应。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "用 Aluratek Smart Frame App 远程传照片和视频。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "可拆桌架，横竖自动旋转，也可壁挂。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aluratek AWS215F 美国官方商品页",
+      "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+      "note": "具体型号、美国售价、库存及参数。",
+      "kind": "product-source",
+      "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-auto-rotation-motion-sensor-32gb-main-hoirzontal-min.jpg?v=1754522802&width=2000",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Aluratek 官方机型 App 绑定说明",
+      "url": "https://aluratek.com/blogs/all-blogs/hot-tip-2",
+      "note": "官方列出使用 Aluratek Smart Frame 的确切 SKU；品牌另有 Frametime 等 App。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,100 @@
+{
+  "id": "dragon-touch-classic-21-5",
+  "brand": "Dragon Touch",
+  "name": "Classic 21 21.5″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "Classic 21",
+    "screen": "21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。",
+    "design": "黑色大幅机身，可桌摆或壁挂，自动切换横竖。",
+    "sharing": "双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+    "subscription": "官方称 VPhoto App 可长期免费使用。",
+    "insight": "桌面与墙面均可放，遥控更适合挂在手够不到的高度。",
+    "priceAmount": 249.99,
+    "currency": "USD"
+  },
+  "tagline": "桌面与墙面均可放，遥控更适合挂在手够不到的高度。",
+  "officialUrl": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+  "status": "needs_check",
+  "statusEvidence": "Dragon Touch 美国官网标记 Sold out，尚未验证其他销售方现货。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 249.99",
+    "note": "2026-11-27 Dragon Touch 美国官网显示价，原价 299.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。"
+  },
+  "highlights": [
+    "联网相框",
+    "Classic 21",
+    "21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。",
+    "黑色大幅机身，可桌摆或壁挂，自动切换横竖。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是桌面与墙面均可放，遥控更适合挂在手够不到的高度。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。 双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。 内容路径为双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+    "aesthetics": "外观与摆放。黑色大幅机身，可桌摆或壁挂，自动切换横竖。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Dragon Touch 美国官网标记 Sold out，尚未验证其他销售方现货。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。桌面与墙面均可放，遥控更适合挂在手够不到的高度。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 桌面与墙面均可放，遥控更适合挂在手够不到的高度。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "21.5 英寸 IPS 大屏，遥控或物理键操作，支持环境亮度调节，32GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "双频 Wi-Fi、VPhoto App，支持 TF 卡与 USB 导入。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色大幅机身，可桌摆或壁挂，自动切换横竖。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dragon Touch Classic 21 21.5″ 美国官方商品页",
+      "url": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+      "note": "购买状态、报价、机身与官方配置。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Dragon Touch 官方机型与 App 支持",
+      "url": "https://support.dragontouch.com/hc/en-us/articles/57221123430169-Digital-Photo-Frames-Features-Models-and-Power-Specifications",
+      "note": "型号与配套 App，注意同名机型有不同版本。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

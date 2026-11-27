@@ -1,0 +1,98 @@
+{
+  "id": "myfirst-frame-doodle",
+  "brand": "myFirst",
+  "name": "Frame Doodle",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。",
+    "design": "可在外框上用随附画笔涂画，兼有桌面床头闹钟形式。",
+    "sharing": "myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "可涂写外框让小孩参与装饰，4:3 画面适合手机照片。",
+    "priceAmount": 79.99,
+    "currency": "USD"
+  },
+  "tagline": "可涂写外框让小孩参与装饰，4:3 画面适合手机照片。",
+  "officialUrl": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+  "status": "on_sale",
+  "statusEvidence": "美国商品页显示购买入口，实际库存以结账时为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 79.99",
+    "note": "2026-11-27 myFirst 美国官网活动价，页面对照价 109 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。"
+  },
+  "highlights": [
+    "联网相框",
+    "9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。",
+    "可在外框上用随附画笔涂画，兼有桌面床头闹钟形式。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是可涂写外框让小孩参与装饰，4:3 画面适合手机照片。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。 myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。 内容路径为myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+    "aesthetics": "外观与摆放。可在外框上用随附画笔涂画，兼有桌面床头闹钟形式。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国商品页显示购买入口，实际库存以结账时为准。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。可涂写外框让小孩参与装饰，4:3 画面适合手机照片。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 可涂写外框让小孩参与装饰，4:3 画面适合手机照片。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "9 英寸 1067 × 800 IPS 抗眩触屏，4:3，32GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "myFirst Circle 分享照片和视频，可用 TF 卡扩充，另有日出闹钟与睡前白噪声。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "可在外框上用随附画笔涂画，兼有桌面床头闹钟形式。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "myFirst Frame Doodle 美国官方商品页",
+      "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+      "note": "官方美国报价、显示方式和家庭分享功能。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "myFirst 美国官方相框目录",
+      "url": "https://us.myfirst.tech/collections/digital-frame",
+      "note": "三个家用相框型号、官方美国促销报价以及侧重点。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

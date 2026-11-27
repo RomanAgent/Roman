@@ -1,0 +1,101 @@
+{
+  "id": "muse-frame-2-55",
+  "brand": "Muse Frame",
+  "name": "Muse Frame 2 55 英寸",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "Frame 2 55 英寸",
+    "screen": "55 英寸 4K 防眩哑光屏。",
+    "design": "黑色或白色木框，含 180° 旋转壁挂，约重 24kg。",
+    "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
+    "insight": "大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。",
+    "priceAmount": 1799.25,
+    "currency": "USD"
+  },
+  "tagline": "大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。",
+  "officialUrl": "https://www.museframe.io/products/muse-frame",
+  "status": "on_sale",
+  "statusEvidence": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+  "regions": [
+    "美国",
+    "跨境直邮"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 1,799.25",
+    "note": "美国官网黑五快照，按尺寸计价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "手机应用发送个人照片与视频，画作服务及接口依型号。"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "Frame 2 55 英寸",
+    "55 英寸 4K 防眩哑光屏。",
+    "黑色或白色木框，含 180° 旋转壁挂，约重 24kg。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。55 英寸 4K 防眩哑光屏。 手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为55 英寸 4K 防眩哑光屏。 内容路径为手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "aesthetics": "外观与摆放。黑色或白色木框，含 180° 旋转壁挂，约重 24kg。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "55 英寸 4K 防眩哑光屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色或白色木框，含 180° 旋转壁挂，约重 24kg。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Muse Frame 2 官方购买页",
+      "url": "https://www.museframe.io/products/muse-frame",
+      "note": "尺寸报价、购买选项及个人内容功能。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Muse Frame 官方尺寸规格",
+      "url": "https://www.museframe.io/pages/size-chart",
+      "note": "常规尺寸的分辨率、接口及艺术内容差异。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

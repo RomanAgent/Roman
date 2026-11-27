@@ -1,22 +1,22 @@
 {
   "id": "amazon-echo-show-16",
-  "name": "Amazon Echo Show 16",
+  "name": "Amazon Echo Show 16（2026）",
   "brand": "Amazon",
   "category": "home-assistant",
   "tagline": "以生成式交互卡片组织家庭日程和控制",
   "officialUrl": "https://www.amazon.com/dp/B0G37245M5",
   "status": "preorder",
-  "statusEvidence": "官方商品链接已实际打开，2026年10月28日发布页明确接受预订、计划年内发货；按预售，不把标准屏和Nanomatte表面版本拆成两款。",
+  "statusEvidence": "美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。",
   "regions": [
-    "美国Amazon预订"
+    "美国"
   ],
   "china": {
     "availability": "unclear",
     "note": "本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。"
   },
   "price": {
-    "text": "标准屏US$499.99；预售活动减US$100",
-    "note": "核查时官方地区参考价，保留原币种；订阅、税运、附件及优惠以结账为准，预订定金不等于整机价格。"
+    "text": "USD 499.99",
+    "note": "标准屏美国标价。Nanomatte 屏官方标价 USD 569.99。历史首发优惠以结算为准。"
   },
   "ai": {
     "type": "hybrid",
@@ -26,7 +26,11 @@
   "highlights": [
     "公共触屏",
     "摄像语音",
-    "Alexa+内容"
+    "Alexa+内容",
+    "带相框模式的智能屏",
+    "B0G37245M5（标准屏）",
+    "16 英寸高清触屏，有标准和 Nanomatte 防眩屏选项。",
+    "可挂墙，另可购支架。标准屏与 Nanomatte 保留在同一系列。"
   ],
   "analysis": {
     "demand": "需求假设：家庭希望把共享日历、购物比较和家居状态放到公共屏幕，减少每人分别查看手机。应验证生成卡片能否降低沟通遗漏，屏幕变大和内容更丰富不必然让多人协作更容易。",
@@ -71,30 +75,39 @@
   ],
   "sources": [
     {
-      "title": "Amazon Echo Show 16 官方购买页",
+      "title": "Amazon 美国商品页",
       "url": "https://www.amazon.com/dp/B0G37245M5",
-      "kind": "official-store",
+      "note": "标准屏零售入口。",
+      "kind": "product-source",
       "supports": [
         "status",
-        "price",
         "technology"
-      ],
-      "note": "实际打开核查当前购买或预订入口，未实际下单；价格与交付按具体地区。"
+      ]
     },
     {
-      "title": "Amazon Echo Show 16 官方预售及技术",
+      "title": "Amazon Echo Show 16 发布说明",
       "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
-      "kind": "official-spec",
+      "note": "核对预购、两类屏幕售价及全屏相框模式。",
+      "kind": "product-source",
       "supports": [
-        "technology",
-        "support"
-      ],
-      "note": "实际打开的官方技术与使用资料，宣传效果并非本轮独立实测。"
+        "technology"
+      ]
     }
   ],
-  "checkedAt": "2026-11-04",
+  "checkedAt": "2026-11-27",
   "audience": "consumer",
   "saleMode": "preorder",
+  "frame": {
+    "kind": "smart-display",
+    "model": "B0G37245M5（标准屏）",
+    "screen": "16 英寸高清触屏，有标准和 Nanomatte 防眩屏选项。",
+    "design": "可挂墙，另可购支架。标准屏与 Nanomatte 保留在同一系列。",
+    "sharing": "Screen Styles 提供全屏相框，照片通过 Amazon Photos 进入，也可以切换日历和家庭控制。",
+    "subscription": "照片、Alexa+、Fire TV 内容依各服务与地区条款。",
+    "insight": "适合已经有墙装中控需求的家庭，应在真实室内光线下比较两种面板和长期开启的效果。",
+    "priceAmount": 499.99,
+    "currency": "USD"
+  },
   "deepDive": {
     "checkedAt": "2026-11-04",
     "sources": [

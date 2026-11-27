@@ -1,0 +1,98 @@
+{
+  "id": "boe-igallery-s2",
+  "brand": "京东方 BOE",
+  "name": "BOE 画屏 S2",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "32A620 / 32A610",
+    "screen": "32 英寸 1920×1080 ADSDS LCD",
+    "design": "中幅相框外形，805×500×60.5 毫米，有内置音箱。",
+    "sharing": "官方历史资料支持云画作，并介绍 S2 的语音交互。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。"
+  },
+  "tagline": "体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。",
+  "officialUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2",
+  "status": "needs_check",
+  "statusEvidence": "BOE 官网保留产品资料，京东公开商品目录有型号线索，未验证可交付库存与成交价。",
+  "regions": [
+    "中国大陆"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "有中国大陆型号线索，付款和交付情况待复核。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "官方历史资料支持云画作，并介绍 S2 的语音交互。"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "32A620 / 32A610",
+    "32 英寸 1920×1080 ADSDS LCD",
+    "中幅相框外形，805×500×60.5 毫米，有内置音箱。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。官方历史资料支持云画作，并介绍 S2 的语音交互。",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。32 英寸 1920×1080 ADSDS LCD 官方历史资料支持云画作，并介绍 S2 的语音交互。",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为32 英寸 1920×1080 ADSDS LCD 内容路径为官方历史资料支持云画作，并介绍 S2 的语音交互。",
+    "aesthetics": "外观与摆放。中幅相框外形，805×500×60.5 毫米，有内置音箱。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，BOE 官网保留产品资料，京东公开商品目录有型号线索，未验证可交付库存与成交价。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 体积和功耗更符合墙面定点艺术陈列，相对 S3 也有更灵活的布置空间。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "32 英寸 1920×1080 ADSDS LCD",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "官方历史资料支持云画作，并介绍 S2 的语音交互。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "中幅相框外形，805×500×60.5 毫米，有内置音箱。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "京东方官方画屏产品页",
+      "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2",
+      "note": "对应系列品牌产品或规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "京东公开画屏目录",
+      "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+      "note": "渠道识别型号、饰面和商品供应线索。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "photospring-view-10",
+  "brand": "PhotoSpring",
+  "name": "View Battery Powered 10″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+    "design": "桌摆相框，支持适配器或内置充电电池，官方称约 4 小时。",
+    "sharing": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "subscription": "官方宣称使用相框无需订阅。",
+    "insight": "可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。",
+    "priceAmount": 139,
+    "currency": "USD"
+  },
+  "tagline": "可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。",
+  "officialUrl": "https://photospring.com/products/photospring-view-10-digital-frame",
+  "status": "on_sale",
+  "statusEvidence": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 139",
+    "note": "2026-11-27 美国 PhotoSpring 官网单台显示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。"
+  },
+  "highlights": [
+    "联网相框",
+    "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+    "桌摆相框，支持适配器或内置充电电池，官方称约 4 小时。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。 支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。 内容路径为支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+    "aesthetics": "外观与摆放。桌摆相框，支持适配器或内置充电电池，官方称约 4 小时。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国品牌官网当前商品页显示购买入口，实际库存以结账为准。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280 × 800 IPS 触屏，32GB 本地存储。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "支持 App、邮件、网页、Google Photos 以及本地 USB，官方列照片和高清视频分享。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "桌摆相框，支持适配器或内置充电电池，官方称约 4 小时。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhotoSpring View Battery Powered 10″ 美国官方商品页",
+      "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+      "note": "美国单台报价、分辨率、供电和分享。",
+      "kind": "product-source",
+      "imageUrl": "https://photospring.com/cdn/shop/files/PS-WB-168-2a.jpg?v=1762895398",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "PhotoSpring 官方系列对比",
+      "url": "https://photospring.com/",
+      "note": "型号、容量、供电、视频和分享功能对比。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

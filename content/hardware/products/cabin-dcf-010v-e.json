@@ -1,0 +1,100 @@
+{
+  "id": "cabin-dcf-010v-e",
+  "brand": "CABIN",
+  "name": "DCF-010V(E) 无线数码相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "DCF-010V(E)",
+    "screen": "10.1 英寸 1280×800 IPS 触摸屏",
+    "design": "黑色外框带桌面支架，采用日文菜单。",
+    "sharing": "VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。",
+    "priceAmount": 19800,
+    "currency": "JPY"
+  },
+  "tagline": "可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。",
+  "officialUrl": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+  "status": "on_sale",
+  "statusEvidence": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+  "regions": [
+    "日本"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "JPY 19,800",
+    "note": "日本渠道展示价格，含税"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。"
+  },
+  "highlights": [
+    "联网相框",
+    "DCF-010V(E)",
+    "10.1 英寸 1280×800 IPS 触摸屏",
+    "黑色外框带桌面支架，采用日文菜单。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1280×800 IPS 触摸屏 VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1280×800 IPS 触摸屏 内容路径为VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+    "aesthetics": "外观与摆放。黑色外框带桌面支架，采用日文菜单。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，日本品牌商城或零售目录有购买渠道。库存依地区及颜色。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1280×800 IPS 触摸屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "VPhoto App 连 Wi-Fi 远程分享照片与视频，16 GB，支持 microSD。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色外框带桌面支架，采用日文菜单。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "日本官方或零售单品页",
+      "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+      "note": "浅沼商会直销和技术规格。价格来源为当地零售列表。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "日本渠道商品或价格证据",
+      "url": "https://www.yodobashi.com/category/19055/38096/m0000000591/",
+      "note": "核实配置、可购买渠道和价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

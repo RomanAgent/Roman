@@ -7,7 +7,12 @@ assert(supply.complete===true,'供应链目录仍是临时构建，请完成全�
 const productMap=new Map(hardware.products.map(p=>[p.id,p]));
 const rawCompanies=readdirSync(new URL('content/supply-chain/',root)).filter(f=>/^companies-.+\.json$/.test(f)).flatMap(f=>read('content/supply-chain/'+f));
 const rawDeep=readdirSync(new URL('content/hardware/deep/',root)).filter(f=>f.endsWith('.json')).flatMap(f=>read('content/hardware/deep/'+f));
-assert.equal(rawCompanies.length,supply.companies.length);assert.equal(rawDeep.length,hardware.products.length,'产品深析覆盖不完整');
+const profiledIds=new Set(rawDeep.map(p=>p.id));
+const priorityProducts=hardware.products.filter(p=>!p.frame||p.deepDive);
+assert.equal(rawCompanies.length,supply.companies.length);
+assert.equal(rawDeep.length,supply.counts.deepProducts,'供应链深析统计尚未同步');
+assert.equal(profiledIds.size,priorityProducts.length,'产品深析覆盖不完整');
+assert(priorityProducts.every(p=>profiledIds.has(p.id)),'缺少产品深析记录');
 const companyMap=new Map(supply.companies.map(c=>[c.id,c]));let links=0,disclosed=0;
 const supplyIndex=read('content/supply-chain/index.json'),hardwareIndex=read('content/hardware/index.json');
 assert.deepEqual(supplyIndex.companies.map(c=>c.id),supply.companies.map(c=>c.id),'公司摘要索引不同步');
@@ -21,8 +26,10 @@ for(const d of rawDeep){
  for(const l of d.supplierLinks){const c=companyMap.get(l.supplierId);assert(c,`${id} 关联公司不存在`);assert(c.roles.includes(l.role));assert(l.supplierSourceIds.every(s=>c.sources.some(x=>x.id===s)));assert(c.relatedProducts.some(r=>r.productId===id&&r.component===l.component&&r.relationship===l.relationship),`${id} 反向关联缺失`);links++;if(l.relationship==='disclosed')disclosed++;}
 }
 assert.equal(supply.counts.candidateLinks+supply.counts.disclosedLinks,links);assert.equal(supply.counts.disclosedLinks,disclosed);
-assert.equal(hardware.discovery.profiledProducts,hardware.products.length);
-const sceneIds=hardware.discovery.groups.flatMap(g=>g.productIds);assert.equal(new Set(sceneIds).size,hardware.products.length);assert.equal(sceneIds.length,hardware.products.length,'场景重复计数');
+assert.equal(hardware.discovery.profiledProducts,profiledIds.size);
+const sceneIds=hardware.discovery.groups.flatMap(g=>g.productIds);
+assert.equal(sceneIds.length,profiledIds.size,'场景覆盖不完整或重复计数');
+assert.deepEqual(new Set(sceneIds),profiledIds,'场景对应产品不同步');
 for(const p of hardware.products.filter(p=>p.status==='reservation'))assert.equal(p.saleMode,'reservation',`${p.id} 预约不能标成零售/正式预售`);
 for(const p of hardware.products.filter(p=>p.status==='assisted_program'))assert.equal(p.saleMode,'assisted-program',`${p.id} 资助申领不能标成零售/正式预售`);
 assert.equal(new Set(hardware.discovery.innovationProductIds).size,hardware.discovery.innovationProductIds.length,'创新专题产品重复');

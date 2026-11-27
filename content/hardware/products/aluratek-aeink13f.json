@@ -1,0 +1,91 @@
+{
+  "id": "aluratek-aeink13f",
+  "brand": "Aluratek",
+  "name": "Aluratek ePaper 13.3",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "model": "AEINK13F",
+    "screen": "13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。",
+    "design": "黑色宽框，支持挂墙，附亚克力支架。USB-C 充电以支持无外露电源线摆放。",
+    "sharing": "通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+    "subscription": "产品页未列基础传图月费。",
+    "insight": "像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。",
+    "priceAmount": 262.49,
+    "currency": "USD"
+  },
+  "tagline": "像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。",
+  "officialUrl": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+  "status": "on_sale",
+  "statusEvidence": "美国官方页面标明现货可发货，提供加购。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 262.49",
+    "note": "美国品牌官网核查日促销价，页面常规价 USD 349.99。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "AEINK13F",
+    "13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。",
+    "黑色宽框，支持挂墙，附亚克力支架。USB-C 充电以支持无外露电源线摆放。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。 通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。 内容路径为通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+    "aesthetics": "外观与摆放。黑色宽框，支持挂墙，附亚克力支架。USB-C 充电以支持无外露电源线摆放。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国官方页面标明现货可发货，提供加购。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色宽框，支持挂墙，附亚克力支架。USB-C 充电以支持无外露电源线摆放。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aluratek AEINK13F",
+      "url": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+      "note": "核对库存、官网价格、屏幕、充电及挂装。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

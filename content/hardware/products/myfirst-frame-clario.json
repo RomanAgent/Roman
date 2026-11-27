@@ -1,0 +1,98 @@
+{
+  "id": "myfirst-frame-clario",
+  "brand": "myFirst",
+  "name": "Frame Clario",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "smart-display",
+    "screen": "7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。",
+    "design": "紧凑桌面机身，内置 2MP 摄像头、扬声器和麦克风。",
+    "sharing": "通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "照片播放与亲子通话集中在一台设备，联系名单可由家长管理。",
+    "priceAmount": 79.99,
+    "currency": "USD"
+  },
+  "tagline": "照片播放与亲子通话集中在一台设备，联系名单可由家长管理。",
+  "officialUrl": "https://us.myfirst.tech/products/myfirst-frame-clario",
+  "status": "on_sale",
+  "statusEvidence": "美国商品页显示购买入口，实际库存以结账时为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 79.99",
+    "note": "2026-11-27 myFirst 美国官网活动价，页面对照价 99.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。"
+  },
+  "highlights": [
+    "带相框模式的智能屏",
+    "7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。",
+    "紧凑桌面机身，内置 2MP 摄像头、扬声器和麦克风。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是为已经需要家庭中控、音箱或日历的用户复用一块屏幕。本型号的取舍是照片播放与亲子通话集中在一台设备，联系名单可由家长管理。",
+    "userProfile": "潜在用户包括使用家庭语音助手或共享日历，也会浏览家庭相册的用户。实际适配度取决于以下内容入口及维护方式。通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+    "competition": "可与专用联网相框、闲置平板、其他同生态家庭助手比较。主要差异可从显示规格与内容入口观察。7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。 通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+    "supplyChain": "按功能推断涉及显示、音频与网络模组；摄像头和隐私开关按型号确定。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。 内容路径为通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+    "aesthetics": "外观与摆放。紧凑桌面机身，内置 2MP 摄像头、扬声器和麦克风。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国商品页显示购买入口，实际库存以结账时为准。 使用上可优先核验以下事项。检查照片模式持续时间、通知和广告插入、账号授权以及地区服务范围。",
+    "opportunity": "差异化判断。照片播放与亲子通话集中在一台设备，联系名单可由家长管理。 可用以下方式验证。连续观察一周空闲屏幕，记录照片展示占比和非照片内容出现频率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照专用联网相框、闲置平板、其他同生态家庭助手。 照片播放与亲子通话集中在一台设备，联系名单可由家长管理。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "7 英寸 1024 × 600 IPS 触屏，16GB，支持 TF 卡扩展。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "通过 myFirst Circle 接收私密家庭照片、视频和消息；可语音或视频通话及互动。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "紧凑桌面机身，内置 2MP 摄像头、扬声器和麦克风。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "myFirst Frame Clario 美国官方商品页",
+      "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+      "note": "官方美国报价、显示方式和家庭分享功能。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "myFirst 美国官方相框目录",
+      "url": "https://us.myfirst.tech/collections/digital-frame",
+      "note": "三个家用相框型号、官方美国促销报价以及侧重点。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

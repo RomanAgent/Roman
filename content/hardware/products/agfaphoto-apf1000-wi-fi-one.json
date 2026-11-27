@@ -1,0 +1,92 @@
+{
+  "id": "agfaphoto-apf1000-wi-fi-one",
+  "brand": "AgfaPhoto",
+  "name": "Realiview APF1000 Wi-Fi ONE",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "APF1000 Wi-Fi ONE",
+    "screen": "10 英寸 1280×800 触屏",
+    "design": "10 英寸一体式相框",
+    "sharing": "Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。",
+    "priceAmount": 79.99,
+    "currency": "EUR"
+  },
+  "tagline": "同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。",
+  "officialUrl": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+  "status": "on_sale",
+  "statusEvidence": "品牌官方欧洲商品页列有一键购买。",
+  "regions": [
+    "法国",
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "EUR 79.99",
+    "note": "欧洲品牌官网价，促销与配送地区会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 远程收图及视频，16 GB，有 USB、microSD。"
+  },
+  "highlights": [
+    "联网相框",
+    "APF1000 Wi-Fi ONE",
+    "10 英寸 1280×800 触屏",
+    "10 英寸一体式相框"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10 英寸 1280×800 触屏 Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280×800 触屏 内容路径为Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+    "aesthetics": "外观与摆放。10 英寸一体式相框 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌官方欧洲商品页列有一键购买。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280×800 触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 远程收图及视频，16 GB，有 USB、microSD。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "10 英寸一体式相框",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AgfaPhoto Realiview APF1000 Wi-Fi ONE 官网",
+      "url": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+      "note": "核对型号、屏幕、传输方式和品牌站价格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

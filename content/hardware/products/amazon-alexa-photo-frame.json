@@ -2,21 +2,21 @@
   "id": "amazon-alexa-photo-frame",
   "name": "Amazon Alexa Photo Frame",
   "brand": "Amazon",
-  "category": "home-assistant",
+  "category": "smart-frames",
   "tagline": "用语义检索和自动选片把家庭照片带回桌面",
   "officialUrl": "https://www.amazon.com/dp/B0H3CPKKVN",
   "status": "on_sale",
-  "statusEvidence": "官方商品链接已打开；2026年10月28日官方页明确available starting at US$199.99，材质与颜色版本只计一款。",
+  "statusEvidence": "Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。",
   "regions": [
-    "美国Amazon官方渠道"
+    "美国"
   ],
   "china": {
     "availability": "unclear",
     "note": "本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。"
   },
   "price": {
-    "text": "US$199.99起",
-    "note": "核查时官方地区参考价，保留原币种；订阅、税运、附件及优惠以结账为准，预订定金不等于整机价格。"
+    "text": "USD 199.99",
+    "note": "美国官方黑色版售价。桦木和胡桃木框为 USD 229，同硬件并列记录。"
   },
   "ai": {
     "type": "hybrid",
@@ -26,7 +26,11 @@
   "highlights": [
     "照片显示",
     "语音输入",
-    "AI整理"
+    "AI整理",
+    "联网相框",
+    "B0H3CPKKVN（黑色）",
+    "10 英寸高清半哑光防眩触摸屏。",
+    "黑色外框，另有桦木和胡桃木框，桌面摆放。"
   ],
   "analysis": {
     "demand": "需求假设：家庭照片留在手机里很少被重新观看，用户希望相框自动挑出有意义的内容。应验证选片是否符合家人的偏好、是否避开敏感画面，自动更新频率不能代替情感价值和持续观看。",
@@ -71,30 +75,40 @@
   ],
   "sources": [
     {
-      "title": "Amazon Alexa Photo Frame 官方购买页",
+      "title": "Amazon 美国商品页",
       "url": "https://www.amazon.com/dp/B0H3CPKKVN",
-      "kind": "official-store",
+      "note": "核对黑色版商品和官方零售入口。",
+      "kind": "product-source",
+      "imageUrl": "https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg",
       "supports": [
         "status",
-        "price",
         "technology"
-      ],
-      "note": "实际打开核查当前购买或预订入口，未实际下单；价格与交付按具体地区。"
+      ]
     },
     {
-      "title": "Amazon AI相框官方能力与在售说明",
+      "title": "Amazon 产品发布说明",
       "url": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
-      "kind": "official-spec",
+      "note": "核对外框版本、官方价格、Amazon Photos、Alexa+ 和隐私能力。",
+      "kind": "product-source",
       "supports": [
-        "technology",
-        "support"
-      ],
-      "note": "实际打开的官方技术与使用资料，宣传效果并非本轮独立实测。"
+        "technology"
+      ]
     }
   ],
-  "checkedAt": "2026-11-04",
+  "checkedAt": "2026-11-27",
   "audience": "consumer",
   "saleMode": "retail",
+  "frame": {
+    "kind": "wifi",
+    "model": "B0H3CPKKVN（黑色）",
+    "screen": "10 英寸高清半哑光防眩触摸屏。",
+    "design": "黑色外框，另有桦木和胡桃木框，桌面摆放。",
+    "sharing": "用 Amazon Photos 同步和家庭分享。Alexa+ 可语音找照片，应用内可以附加语音说明。",
+    "subscription": "附 90 天 Alexa+，继续使用相应权益取决于 Prime 或 Alexa+ 服务。",
+    "insight": "语义查找给大相册带来优势，持续价值取决于照片库覆盖和家庭对自动选片的控制。",
+    "priceAmount": 199.99,
+    "currency": "USD"
+  },
   "deepDive": {
     "checkedAt": "2026-11-04",
     "sources": [

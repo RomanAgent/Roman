@@ -1,0 +1,100 @@
+{
+  "id": "camel-pf1040ips",
+  "brand": "Camel 카멜",
+  "name": "PF1040IPS 10 英寸数字相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "PF1040IPS",
+    "screen": "10 英寸 1280×800 IPS 屏",
+    "design": "桌面框也可作迷你显示器，附遥控。",
+    "sharing": "USB、SD 或 MMC 本地播放照片、视频与音频。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。",
+    "priceAmount": 120630,
+    "currency": "KRW"
+  },
+  "tagline": "适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。",
+  "officialUrl": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+  "status": "on_sale",
+  "statusEvidence": "韩国公开零售或品牌经营页面可找到购买入口。",
+  "regions": [
+    "韩国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "KRW 120,630",
+    "note": "11st 公开官方店折扣展示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "USB、SD 或 MMC 本地播放照片、视频与音频。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "PF1040IPS",
+    "10 英寸 1280×800 IPS 屏",
+    "桌面框也可作迷你显示器，附遥控。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。USB、SD 或 MMC 本地播放照片、视频与音频。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。10 英寸 1280×800 IPS 屏 USB、SD 或 MMC 本地播放照片、视频与音频。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280×800 IPS 屏 内容路径为USB、SD 或 MMC 本地播放照片、视频与音频。",
+    "aesthetics": "外观与摆放。桌面框也可作迷你显示器，附遥控。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，韩国公开零售或品牌经营页面可找到购买入口。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280×800 IPS 屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "USB、SD 或 MMC 本地播放照片、视频与音频。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "桌面框也可作迷你显示器，附遥控。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "韩国品牌或零售商品页",
+      "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+      "note": "可核型号、销售渠道或产品资料。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "韩国规格或渠道参考",
+      "url": "https://search.11st.co.kr/MW/search?_=1767916800276&allFilterShowYN=Y&benefits=ACME_DEAL&rising=Y&scrollForce=Y&searchKeyword=%25EB%2594%2594%25EC%25A7%2580%25ED%2584%25B8%25EC%2595%25A1%25EC%259E%2590&tabId=AMAZON",
+      "note": "核对产品细节或原始报价。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

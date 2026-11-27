@@ -1,0 +1,91 @@
+{
+  "id": "aluratek-admpf310f",
+  "brand": "Aluratek",
+  "name": "Aluratek 10 英寸 4GB 多媒体相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "ADMPF310F",
+    "screen": "10 英寸 TFT LCD，1024 × 600，内置 4GB。",
+    "design": "黑色常规边框，横向展陈。",
+    "sharing": "本地导入图片、视频及音乐，内置扬声器。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。",
+    "priceAmount": 79.99,
+    "currency": "USD"
+  },
+  "tagline": "多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。",
+  "officialUrl": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+  "status": "preorder",
+  "statusEvidence": "B&H 美国可加购，标为 Special Order，预计 2 至 4 周。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 79.99",
+    "note": "B&H 美国特殊订购报价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "本地导入图片、视频及音乐，内置扬声器。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "ADMPF310F",
+    "10 英寸 TFT LCD，1024 × 600，内置 4GB。",
+    "黑色常规边框，横向展陈。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。本地导入图片、视频及音乐，内置扬声器。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。10 英寸 TFT LCD，1024 × 600，内置 4GB。 本地导入图片、视频及音乐，内置扬声器。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 TFT LCD，1024 × 600，内置 4GB。 内容路径为本地导入图片、视频及音乐，内置扬声器。",
+    "aesthetics": "外观与摆放。黑色常规边框，横向展陈。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，B&H 美国可加购，标为 Special Order，预计 2 至 4 周。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 TFT LCD，1024 × 600，内置 4GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "本地导入图片、视频及音乐，内置扬声器。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色常规边框，横向展陈。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "B&H ADMPF310F",
+      "url": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+      "note": "授权经销商资料和延期交付报价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "preorder",
+  "images": [],
+  "mediaNotes": []
+}

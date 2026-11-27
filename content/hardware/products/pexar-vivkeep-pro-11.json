@@ -1,0 +1,108 @@
+{
+  "id": "pexar-vivkeep-pro-11",
+  "brand": "Pexar",
+  "name": "VivKeep Pro 11″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "11 英寸 2000 × 1200 防眩光触屏。",
+    "design": "简洁边框，横竖桌摆，官方对比表列可壁挂。",
+    "sharing": "Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+    "subscription": "Pexar App 免费，无订阅。",
+    "insight": "由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。",
+    "priceAmount": 149.99,
+    "currency": "USD"
+  },
+  "tagline": "由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。",
+  "officialUrl": "https://pexar.com/products/pexar-vivkeep-pro-11",
+  "status": "on_sale",
+  "statusEvidence": "Pexar 美国官方商品目录列价及购买入口。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 149.99",
+    "note": "2026-11-27 Pexar 美国官网商城显示价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。"
+  },
+  "highlights": [
+    "联网相框",
+    "11 英寸 2000 × 1200 防眩光触屏。",
+    "简洁边框，横竖桌摆，官方对比表列可壁挂。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。11 英寸 2000 × 1200 防眩光触屏。 Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为11 英寸 2000 × 1200 防眩光触屏。 内容路径为Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+    "aesthetics": "外观与摆放。简洁边框，横竖桌摆，官方对比表列可壁挂。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Pexar 美国官方商品目录列价及购买入口。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "11 英寸 2000 × 1200 防眩光触屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Pexar App、SD、USB-A；32GB 机内存储，App 支持实况照片和最长 60 秒视频。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "简洁边框，横竖桌摆，官方对比表列可壁挂。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pexar VivKeep Pro 11″ 官方商品页",
+      "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+      "note": "美国产品及参数。",
+      "kind": "product-source",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Vivkeep_Pro_11.webp?v=1780913084",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Pexar 美国官方相框商城",
+      "url": "https://pexar.com/collections/shop-frames",
+      "note": "同系列美国售价与销售入口。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Pexar 官方系列对比",
+      "url": "https://pexar.com/blogs/models-manuals/overview-of-pexar-digital-picture-frame-models",
+      "note": "屏幕、壁挂、存储、照片传输和各型号 App 的差异。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

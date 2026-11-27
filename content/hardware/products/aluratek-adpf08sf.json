@@ -1,0 +1,100 @@
+{
+  "id": "aluratek-adpf08sf",
+  "brand": "Aluratek",
+  "name": "Aluratek 8 英寸离线相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "model": "ADPF08SF",
+    "screen": "8 英寸 TFT LCD，800 × 600。",
+    "design": "哑光黑框，可放桌上或上墙。",
+    "sharing": "USB、SD/SDHC 本地图片轮播，背面按键。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。",
+    "priceAmount": 34.99,
+    "currency": "USD"
+  },
+  "tagline": "4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。",
+  "officialUrl": "https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview",
+  "status": "on_sale",
+  "statusEvidence": "美国 B&H 品牌页状态为 In Stock。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 34.99",
+    "note": "B&H 美国公开售价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "USB、SD/SDHC 本地图片轮播，背面按键。"
+  },
+  "highlights": [
+    "离线数码相框",
+    "ADPF08SF",
+    "8 英寸 TFT LCD，800 × 600。",
+    "哑光黑框，可放桌上或上墙。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。USB、SD/SDHC 本地图片轮播，背面按键。",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。8 英寸 TFT LCD，800 × 600。 USB、SD/SDHC 本地图片轮播，背面按键。",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为8 英寸 TFT LCD，800 × 600。 内容路径为USB、SD/SDHC 本地图片轮播，背面按键。",
+    "aesthetics": "外观与摆放。哑光黑框，可放桌上或上墙。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国 B&H 品牌页状态为 In Stock。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "8 英寸 TFT LCD，800 × 600。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "USB、SD/SDHC 本地图片轮播，背面按键。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "哑光黑框，可放桌上或上墙。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "B&H ADPF08SF",
+      "url": "https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview",
+      "note": "零售型号与显示规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "B&H Aluratek 在售清单",
+      "url": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+      "note": "核对美国库存和本站价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

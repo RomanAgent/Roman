@@ -1,6 +1,6 @@
 # Amazon Alexa Photo Frame
 
-**Amazon** · 家庭助手 · 核查 2026-11-04
+**Amazon** · 智能相框 · 核查 2026-11-27
 
 用语义检索和自动选片把家庭照片带回桌面
 
@@ -34,15 +34,29 @@ Amazon Alexa Photo Frame 官方外观、结构或使用参考 · 来源：[Amazo
 
 ## 销售与购买
 
-- 状态：在售。官方商品链接已打开；2026年10月28日官方页明确available starting at US$199.99，材质与颜色版本只计一款。
+- 状态：在售。Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。
 
-- 地区：美国Amazon官方渠道
+- 地区：美国
 
-- 价格：US$199.99起。核查时官方地区参考价，保留原币种；订阅、税运、附件及优惠以结账为准，预订定金不等于整机价格。
+- 价格：USD 199.99。美国官方黑色版售价。桦木和胡桃木框为 USD 229，同硬件并列记录。
 
 - 中国大陆：本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。
 
-- [官方产品 / 商店](<https://www.amazon.com/dp/B0H3CPKKVN>)
+- [产品资料 / 购买渠道](<https://www.amazon.com/dp/B0H3CPKKVN>)
+
+## 相框规格
+
+- 形态：联网相框
+
+- 型号：B0H3CPKKVN（黑色）
+
+- 屏幕：10 英寸高清半哑光防眩触摸屏。
+
+- 外观与摆放：黑色外框，另有桦木和胡桃木框，桌面摆放。
+
+- 导入与分享：用 Amazon Photos 同步和家庭分享。Alexa+ 可语音找照片，应用内可以附加语音说明。
+
+- 服务和订阅：附 90 天 Alexa+，继续使用相应权益取决于 Prime 或 Alexa+ 服务。
 
 ## AI 的实际作用
 
@@ -256,8 +270,8 @@ AI相框的核心任务是从家庭不断积累的照片中找到值得展示或
 
 ## 来源
 
-1. [Amazon Alexa Photo Frame 官方购买页](<https://www.amazon.com/dp/B0H3CPKKVN>) — 实际打开核查当前购买或预订入口，未实际下单；价格与交付按具体地区。
+1. [Amazon 美国商品页](<https://www.amazon.com/dp/B0H3CPKKVN>) — 核对黑色版商品和官方零售入口。 · [来源图片](<https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg>)
 
-2. [Amazon AI相框官方能力与在售说明](<https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame>) — 实际打开的官方技术与使用资料，宣传效果并非本轮独立实测。
+2. [Amazon 产品发布说明](<https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame>) — 核对外框版本、官方价格、Amazon Photos、Alexa+ 和隐私能力。
 
-[返回目录](../hardware-market.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/amazon-alexa-photo-frame)
+[返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/amazon-alexa-photo-frame)

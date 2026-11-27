@@ -1,0 +1,97 @@
+{
+  "id": "simply-smart-home-gallery-101",
+  "brand": "Simply Smart Home",
+  "name": "PhotoShare Gallery 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10.1 英寸 1680 × 1050 HD 触屏，16GB。",
+    "design": "细边框和宽白卡纸，午夜黑或镀铬饰面，横竖展示。",
+    "sharing": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+    "subscription": "PhotoShare Frame 基础 App 免费。",
+    "insight": "宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。"
+  },
+  "tagline": "宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。",
+  "officialUrl": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+  "status": "needs_check",
+  "statusEvidence": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。"
+  },
+  "highlights": [
+    "联网相框",
+    "10.1 英寸 1680 × 1050 HD 触屏，16GB。",
+    "细边框和宽白卡纸，午夜黑或镀铬饰面，横竖展示。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1680 × 1050 HD 触屏，16GB。 PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1680 × 1050 HD 触屏，16GB。 内容路径为PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+    "aesthetics": "外观与摆放。细边框和宽白卡纸，午夜黑或镀铬饰面，横竖展示。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1680 × 1050 HD 触屏，16GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "PhotoShare Frame App、邮件或 Google Photos 远程发送照片或视频；支持接收权限管理。 也可用 SD 或 USB。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "细边框和宽白卡纸，午夜黑或镀铬饰面，横竖展示。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simply Smart Home PhotoShare Gallery 10.1″ 官方商品页",
+      "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+      "note": "实际机型、饰面、分享办法和销售入口。",
+      "kind": "product-source",
+      "imageUrl": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/gallery_midnight-black_silo-front_02-scaled-100x100.jpg",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Simply Smart Home 官方 PhotoShare 产品目录",
+      "url": "https://www.mysimplysmarthome.com/product-category/photoshare-frames/simply-smart-home/",
+      "note": "品牌在售和缺货标识。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

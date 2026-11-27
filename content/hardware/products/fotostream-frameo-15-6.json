@@ -1,0 +1,89 @@
+{
+  "id": "fotostream-frameo-15-6",
+  "brand": "FotoStream",
+  "name": "15.6″ Wi-Fi 三边框版",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "15.6 英寸显示",
+    "design": "随附可切换外框",
+    "sharing": "Frameo 经 Wi-Fi 收图及视频",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
+    "priceAmount": 229.95,
+    "currency": "AUD"
+  },
+  "tagline": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
+  "officialUrl": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
+  "status": "needs_check",
+  "statusEvidence": "澳洲品牌目录显示售罄，所列为该产品标价。",
+  "regions": [
+    "澳大利亚"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "AUD 229.95",
+    "note": "所列市场商品页标价，促销和库存会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 经 Wi-Fi 收图及视频"
+  },
+  "highlights": [
+    "联网相框",
+    "15.6 英寸显示",
+    "随附可切换外框"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 经 Wi-Fi 收图及视频",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。15.6 英寸显示 Frameo 经 Wi-Fi 收图及视频",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为15.6 英寸显示 内容路径为Frameo 经 Wi-Fi 收图及视频",
+    "aesthetics": "外观与摆放。随附可切换外框 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，澳洲品牌目录显示售罄，所列为该产品标价。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "15.6 英寸显示",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 经 Wi-Fi 收图及视频",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "随附可切换外框",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FotoStream 15.6″ Wi-Fi 三边框版",
+      "url": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
+      "note": "核对当地挂牌、型号及已公开的规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

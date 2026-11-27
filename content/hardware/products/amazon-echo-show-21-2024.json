@@ -1,0 +1,100 @@
+{
+  "id": "amazon-echo-show-21-2024",
+  "brand": "Amazon",
+  "name": "Amazon Echo Show 21（2024）",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "smart-display",
+    "model": "Echo Show 21（2024）",
+    "screen": "21 英寸智能触摸屏。",
+    "design": "支持挂墙，随附挂件，可另配边框和台面支架。",
+    "sharing": "Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "subscription": "Amazon Photos 云存储权益因账户与 Prime 计划而异。",
+    "insight": "适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
+    "priceAmount": 399.99,
+    "currency": "USD"
+  },
+  "tagline": "适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
+  "officialUrl": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+  "status": "needs_check",
+  "statusEvidence": "Amazon 美国品牌发布页含商品链接和上市价，本次未核实该地址的新品库存。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 399.99",
+    "note": "美国上市定价参考。当前交易价按零售页。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。"
+  },
+  "highlights": [
+    "带相框模式的智能屏",
+    "Echo Show 21（2024）",
+    "21 英寸智能触摸屏。",
+    "支持挂墙，随附挂件，可另配边框和台面支架。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是为已经需要家庭中控、音箱或日历的用户复用一块屏幕。本型号的取舍是适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
+    "userProfile": "潜在用户包括使用家庭语音助手或共享日历，也会浏览家庭相册的用户。实际适配度取决于以下内容入口及维护方式。Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "competition": "可与专用联网相框、闲置平板、其他同生态家庭助手比较。主要差异可从显示规格与内容入口观察。21 英寸智能触摸屏。 Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "supplyChain": "按功能推断涉及显示、音频与网络模组；摄像头和隐私开关按型号确定。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为21 英寸智能触摸屏。 内容路径为Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "aesthetics": "外观与摆放。支持挂墙，随附挂件，可另配边框和台面支架。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Amazon 美国品牌发布页含商品链接和上市价，本次未核实该地址的新品库存。 使用上可优先核验以下事项。检查照片模式持续时间、通知和广告插入、账号授权以及地区服务范围。",
+    "opportunity": "差异化判断。适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。 可用以下方式验证。连续观察一周空闲屏幕，记录照片展示占比和非照片内容出现频率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照专用联网相框、闲置平板、其他同生态家庭助手。 适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "21 英寸智能触摸屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "支持挂墙，随附挂件，可另配边框和台面支架。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon Echo Show 15 和 21 官方发布资料",
+      "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+      "note": "核对相框模式、挂装和美国定价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Amazon 相框模式帮助",
+      "url": "https://digprjsurvey.amazon.com/csad/help/node/GX89AZF5HTVZCPT7?theme=light",
+      "note": "型号支持及相册设置。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

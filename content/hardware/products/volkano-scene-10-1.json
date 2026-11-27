@@ -1,0 +1,100 @@
+{
+  "id": "volkano-scene-10-1",
+  "brand": "Volkano",
+  "name": "Scene Series 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "VK-5150-BK",
+    "screen": "10.1 英寸触屏",
+    "design": "黑色框，主打家用桌面显示",
+    "sharing": "Frameo 无线收图，零售页并列日历功能",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "相片轮播与日期提示结合，提供南非本地相框价格样本。",
+    "priceAmount": 1099,
+    "currency": "ZAR"
+  },
+  "tagline": "相片轮播与日期提示结合，提供南非本地相框价格样本。",
+  "officialUrl": "https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/",
+  "status": "on_sale",
+  "statusEvidence": "南非品牌官网显示有货，Takealot 列该型号销售。",
+  "regions": [
+    "南非"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "ZAR 1,099",
+    "note": "Takealot 南非当期标价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 无线收图，零售页并列日历功能"
+  },
+  "highlights": [
+    "联网相框",
+    "VK-5150-BK",
+    "10.1 英寸触屏",
+    "黑色框，主打家用桌面显示"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是相片轮播与日期提示结合，提供南非本地相框价格样本。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 无线收图，零售页并列日历功能",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸触屏 Frameo 无线收图，零售页并列日历功能",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸触屏 内容路径为Frameo 无线收图，零售页并列日历功能",
+    "aesthetics": "外观与摆放。黑色框，主打家用桌面显示 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，南非品牌官网显示有货，Takealot 列该型号销售。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。相片轮播与日期提示结合，提供南非本地相框价格样本。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 相片轮播与日期提示结合，提供南非本地相框价格样本。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 无线收图，零售页并列日历功能",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色框，主打家用桌面显示",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volkano Scene Series 10.1″",
+      "url": "https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/",
+      "note": "核对当地挂牌、型号及已公开的规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Volkano 当地零售商页面",
+      "url": "https://www.takealot.com/volkano-scene-series-10-1-smart-wifi-digital-photo-frame-calenda/PLID93057043",
+      "note": "核对当地市场的销售或价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

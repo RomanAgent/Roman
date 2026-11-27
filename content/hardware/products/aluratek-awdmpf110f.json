@@ -1,0 +1,101 @@
+{
+  "id": "aluratek-awdmpf110f",
+  "brand": "Aluratek",
+  "name": "10″ Wi-Fi 触屏 32GB",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "AWDMPF110F",
+    "screen": "10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。",
+    "design": "桌面支架及壁挂能力。",
+    "sharing": "Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+    "subscription": "官方商品页注明无需订阅。",
+    "insight": "同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。",
+    "priceAmount": 74.99,
+    "currency": "USD"
+  },
+  "tagline": "同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。",
+  "officialUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+  "status": "on_sale",
+  "statusEvidence": "Aluratek 美国官方商品页标注现货并显示加入购物车。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 74.99",
+    "note": "2026-11-27 Aluratek 美国品牌官网活动价，页面对照价 99.99 美元。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。"
+  },
+  "highlights": [
+    "联网相框",
+    "AWDMPF110F",
+    "10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。",
+    "桌面支架及壁挂能力。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。 Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。 内容路径为Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+    "aesthetics": "外观与摆放。桌面支架及壁挂能力。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Aluratek 美国官方商品页标注现货并显示加入购物车。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸 1280 × 800 LCD 触屏，型号页商品配置列 32GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Aluratek 手机 App 远程投图，也可用 USB、SD 卡本地导入。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "桌面支架及壁挂能力。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aluratek AWDMPF110F 美国官方商品页",
+      "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+      "note": "具体型号、美国售价、库存及参数。",
+      "kind": "product-source",
+      "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-motion-sensor-32gb-main-min.jpg?v=1751478827&width=2000",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Aluratek 美国官方触屏相框目录",
+      "url": "https://aluratek.com/collections/products-digital-photo-frames-wifi-touchscreen-frames",
+      "note": "触屏 Wi-Fi 系列在售清单和标价。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

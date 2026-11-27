@@ -1,0 +1,87 @@
+{
+  "id": "brookstone-photoshare-101",
+  "brand": "Brookstone",
+  "name": "PhotoShare Frame v2 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10.1 英寸 HD 触屏，自动调光和旋转，8GB。",
+    "design": "黑色木框，横竖桌摆。",
+    "sharing": "免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+    "subscription": "基础分享 App 免费。",
+    "insight": "新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。"
+  },
+  "tagline": "新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。",
+  "officialUrl": "https://www.walmart.com/ip/17241870721",
+  "status": "needs_check",
+  "statusEvidence": "美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。"
+  },
+  "highlights": [
+    "联网相框",
+    "10.1 英寸 HD 触屏，自动调光和旋转，8GB。",
+    "黑色木框，横竖桌摆。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 HD 触屏，自动调光和旋转，8GB。 免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 HD 触屏，自动调光和旋转，8GB。 内容路径为免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+    "aesthetics": "外观与摆放。黑色木框，横竖桌摆。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 HD 触屏，自动调光和旋转，8GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "免费 PhotoShare Frame v2 App、专用 Frame ID 或邮件投送，另有 SD 和 USB。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色木框，横竖桌摆。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walmart Brookstone PhotoShare v2 美国商品页",
+      "url": "https://www.walmart.com/ip/17241870721",
+      "note": "新款 v2 App、木饰面、8GB 和本地输入。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

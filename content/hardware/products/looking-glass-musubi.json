@@ -1,0 +1,92 @@
+{
+  "id": "looking-glass-musubi",
+  "brand": "Looking Glass",
+  "name": "Looking Glass musubi",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "spatial",
+    "model": "musubi",
+    "screen": "7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。",
+    "design": "竖屏桌摆，可连接 USB-C，带 2,000 mAh 充电电池及实体按键。",
+    "sharing": "通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+    "subscription": "厂商说明本地应用免费，无云端或订阅要求。",
+    "insight": "本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。",
+    "priceAmount": 149,
+    "currency": "USD"
+  },
+  "tagline": "本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。",
+  "officialUrl": "https://checkout.lookingglassfactory.com/products/musubi",
+  "status": "needs_check",
+  "statusEvidence": "品牌商店标为首批生产售罄，当前未见普通零售订单入口。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 149",
+    "note": "美国品牌页保留首批参考价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。"
+  },
+  "highlights": [
+    "裸眼立体相框",
+    "musubi",
+    "7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。",
+    "竖屏桌摆，可连接 USB-C，带 2,000 mAh 充电电池及实体按键。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是给已有二维照片增加可共同观看的立体感。本型号的取舍是本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。",
+    "userProfile": "潜在用户包括愿意尝试空间照片并接受额外导入步骤的家庭和创作者。实际适配度取决于以下内容入口及维护方式。通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+    "competition": "可与高端平面相框、立体打印及头显中的空间照片比较。主要差异可从显示规格与内容入口观察。7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。 通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+    "supplyChain": "按功能推断涉及高像素显示与多视点光学，另需内容转换和相框端播放工具。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。 内容路径为通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+    "aesthetics": "外观与摆放。竖屏桌摆，可连接 USB-C，带 2,000 mAh 充电电池及实体按键。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，品牌商店标为首批生产售罄，当前未见普通零售订单入口。 使用上可优先核验以下事项。检查多人不同站位的重影、观看距离和照片深度转换错误。",
+    "opportunity": "差异化判断。本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。 可用以下方式验证。比较人物、宠物、风景转换效果与多人观看体验，观察新鲜感过后的使用频率。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照高端平面相框、立体打印及头显中的空间照片。 本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "竖屏桌摆，可连接 USB-C，带 2,000 mAh 充电电池及实体按键。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Looking Glass musubi 官方页",
+      "url": "https://checkout.lookingglassfactory.com/products/musubi",
+      "note": "首批售罄、规格与本地应用。",
+      "kind": "product-source",
+      "imageUrl": "https://checkout.lookingglassfactory.com/cdn/shop/files/HLD-7-1.png?v=1779369141&width=1445",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

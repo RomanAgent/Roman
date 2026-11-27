@@ -1,0 +1,100 @@
+{
+  "id": "hisense-canvastv-s7sg",
+  "brand": "Hisense",
+  "name": "S7 CanvasTV（2026）",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "55S7SG",
+    "screen": "55 英寸 4K Hi-QLED，Hi-Matte 屏",
+    "design": "相框外观，随附超薄壁挂件",
+    "sharing": "Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。",
+    "priceAmount": 699.99,
+    "currency": "USD"
+  },
+  "tagline": "作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。",
+  "officialUrl": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+  "status": "on_sale",
+  "statusEvidence": "Hisense 美国列型号，Best Buy 显示可加购。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 699.99",
+    "note": "美国 Best Buy 55 英寸当期促销价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Art Mode 显示艺术内容或个人照片，兼具 Google TV"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "55S7SG",
+    "55 英寸 4K Hi-QLED，Hi-Matte 屏",
+    "相框外观，随附超薄壁挂件"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。55 英寸 4K Hi-QLED，Hi-Matte 屏 Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为55 英寸 4K Hi-QLED，Hi-Matte 屏 内容路径为Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+    "aesthetics": "外观与摆放。相框外观，随附超薄壁挂件 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Hisense 美国列型号，Best Buy 显示可加购。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "55 英寸 4K Hi-QLED，Hi-Matte 屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Art Mode 显示艺术内容或个人照片，兼具 Google TV",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "相框外观，随附超薄壁挂件",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hisense S7 CanvasTV（2026） 官方",
+      "url": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+      "note": "核对艺术电视系列、画框外观及照片相关模式。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Hisense 在售商品页",
+      "url": "https://www.bestbuy.com/product/hisense-55-class-s7-series-canvassmart-google-tv-4k-qled-smart-google-tv-with-hi-matte-display-and-ultraslim-wall-mount-2026/J3Z9Z42HZ6/sku/6673874",
+      "note": "核对市场上架或价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

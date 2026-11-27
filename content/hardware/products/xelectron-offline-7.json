@@ -1,0 +1,89 @@
+{
+  "id": "xelectron-offline-7",
+  "brand": "XElectron",
+  "name": "7″ Digital Photo Frame with HD Display",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "offline",
+    "screen": "7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核",
+    "design": "黑色小框，附遥控器",
+    "sharing": "USB、SD／MMC／MS 本地输入，支持轮播",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。",
+    "priceAmount": 2490,
+    "currency": "INR"
+  },
+  "tagline": "主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。",
+  "officialUrl": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+  "status": "on_sale",
+  "statusEvidence": "印度官网显示可加购。",
+  "regions": [
+    "印度"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "INR 2,490",
+    "note": "所列市场商品页标价，促销和库存会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "USB、SD／MMC／MS 本地输入，支持轮播"
+  },
+  "highlights": [
+    "离线数码相框",
+    "7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核",
+    "黑色小框，附遥控器"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是在无网络环境播放少量精选图片，避开账号与家庭配网。本型号的取舍是主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。",
+    "userProfile": "潜在用户包括由家人代为挑选照片的用户，以及不方便联网的家庭。实际适配度取决于以下内容入口及维护方式。USB、SD／MMC／MS 本地输入，支持轮播",
+    "competition": "可与低价插卡相框、打印照片和可离线播放的联网相框比较。主要差异可从显示规格与内容入口观察。7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核 USB、SD／MMC／MS 本地输入，支持轮播",
+    "supplyChain": "按功能推断涉及显示模组、读卡与媒体解码电路、按键或遥控及电源。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核 内容路径为USB、SD／MMC／MS 本地输入，支持轮播",
+    "aesthetics": "外观与摆放。黑色小框，附遥控器 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，印度官网显示可加购。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。",
+    "opportunity": "差异化判断。主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。 可用以下方式验证。让家人自行完成一次备份、导入和换图，记录误操作及维护用时。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照低价插卡相框、打印照片和可离线播放的联网相框。 主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "7 英寸 IPS；厂商同时列有 1080p 播放支持，原生像素待核",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "USB、SD／MMC／MS 本地输入，支持轮播",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色小框，附遥控器",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "XElectron 7″ Digital Photo Frame with HD Display",
+      "url": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+      "note": "核对当地挂牌、型号及已公开的规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

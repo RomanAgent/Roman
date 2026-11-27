@@ -1,0 +1,102 @@
+{
+  "id": "denver-pff-3263lw",
+  "brand": "Denver",
+  "name": "PFF-3263LW",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "PFF-3263LW",
+    "screen": "31.5 英寸 1920×1080 IPS 触屏",
+    "design": "浅木饰面大幅相框",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。",
+    "priceAmount": 448.99,
+    "currency": "EUR"
+  },
+  "tagline": "同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。",
+  "officialUrl": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf",
+  "status": "on_sale",
+  "statusEvidence": "欧洲品牌资料可核实，所列零售商显示可下单。",
+  "regions": [
+    "欧洲",
+    "芬兰"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "EUR 448.99",
+    "note": "Verkkokauppa.com 芬兰页面标价，价格随促销和库存变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。"
+  },
+  "highlights": [
+    "联网相框",
+    "PFF-3263LW",
+    "31.5 英寸 1920×1080 IPS 触屏",
+    "浅木饰面大幅相框"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。31.5 英寸 1920×1080 IPS 触屏 Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为31.5 英寸 1920×1080 IPS 触屏 内容路径为Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+    "aesthetics": "外观与摆放。浅木饰面大幅相框 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，欧洲品牌资料可核实，所列零售商显示可下单。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "31.5 英寸 1920×1080 IPS 触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB，可用 Frameo 发送照片与视频。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "浅木饰面大幅相框",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Denver PFF-3263LW 官方用户手册",
+      "url": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf",
+      "note": "核对完整型号和联网使用。",
+      "kind": "product-source",
+      "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14544%2FPFF-3263LW+%281%29.jpg&width=1280",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Verkkokauppa.com 芬兰 PFF-3263LW",
+      "url": "https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood",
+      "note": "核对含税零售价及该市场发货提示。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

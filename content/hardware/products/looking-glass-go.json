@@ -1,27 +1,24 @@
 {
   "id": "looking-glass-go",
-  "name": "Looking Glass Go（白色版）",
-  "brand": "Looking Glass Factory",
+  "name": "Looking Glass Go",
+  "brand": "Looking Glass",
   "category": "spatial",
   "audience": "consumer",
   "saleMode": "retail",
   "tagline": "将AI推断的照片深度呈现在桌面多视图光场中的小屏",
-  "officialUrl": "https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937",
+  "officialUrl": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
   "status": "on_sale",
-  "statusEvidence": "核查日官方白色变体US$199且公开商品数据available=true；商店及帮助页说明新订单通常2–3工作日发出。透明外壳同硬件不另计，已停售Portrait不混入。",
+  "statusEvidence": "美国品牌商店导航将 Go 列为可购买机型，商品提供加购，FAQ 说明订单发货时间。配件和不同外壳库存按变体。",
   "regions": [
-    "美国",
-    "加拿大",
-    "欧洲",
-    "日本等商店支持地区"
+    "美国"
   ],
   "china": {
     "availability": "unclear",
     "note": "官网地区列表含香港、澳门及台湾，未确认中国大陆直送或官方本地售后。照片上传、账号和App获取条件须独立核对；Android官方文档目前提供APK替代暂缺的Play上架。"
   },
   "price": {
-    "text": "官方白色版US$199（参考US$299）",
-    "note": "不含内置电池；外置电池为另购配件，核查时相关附件有缺货提示。不同外壳、税运费与桌面电脑不包含在同一价格中。"
+    "text": "USD 199",
+    "note": "美国直售页面白色基础价，透明外壳加价 USD 49。外接电池另购。"
   },
   "ai": {
     "type": "perception",
@@ -32,7 +29,11 @@
     "照片AI深度与焦点调整",
     "无需眼追踪的多视图显示",
     "折叠小屏用于桌面陈列",
-    "无内置电池与App条件清楚标注"
+    "无内置电池与App条件清楚标注",
+    "裸眼立体相框",
+    "Go",
+    "6 英寸光场显示，1440 × 2560，最多 100 视点，标称观看锥 58°。",
+    "白色或透明机身，竖屏，桌摆，USB-C 供电。可另配电池和相框结构。"
   ],
   "analysis": {
     "demand": "案头需求是把已有照片或个人三维作品变成桌面可从不同角度观看的陈列内容。与单人跟头移动的视频显示不同，它更偏向记忆和作品展示；是否长期留在桌上要看内容更新与观看习惯。",
@@ -77,6 +78,16 @@
   ],
   "sources": [
     {
+      "title": "Looking Glass Go 美国店",
+      "url": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
+      "note": "商品选配、二维转三维、付款入口、价格与规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
       "title": "Looking Glass Go官方白色商品页",
       "url": "https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937",
       "kind": "official-store",
@@ -118,7 +129,18 @@
       "note": "实际打开；无需眼追踪、多视图内容、Go陈列和不同创作工具分工。"
     }
   ],
-  "checkedAt": "2026-11-04",
+  "checkedAt": "2026-11-27",
+  "frame": {
+    "kind": "spatial",
+    "model": "Go",
+    "screen": "6 英寸光场显示，1440 × 2560，最多 100 视点，标称观看锥 58°。",
+    "design": "白色或透明机身，竖屏，桌摆，USB-C 供电。可另配电池和相框结构。",
+    "sharing": "Looking Glass App 可转换普通照片并管理歌单式播放列表。设备内存可离线显示，Wi-Fi 可用于分享。",
+    "subscription": "使用云端 Blocks 时需要账户，本地已同步内容可离线观看。",
+    "insight": "空间感主要适用于近距离观看，照片纵横比和人脸深度转换效果需要实际验证。",
+    "priceAmount": 199,
+    "currency": "USD"
+  },
   "deepDive": {
     "checkedAt": "2026-11-04",
     "sources": [

@@ -1,0 +1,100 @@
+{
+  "id": "jejememe-jmf-10a1",
+  "brand": "쑥쑥찰칵",
+  "name": "쑥쑥찰칵 自动同步数码相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "JMF-10A1",
+    "screen": "10.1 英寸显示屏",
+    "design": "带桌面支架的家庭照片框。",
+    "sharing": "连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。",
+    "priceAmount": 159000,
+    "currency": "KRW"
+  },
+  "tagline": "为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。",
+  "officialUrl": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+  "status": "on_sale",
+  "statusEvidence": "韩国公开零售或品牌经营页面可找到购买入口。",
+  "regions": [
+    "韩国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "KRW 159,000",
+    "note": "品牌合作商店标价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。"
+  },
+  "highlights": [
+    "联网相框",
+    "JMF-10A1",
+    "10.1 英寸显示屏",
+    "带桌面支架的家庭照片框。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸显示屏 连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸显示屏 内容路径为连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+    "aesthetics": "外观与摆放。带桌面支架的家庭照片框。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，韩国公开零售或品牌经营页面可找到购买入口。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸显示屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "连接 쑥쑥찰칵 育儿相册 App 自动同步照片，软件可按孩子面部优先显示。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "带桌面支架的家庭照片框。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "韩国品牌或零售商品页",
+      "url": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+      "note": "可核型号、销售渠道或产品资料。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "韩国规格或渠道参考",
+      "url": "https://www.jejememe.com/kr/faq",
+      "note": "核对产品细节或原始报价。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

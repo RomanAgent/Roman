@@ -1,0 +1,100 @@
+{
+  "id": "canvia-digital-art-canvas",
+  "brand": "Canvia",
+  "name": "Canvia Digital Art Canvas",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "Digital Art Canvas",
+    "screen": "1920 × 1080 防眩屏，配感光调节。",
+    "design": "木框，黑、白、樱桃木及浅木色选项，可横竖挂装。",
+    "sharing": "用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+    "subscription": "商品页称附一年 Premium 作品库，续费规则按方案。",
+    "insight": "用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。",
+    "priceAmount": 521,
+    "currency": "USD"
+  },
+  "tagline": "用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。",
+  "officialUrl": "https://canvia.art/pages/digital-art-canvas",
+  "status": "needs_check",
+  "statusEvidence": "官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 521",
+    "note": "美国官方变体页参考价，库存待确认。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "用应用或网页上传照片，显示数字艺术，也可设播放列表。"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "Digital Art Canvas",
+    "1920 × 1080 防眩屏，配感光调节。",
+    "木框，黑、白、樱桃木及浅木色选项，可横竖挂装。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。1920 × 1080 防眩屏，配感光调节。 用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为1920 × 1080 防眩屏，配感光调节。 内容路径为用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+    "aesthetics": "外观与摆放。木框，黑、白、樱桃木及浅木色选项，可横竖挂装。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "1920 × 1080 防眩屏，配感光调节。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "木框，黑、白、樱桃木及浅木色选项，可横竖挂装。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canvia 官方产品总览",
+      "url": "https://canvia.art/pages/digital-art-canvas",
+      "note": "外框与销售状态。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Canvia 美国变体页",
+      "url": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+      "note": "硬件价格、屏幕、内容和作品库。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,100 @@
+{
+  "id": "google-nest-hub-max",
+  "brand": "Google",
+  "name": "Google Nest Hub Max",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "smart-display",
+    "model": "GA00426（Chalk）",
+    "screen": "10 英寸高清触摸屏。",
+    "design": "桌摆织物底座，屏幕上沿配摄像头。",
+    "sharing": "Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+    "subscription": "Google Photos 和家庭服务依账号地区，摄像头相关付费功能与相册功能分开。",
+    "insight": "已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。",
+    "priceAmount": 229,
+    "currency": "USD"
+  },
+  "tagline": "已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。",
+  "officialUrl": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+  "status": "needs_check",
+  "statusEvidence": "Google Store 美国规格页面显示 Out of stock，保留型号档案。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 229",
+    "note": "Google Store 缺货页面参考标价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。"
+  },
+  "highlights": [
+    "带相框模式的智能屏",
+    "GA00426（Chalk）",
+    "10 英寸高清触摸屏。",
+    "桌摆织物底座，屏幕上沿配摄像头。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是为已经需要家庭中控、音箱或日历的用户复用一块屏幕。本型号的取舍是已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。",
+    "userProfile": "潜在用户包括使用家庭语音助手或共享日历，也会浏览家庭相册的用户。实际适配度取决于以下内容入口及维护方式。Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+    "competition": "可与专用联网相框、闲置平板、其他同生态家庭助手比较。主要差异可从显示规格与内容入口观察。10 英寸高清触摸屏。 Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+    "supplyChain": "按功能推断涉及显示、音频与网络模组；摄像头和隐私开关按型号确定。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10 英寸高清触摸屏。 内容路径为Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+    "aesthetics": "外观与摆放。桌摆织物底座，屏幕上沿配摄像头。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Google Store 美国规格页面显示 Out of stock，保留型号档案。 使用上可优先核验以下事项。检查照片模式持续时间、通知和广告插入、账号授权以及地区服务范围。",
+    "opportunity": "差异化判断。已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。 可用以下方式验证。连续观察一周空闲屏幕，记录照片展示占比和非照片内容出现频率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照专用联网相框、闲置平板、其他同生态家庭助手。 已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10 英寸高清触摸屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "桌摆织物底座，屏幕上沿配摄像头。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Store Nest Hub Max",
+      "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+      "note": "美国页面公开价格、缺货和 Live Album。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Google Store 智能屏对比",
+      "url": "https://store.google.com/us/magazine/compare_nest_hub?hl=en-US",
+      "note": "核对屏幕和摄像头。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

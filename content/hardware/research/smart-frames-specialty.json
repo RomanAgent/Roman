@@ -1,0 +1,797 @@
+[
+  {
+    "id": "amazon-alexa-photo-frame",
+    "brand": "Amazon",
+    "name": "Amazon Alexa Photo Frame",
+    "model": "B0H3CPKKVN（黑色）",
+    "market": [
+      "美国"
+    ],
+    "kind": "wifi",
+    "status": "on_sale",
+    "statusNote": "Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。",
+    "screen": "10 英寸高清半哑光防眩触摸屏。",
+    "design": "黑色外框，另有桦木和胡桃木框，桌面摆放。",
+    "sharing": "用 Amazon Photos 同步和家庭分享。Alexa+ 可语音找照片，应用内可以附加语音说明。",
+    "subscription": "附 90 天 Alexa+，继续使用相应权益取决于 Prime 或 Alexa+ 服务。",
+    "insight": "语义查找给大相册带来优势，持续价值取决于照片库覆盖和家庭对自动选片的控制。",
+    "sources": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0H3CPKKVN",
+        "note": "核对黑色版商品和官方零售入口。",
+        "imageUrl": "https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg"
+      },
+      {
+        "title": "Amazon 产品发布说明",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
+        "note": "核对外框版本、官方价格、Amazon Photos、Alexa+ 和隐私能力。"
+      }
+    ],
+    "price": {
+      "amount": 199.99,
+      "currency": "USD",
+      "note": "美国官方黑色版售价。桦木和胡桃木框为 USD 229，同硬件并列记录。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-16",
+    "brand": "Amazon",
+    "name": "Amazon Echo Show 16（2026）",
+    "model": "B0G37245M5（标准屏）",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "preorder",
+    "statusNote": "美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。",
+    "screen": "16 英寸高清触屏，有标准和 Nanomatte 防眩屏选项。",
+    "design": "可挂墙，另可购支架。标准屏与 Nanomatte 保留在同一系列。",
+    "sharing": "Screen Styles 提供全屏相框，照片通过 Amazon Photos 进入，也可以切换日历和家庭控制。",
+    "subscription": "照片、Alexa+、Fire TV 内容依各服务与地区条款。",
+    "insight": "适合已经有墙装中控需求的家庭，应在真实室内光线下比较两种面板和长期开启的效果。",
+    "sources": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0G37245M5",
+        "note": "标准屏零售入口。"
+      },
+      {
+        "title": "Amazon Echo Show 16 发布说明",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+        "note": "核对预购、两类屏幕售价及全屏相框模式。"
+      }
+    ],
+    "price": {
+      "amount": 499.99,
+      "currency": "USD",
+      "note": "标准屏美国标价。Nanomatte 屏官方标价 USD 569.99。历史首发优惠以结算为准。"
+    }
+  },
+  {
+    "id": "google-nest-hub-2",
+    "brand": "Google",
+    "name": "Google Nest Hub（第 2 代）",
+    "model": "Nest Hub (2nd gen)",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "on_sale",
+    "statusNote": "Google Store 美国型号页面显示价格和 Buy。",
+    "screen": "7 英寸 LCD 触摸屏。",
+    "design": "桌摆式，屏幕立在织物音箱底座上，无摄像头。",
+    "sharing": "用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+    "subscription": "照片功能需要适用的 Google 账号与照片服务，其他家庭会员权益另计。",
+    "insight": "适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。",
+    "sources": [
+      {
+        "title": "Google Store Nest Hub 2",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+        "note": "美国页面购买入口和参考价。"
+      },
+      {
+        "title": "Google Store 智能屏对比",
+        "url": "https://store.google.com/us/magazine/compare_nest_hub?hl=en-US",
+        "note": "核对显示规格、相册与摄像头差异。"
+      }
+    ],
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "Google Store 美国公开标价。"
+    }
+  },
+  {
+    "id": "google-nest-hub-max",
+    "brand": "Google",
+    "name": "Google Nest Hub Max",
+    "model": "GA00426（Chalk）",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "needs_check",
+    "statusNote": "Google Store 美国规格页面显示 Out of stock，保留型号档案。",
+    "screen": "10 英寸高清触摸屏。",
+    "design": "桌摆织物底座，屏幕上沿配摄像头。",
+    "sharing": "Google Photos 的 Live Album 可自动更新照片，另支持家庭中控和视频服务。",
+    "subscription": "Google Photos 和家庭服务依账号地区，摄像头相关付费功能与相册功能分开。",
+    "insight": "已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。",
+    "sources": [
+      {
+        "title": "Google Store Nest Hub Max",
+        "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+        "note": "美国页面公开价格、缺货和 Live Album。"
+      },
+      {
+        "title": "Google Store 智能屏对比",
+        "url": "https://store.google.com/us/magazine/compare_nest_hub?hl=en-US",
+        "note": "核对屏幕和摄像头。"
+      }
+    ],
+    "price": {
+      "amount": 229,
+      "currency": "USD",
+      "note": "Google Store 缺货页面参考标价。"
+    }
+  },
+  {
+    "id": "looking-glass-go",
+    "brand": "Looking Glass",
+    "name": "Looking Glass Go",
+    "model": "Go",
+    "market": [
+      "美国"
+    ],
+    "kind": "spatial",
+    "status": "on_sale",
+    "statusNote": "美国品牌商店导航将 Go 列为可购买机型，商品提供加购，FAQ 说明订单发货时间。配件和不同外壳库存按变体。",
+    "screen": "6 英寸光场显示，1440 × 2560，最多 100 视点，标称观看锥 58°。",
+    "design": "白色或透明机身，竖屏，桌摆，USB-C 供电。可另配电池和相框结构。",
+    "sharing": "Looking Glass App 可转换普通照片并管理歌单式播放列表。设备内存可离线显示，Wi-Fi 可用于分享。",
+    "subscription": "使用云端 Blocks 时需要账户，本地已同步内容可离线观看。",
+    "insight": "空间感主要适用于近距离观看，照片纵横比和人脸深度转换效果需要实际验证。",
+    "sources": [
+      {
+        "title": "Looking Glass Go 美国店",
+        "url": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
+        "note": "商品选配、二维转三维、付款入口、价格与规格。"
+      }
+    ],
+    "price": {
+      "amount": 199,
+      "currency": "USD",
+      "note": "美国直售页面白色基础价，透明外壳加价 USD 49。外接电池另购。"
+    }
+  },
+  {
+    "id": "kodak-slidetag",
+    "brand": "Kodak",
+    "name": "Kodak SlideTag",
+    "model": "SlideTag",
+    "market": [
+      "美国",
+      "中国台湾"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。",
+    "screen": "1.54 英寸六色电子纸，240 × 240，支持静态图。",
+    "design": "接近 35 mm 幻灯片外观的钥匙扣，重 16.6 g。盲盒外观统一为一款硬件。",
+    "sharing": "KODAK Memory Link 手机应用经蓝牙传图。定位功能依手机系统。",
+    "subscription": "基础传图通过手机应用，厂商本页未列传图订阅费用。",
+    "insight": "它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。",
+    "sources": [
+      {
+        "title": "RETO Kodak SlideTag 授权商商品页",
+        "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+        "note": "核对可加购、价格、配送说明及屏幕。",
+        "imageUrl": "https://www.kodak.retopro.co/cdn/shop/files/Slidertag_Packaging_Listing-photo_C_2.jpg?v=1795405770&width=4500"
+      },
+      {
+        "title": "Kodak 官方产品资料",
+        "url": "https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/",
+        "note": "核对显示、追踪类别及授权商。"
+      },
+      {
+        "title": "RETO SlideTag 支持",
+        "url": "https://www.kodak.retopro.co/pages/support?view=slide-tag-cs",
+        "note": "核对手机配对和断开后画面保持。"
+      }
+    ],
+    "price": {
+      "amount": 34.99,
+      "currency": "USD",
+      "note": "授权商以美元标单盲盒价，套装与运费按结算。"
+    }
+  },
+  {
+    "id": "aluratek-adpf07sf",
+    "brand": "Aluratek",
+    "name": "Aluratek 7 英寸离线相框",
+    "model": "ADPF07SF / ADPFWM7S",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "美国品牌页列出两渠道代码，页面库存为 Out of stock。",
+    "screen": "7 英寸 TFT，当前官方双代码页面为 1024 × 600。",
+    "design": "薄黑框带背面支撑，适合小桌面。",
+    "sharing": "插入 USB 或 SD 卡自动轮播静态照片。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "适合作为几张精选照片的近距离展示，旧批次与店铺的像素标注适合按实机型号核对。",
+    "sources": [
+      {
+        "title": "Aluratek 7 英寸型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+        "note": "规格、缺货、标价与存储卡导入。"
+      }
+    ],
+    "price": {
+      "amount": 34.99,
+      "currency": "USD",
+      "note": "美国品牌缺货页参考价。"
+    }
+  },
+  {
+    "id": "aluratek-adpf08sf",
+    "brand": "Aluratek",
+    "name": "Aluratek 8 英寸离线相框",
+    "model": "ADPF08SF",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "美国 B&H 品牌页状态为 In Stock。",
+    "screen": "8 英寸 TFT LCD，800 × 600。",
+    "design": "哑光黑框，可放桌上或上墙。",
+    "sharing": "USB、SD/SDHC 本地图片轮播，背面按键。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "4:3 比例更接近部分家庭相机的照片；大批照片的维护仍需家人到设备旁操作。",
+    "sources": [
+      {
+        "title": "B&H ADPF08SF",
+        "url": "https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview",
+        "note": "零售型号与显示规格。"
+      },
+      {
+        "title": "B&H Aluratek 在售清单",
+        "url": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+        "note": "核对美国库存和本站价格。"
+      }
+    ],
+    "price": {
+      "amount": 34.99,
+      "currency": "USD",
+      "note": "B&H 美国公开售价。"
+    }
+  },
+  {
+    "id": "aluratek-admpf108f",
+    "brand": "Aluratek",
+    "name": "Aluratek 8 英寸多媒体离线相框",
+    "model": "ADMPF108F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "美国 Square Technology 型号列表显示 4 台库存。",
+    "screen": "8 英寸 TFT LCD，800 × 600。",
+    "design": "黑色外框和桌面支架。",
+    "sharing": "通过 SD 卡或 USB 本地读图，可播放视频与音乐。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "同为 8 英寸，选择它的理由是需要本地多媒体；若只轮播图片，可比较更便宜的基础型号。",
+    "sources": [
+      {
+        "title": "Square Technology 美国型号清单",
+        "url": "https://www.square-technology.com/Products/all?fc3=30030121",
+        "note": "核对库存与价格。"
+      },
+      {
+        "title": "Aluratek 型号资料",
+        "url": "https://mail.aluratek.com/downloads/ADMPF108F_DS.pdf",
+        "note": "型号屏幕与多媒体播放。"
+      }
+    ],
+    "price": {
+      "amount": 55.13,
+      "currency": "USD",
+      "note": "Square Technology 美国现货报价。"
+    }
+  },
+  {
+    "id": "aluratek-adpfd08f",
+    "brand": "Aluratek",
+    "name": "Aluratek 8 英寸做旧木纹离线相框",
+    "model": "ADPFD08F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "needs_check",
+    "statusNote": "Walmart 美国目录可检索并显示价格，当前交付库存待确认。",
+    "screen": "8 英寸彩色 LCD。",
+    "design": "做旧木纹外框，背面有控制按键及支架。",
+    "sharing": "用 USB 或 SD 卡启动照片轮播。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。",
+    "sources": [
+      {
+        "title": "Walmart Aluratek 目录",
+        "url": "https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz",
+        "note": "核对型号和美区挂牌价。"
+      },
+      {
+        "title": "Aluratek ADPFD08F 规格书",
+        "url": "https://files.bbystatic.com/b7p9FVUZQeAK273xizmMoA%3D%3D/777a08b4-1605-4f86-9b47-4687f3524048.pdf",
+        "note": "核对面板、背部按键和导入。"
+      }
+    ],
+    "price": {
+      "amount": 44.99,
+      "currency": "USD",
+      "note": "Walmart 美国列表价格。"
+    }
+  },
+  {
+    "id": "aluratek-adpfd10f",
+    "brand": "Aluratek",
+    "name": "Aluratek 10 英寸做旧木纹离线相框",
+    "model": "ADPFD10F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "美国品牌店显示 In stock, ready to ship 并可加购。",
+    "screen": "10 英寸彩色 LCD，1024 × 600。",
+    "design": "做旧木纹外框，带支架。",
+    "sharing": "SD 卡或 USB 闪存导入后自动轮播。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "把 USB 导入与家居风格结合，适合希望一次装好照片且少维护的家庭。",
+    "sources": [
+      {
+        "title": "Aluratek ADPFD10F",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-10-inch",
+        "note": "官方现货、价格、外框及导入规格。",
+        "imageUrl": "https://aluratek.com/cdn/shop/files/aluratek-10-digital-photo-frame-distressed-wood-automatic-slideshow-main-min.jpg?v=1755728137&width=400"
+      }
+    ],
+    "price": {
+      "amount": 52.49,
+      "currency": "USD",
+      "note": "品牌黑五活动快照，页面常规价 USD 69.99。"
+    }
+  },
+  {
+    "id": "aluratek-admpf310f",
+    "brand": "Aluratek",
+    "name": "Aluratek 10 英寸 4GB 多媒体相框",
+    "model": "ADMPF310F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "preorder",
+    "statusNote": "B&H 美国可加购，标为 Special Order，预计 2 至 4 周。",
+    "screen": "10 英寸 TFT LCD，1024 × 600，内置 4GB。",
+    "design": "黑色常规边框，横向展陈。",
+    "sharing": "本地导入图片、视频及音乐，内置扬声器。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。",
+    "sources": [
+      {
+        "title": "B&H ADMPF310F",
+        "url": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+        "note": "授权经销商资料和延期交付报价。"
+      }
+    ],
+    "price": {
+      "amount": 79.99,
+      "currency": "USD",
+      "note": "B&H 美国特殊订购报价。"
+    }
+  },
+  {
+    "id": "aluratek-admpfd13f",
+    "brand": "Aluratek",
+    "name": "Aluratek 13.3 英寸换框离线相框",
+    "model": "ADMPFD13F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "B&H 美国清单标有 In Stock 和加购。",
+    "screen": "13.3 英寸 LCD，1920 × 1080，内置 8GB。",
+    "design": "做旧木风格可换边框。",
+    "sharing": "SDHC 导入，支持最高 32GB 存储卡。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "兼顾较大屏幕和无账号展示，但 16:9 屏幕放偏方照片时需要留白或裁剪。",
+    "sources": [
+      {
+        "title": "B&H Aluratek ADMPFD13F",
+        "url": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+        "note": "B&H 产品清单以型号区分，列出规格和库存价。"
+      }
+    ],
+    "price": {
+      "amount": 99.99,
+      "currency": "USD",
+      "note": "B&H 美国节日优惠参考价，页面常规价 USD 129.99。"
+    }
+  },
+  {
+    "id": "aluratek-admpf315f",
+    "brand": "Aluratek",
+    "name": "Aluratek 15 英寸多媒体离线相框",
+    "model": "ADMPF315F",
+    "market": [
+      "美国"
+    ],
+    "kind": "offline",
+    "status": "on_sale",
+    "statusNote": "B&H 美国清单标有 In Stock 和加购。",
+    "screen": "15 英寸 LCD，1024 × 768。",
+    "design": "黑色外框，适合横向陈列。",
+    "sharing": "SD/SDHC 卡输入，可播放照片、音频及视频。",
+    "subscription": "本地媒体播放可直接使用。",
+    "insight": "大屏的观看距离更灵活，1024 × 768 更适合展示经过挑选、细节需求适中的照片。",
+    "sources": [
+      {
+        "title": "B&H Aluratek ADMPF315F",
+        "url": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+        "note": "B&H 产品清单以型号区分，列出规格和库存价。"
+      }
+    ],
+    "price": {
+      "amount": 118.99,
+      "currency": "USD",
+      "note": "B&H 美国公开售价。"
+    }
+  },
+  {
+    "id": "aluratek-aeink13f",
+    "brand": "Aluratek",
+    "name": "Aluratek ePaper 13.3",
+    "model": "AEINK13F",
+    "market": [
+      "美国"
+    ],
+    "kind": "e-paper",
+    "status": "on_sale",
+    "statusNote": "美国官方页面标明现货可发货，提供加购。",
+    "screen": "13.3 英寸 E Ink Spectra 6 彩色电子纸，1200 × 1600，4:3。",
+    "design": "黑色宽框，支持挂墙，附亚克力支架。USB-C 充电以支持无外露电源线摆放。",
+    "sharing": "通过 eFrame 应用和 2.4GHz Wi-Fi 发送静态图片。",
+    "subscription": "产品页未列基础传图月费。",
+    "insight": "像装饰照片而非发光屏，适合低频换图，夜间可读性依赖室内照明。",
+    "sources": [
+      {
+        "title": "Aluratek AEINK13F",
+        "url": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+        "note": "核对库存、官网价格、屏幕、充电及挂装。"
+      }
+    ],
+    "price": {
+      "amount": 262.49,
+      "currency": "USD",
+      "note": "美国品牌官网核查日促销价，页面常规价 USD 349.99。"
+    }
+  },
+  {
+    "id": "looking-glass-musubi",
+    "brand": "Looking Glass",
+    "name": "Looking Glass musubi",
+    "model": "musubi",
+    "market": [
+      "美国"
+    ],
+    "kind": "spatial",
+    "status": "needs_check",
+    "statusNote": "品牌商店标为首批生产售罄，当前未见普通零售订单入口。",
+    "screen": "7 英寸 HLD 裸眼立体屏，9:16，厂商标称约两英寸空间深度。",
+    "design": "竖屏桌摆，可连接 USB-C，带 2,000 mAh 充电电池及实体按键。",
+    "sharing": "通过免费电脑应用将现有照片和短视频转成可显示的立体内容，经 USB-C 导入。",
+    "subscription": "厂商说明本地应用免费，无云端或订阅要求。",
+    "insight": "本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。",
+    "sources": [
+      {
+        "title": "Looking Glass musubi 官方页",
+        "url": "https://checkout.lookingglassfactory.com/products/musubi",
+        "note": "首批售罄、规格与本地应用。",
+        "imageUrl": "https://checkout.lookingglassfactory.com/cdn/shop/files/HLD-7-1.png?v=1779369141&width=1445"
+      }
+    ],
+    "price": {
+      "amount": 149,
+      "currency": "USD",
+      "note": "美国品牌页保留首批参考价。"
+    }
+  },
+  {
+    "id": "canvia-digital-art-canvas",
+    "brand": "Canvia",
+    "name": "Canvia Digital Art Canvas",
+    "model": "Digital Art Canvas",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "needs_check",
+    "statusNote": "官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。",
+    "screen": "1920 × 1080 防眩屏，配感光调节。",
+    "design": "木框，黑、白、樱桃木及浅木色选项，可横竖挂装。",
+    "sharing": "用应用或网页上传照片，显示数字艺术，也可设播放列表。",
+    "subscription": "商品页称附一年 Premium 作品库，续费规则按方案。",
+    "insight": "用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。",
+    "sources": [
+      {
+        "title": "Canvia 官方产品总览",
+        "url": "https://canvia.art/pages/digital-art-canvas",
+        "note": "外框与销售状态。"
+      },
+      {
+        "title": "Canvia 美国变体页",
+        "url": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+        "note": "硬件价格、屏幕、内容和作品库。"
+      }
+    ],
+    "price": {
+      "amount": 521,
+      "currency": "USD",
+      "note": "美国官方变体页参考价，库存待确认。"
+    }
+  },
+  {
+    "id": "layer-canvas",
+    "brand": "Layer",
+    "name": "Layer Canvas",
+    "model": "Canvas",
+    "market": [
+      "美国"
+    ],
+    "kind": "art-display",
+    "status": "reservation",
+    "statusNote": "美国品牌官网接受可退 USD 99 预约，官网预计 2027 年中交付。",
+    "screen": "59 英寸级 1:1 方形显示，实时渲染生成艺术。",
+    "design": "方形壁挂，带壁板，有单独供电走线要求。",
+    "sharing": "应用驱动展陈，可添加自有作品及选择策展内容。",
+    "subscription": "Layer Curation 官方列 USD 99/月，含策展库和智能排序。",
+    "insight": "主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。",
+    "sources": [
+      {
+        "title": "Layer 美国官网 FAQ",
+        "url": "https://layer.com/faq",
+        "note": "整机价、可退预约款、预计交付及自有内容。"
+      },
+      {
+        "title": "Layer Canvas 官方页",
+        "url": "https://layer.com/canvas",
+        "note": "显示与挂墙设计。"
+      },
+      {
+        "title": "Layer Curation 官方说明",
+        "url": "https://layer.com/curation",
+        "note": "核对策展服务费用。"
+      }
+    ],
+    "price": {
+      "amount": 6999,
+      "currency": "USD",
+      "note": "美国官方公布的整机税前价格，USD 99 仅预约款。"
+    }
+  },
+  {
+    "id": "muse-frame-2-10",
+    "brand": "Muse Frame",
+    "name": "Muse Frame 2 10 英寸",
+    "model": "Frame 2 10 英寸",
+    "market": [
+      "美国",
+      "跨境直邮"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+    "screen": "10 英寸，品牌尺寸表列 FHD。",
+    "design": "小型框体，USB 供电。",
+    "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
+    "insight": "桌面使用适合近距离轮播，可以重点比较与普通照片框的像素和操作。",
+    "sources": [
+      {
+        "title": "Muse Frame 2 官方购买页",
+        "url": "https://www.museframe.io/products/muse-frame",
+        "note": "尺寸报价、购买选项及个人内容功能。"
+      },
+      {
+        "title": "Muse Frame 官方尺寸规格",
+        "url": "https://www.museframe.io/pages/size-chart",
+        "note": "常规尺寸的分辨率、接口及艺术内容差异。"
+      }
+    ],
+    "price": {
+      "amount": 299.25,
+      "currency": "USD",
+      "note": "美国官网黑五快照，按尺寸计价。"
+    }
+  },
+  {
+    "id": "muse-frame-2-32",
+    "brand": "Muse Frame",
+    "name": "Muse Frame 2 32 英寸",
+    "model": "Frame 2 32 英寸",
+    "market": [
+      "美国",
+      "跨境直邮"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+    "screen": "32 英寸，品牌尺寸表列 2K。",
+    "design": "壁挂外框，可按产品配置调整方向。",
+    "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
+    "insight": "可容纳更大的单幅摄影作品，要按房间尺度选择观看距离。",
+    "sources": [
+      {
+        "title": "Muse Frame 2 官方购买页",
+        "url": "https://www.museframe.io/products/muse-frame",
+        "note": "尺寸报价、购买选项及个人内容功能。"
+      },
+      {
+        "title": "Muse Frame 官方尺寸规格",
+        "url": "https://www.museframe.io/pages/size-chart",
+        "note": "常规尺寸的分辨率、接口及艺术内容差异。"
+      }
+    ],
+    "price": {
+      "amount": 1019.15,
+      "currency": "USD",
+      "note": "美国官网黑五快照，按尺寸计价。"
+    }
+  },
+  {
+    "id": "muse-frame-2-55",
+    "brand": "Muse Frame",
+    "name": "Muse Frame 2 55 英寸",
+    "model": "Frame 2 55 英寸",
+    "market": [
+      "美国",
+      "跨境直邮"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+    "screen": "55 英寸 4K 防眩哑光屏。",
+    "design": "黑色或白色木框，含 180° 旋转壁挂，约重 24kg。",
+    "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
+    "insight": "大幅照片适合用高分辨率原图，墙体承重、走线和观看距离会影响使用。",
+    "sources": [
+      {
+        "title": "Muse Frame 2 官方购买页",
+        "url": "https://www.museframe.io/products/muse-frame",
+        "note": "尺寸报价、购买选项及个人内容功能。"
+      },
+      {
+        "title": "Muse Frame 官方尺寸规格",
+        "url": "https://www.museframe.io/pages/size-chart",
+        "note": "常规尺寸的分辨率、接口及艺术内容差异。"
+      }
+    ],
+    "price": {
+      "amount": 1799.25,
+      "currency": "USD",
+      "note": "美国官网黑五快照，按尺寸计价。"
+    }
+  },
+  {
+    "id": "muse-frame-2-33-square",
+    "brand": "Muse Frame",
+    "name": "Muse Frame 2 33 英寸方形",
+    "model": "Frame 2 33 英寸方形",
+    "market": [
+      "美国",
+      "跨境直邮"
+    ],
+    "kind": "art-display",
+    "status": "on_sale",
+    "statusNote": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+    "screen": "33 英寸方形屏幕，所列规格表未标本变体像素。",
+    "design": "方形艺术挂框。",
+    "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
+    "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
+    "insight": "方形能减少方图裁剪，对手机宽幅和竖图的留白需要预先试排。",
+    "sources": [
+      {
+        "title": "Muse Frame 2 官方购买页",
+        "url": "https://www.museframe.io/products/muse-frame",
+        "note": "尺寸报价、购买选项及个人内容功能。"
+      },
+      {
+        "title": "Muse Frame 官方尺寸规格",
+        "url": "https://www.museframe.io/pages/size-chart",
+        "note": "常规尺寸的分辨率、接口及艺术内容差异。"
+      }
+    ],
+    "price": {
+      "amount": 1999.2,
+      "currency": "USD",
+      "note": "美国官网黑五快照，按尺寸计价。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-15-2024",
+    "brand": "Amazon",
+    "name": "Amazon Echo Show 15（2024）",
+    "model": "Echo Show 15（2024）",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "needs_check",
+    "statusNote": "Amazon 美国品牌发布页含商品链接和上市价，本次未核实该地址的新品库存。",
+    "screen": "15.6 英寸智能触摸屏。",
+    "design": "支持挂墙，随附挂件，可另配边框和台面支架。",
+    "sharing": "Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "subscription": "Amazon Photos 云存储权益因账户与 Prime 计划而异。",
+    "insight": "适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
+    "sources": [
+      {
+        "title": "Amazon Echo Show 15 和 21 官方发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+        "note": "核对相框模式、挂装和美国定价。"
+      },
+      {
+        "title": "Amazon 相框模式帮助",
+        "url": "https://digprjsurvey.amazon.com/csad/help/node/GX89AZF5HTVZCPT7?theme=light",
+        "note": "型号支持及相册设置。"
+      }
+    ],
+    "price": {
+      "amount": 299.99,
+      "currency": "USD",
+      "note": "美国上市定价参考。当前交易价按零售页。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-21-2024",
+    "brand": "Amazon",
+    "name": "Amazon Echo Show 21（2024）",
+    "model": "Echo Show 21（2024）",
+    "market": [
+      "美国"
+    ],
+    "kind": "smart-display",
+    "status": "needs_check",
+    "statusNote": "Amazon 美国品牌发布页含商品链接和上市价，本次未核实该地址的新品库存。",
+    "screen": "21 英寸智能触摸屏。",
+    "design": "支持挂墙，随附挂件，可另配边框和台面支架。",
+    "sharing": "Alexa 可启用全屏照片轮播，照片接入 Amazon Photos。",
+    "subscription": "Amazon Photos 云存储权益因账户与 Prime 计划而异。",
+    "insight": "适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
+    "sources": [
+      {
+        "title": "Amazon Echo Show 15 和 21 官方发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+        "note": "核对相框模式、挂装和美国定价。"
+      },
+      {
+        "title": "Amazon 相框模式帮助",
+        "url": "https://digprjsurvey.amazon.com/csad/help/node/GX89AZF5HTVZCPT7?theme=light",
+        "note": "型号支持及相册设置。"
+      }
+    ],
+    "price": {
+      "amount": 399.99,
+      "currency": "USD",
+      "note": "美国上市定价参考。当前交易价按零售页。"
+    }
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "id": "lg-gallery-tv-frame-2026",
+  "brand": "LG",
+  "name": "Gallery TV with Frame（2026）",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "LX7B / 65LX7BPUA",
+    "screen": "55、65 英寸 Mini LED 4K",
+    "design": "有磁吸装饰框，面向壁挂陈列",
+    "sharing": "LG Gallery+ 显示画作与图片，兼具电视应用",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。",
+    "priceAmount": 1299.99,
+    "currency": "USD"
+  },
+  "tagline": "用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。",
+  "officialUrl": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service",
+  "status": "on_sale",
+  "statusEvidence": "LG 美国官方公告明列 Gallery TV with Frame 已开售。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 1,299.99",
+    "note": "美国官方 55 英寸上市价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "LG Gallery+ 显示画作与图片，兼具电视应用"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "LX7B / 65LX7BPUA",
+    "55、65 英寸 Mini LED 4K",
+    "有磁吸装饰框，面向壁挂陈列"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。LG Gallery+ 显示画作与图片，兼具电视应用",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。55、65 英寸 Mini LED 4K LG Gallery+ 显示画作与图片，兼具电视应用",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为55、65 英寸 Mini LED 4K 内容路径为LG Gallery+ 显示画作与图片，兼具电视应用",
+    "aesthetics": "外观与摆放。有磁吸装饰框，面向壁挂陈列 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，LG 美国官方公告明列 Gallery TV with Frame 已开售。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 用 Mini LED 和画框外观在电视与数字艺术间切换，照片只是一类画面来源。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "55、65 英寸 Mini LED 4K",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "LG Gallery+ 显示画作与图片，兼具电视应用",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "有磁吸装饰框，面向壁挂陈列",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LG Gallery TV with Frame（2026） 官方",
+      "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service",
+      "note": "核对艺术电视系列、画框外观及照片相关模式。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "LG 在售商品页",
+      "url": "https://www.lg.com/us/tvs/lg-65lx7bpua-4k-uhd-tv?region_id=REGIONN1D",
+      "note": "核对市场上架或价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

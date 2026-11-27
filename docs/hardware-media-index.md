@@ -285,12 +285,317 @@
 | [当贝智能鱼缸 2S Ultra](hardware/dangbei-aquarium-2s-ultra.md) | [图片](../assets/hardware/dangbei-aquarium-2s-ultra/product.jpg) · [当贝 Dangbei · 官方图片](<https://item.jd.com/100336614386.html>) | [图片](../assets/hardware/dangbei-aquarium-2s-ultra/reference.jpg) · [当贝 Dangbei · 官方图片](<https://item.jd.com/100336614386.html>) | [AI 生成图](../assets/hardware/dangbei-aquarium-2s-ultra/ai-exploded.png) | [完整提示词](../content/hardware/prompts/dangbei-aquarium-2s-ultra.txt) |
 | [Amazon Echo Dot（2026）](hardware/amazon-echo-dot-2026.md) | [图片](../assets/hardware/amazon-echo-dot-2026/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0FXN2JWST>) | [图片](../assets/hardware/amazon-echo-dot-2026/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0FXN2JWST>) | [AI 生成图](../assets/hardware/amazon-echo-dot-2026/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-echo-dot-2026.txt) |
 | [Amazon Echo Studio with Home Camera](hardware/amazon-echo-studio-home-camera.md) | [图片](../assets/hardware/amazon-echo-studio-home-camera/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0CVJSF8JR>) | [图片](../assets/hardware/amazon-echo-studio-home-camera/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0CVJSF8JR>) | [AI 生成图](../assets/hardware/amazon-echo-studio-home-camera/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-echo-studio-home-camera.txt) |
-| [Amazon Echo Show 16](hardware/amazon-echo-show-16.md) | [图片](../assets/hardware/amazon-echo-show-16/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0G37245M5>) | [图片](../assets/hardware/amazon-echo-show-16/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0G37245M5>) | [AI 生成图](../assets/hardware/amazon-echo-show-16/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-echo-show-16.txt) |
-| [Amazon Alexa Photo Frame](hardware/amazon-alexa-photo-frame.md) | [图片](../assets/hardware/amazon-alexa-photo-frame/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0H3CPKKVN>) | [图片](../assets/hardware/amazon-alexa-photo-frame/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0H3CPKKVN>) | [AI 生成图](../assets/hardware/amazon-alexa-photo-frame/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-alexa-photo-frame.txt) |
+| [Amazon Echo Show 16（2026）](hardware/amazon-echo-show-16.md) | [图片](../assets/hardware/amazon-echo-show-16/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0G37245M5>) | [图片](../assets/hardware/amazon-echo-show-16/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0G37245M5>) | [AI 生成图](../assets/hardware/amazon-echo-show-16/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-echo-show-16.txt) |
 | [Enabot EBO Max](hardware/enabot-ebo-max.md) | [图片](../assets/hardware/enabot-ebo-max/product.jpg) · [Enabot · 官方图片](<https://enabot.sg/products/ebo-max>) | [图片](../assets/hardware/enabot-ebo-max/reference.jpg) · [Enabot · 官方图片](<https://enabot.sg/products/ebo-max>) | [AI 生成图](../assets/hardware/enabot-ebo-max/ai-exploded.png) | [完整提示词](../content/hardware/prompts/enabot-ebo-max.txt) |
 | [Google Home Speaker（2026）](hardware/google-home-speaker-2026.md) | [图片](../assets/hardware/google-home-speaker-2026/product.jpg) · [Google · 官方图片](<https://store.google.com/us/product/google_home_speaker?hl=en-US>) | [图片](../assets/hardware/google-home-speaker-2026/reference.webp) · [Google · 官方图片](<https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features/>) | [AI 生成图](../assets/hardware/google-home-speaker-2026/ai-exploded.png) | [完整提示词](../content/hardware/prompts/google-home-speaker-2026.txt) |
 | [Hearth Display](hardware/hearth-family-display.md) | [图片](../assets/hardware/hearth-family-display/product.png) · [Hearth · 官方图片](<https://hearthdisplay.com/products/hearth-display>) | [图片](../assets/hardware/hearth-family-display/reference.png) · [Hearth · 官方图片](<https://hearthdisplay.com/products/hearth-display>) | [AI 生成图](../assets/hardware/hearth-family-display/ai-exploded.png) | [完整提示词](../content/hardware/prompts/hearth-family-display.txt) |
 | [Home Assistant Voice Preview Edition](hardware/home-assistant-voice-pe.md) | [图片](../assets/hardware/home-assistant-voice-pe/product.webp) · [Nabu Casa · 官方图片](<https://www.home-assistant.io/voice-pe/>) | [图片](../assets/hardware/home-assistant-voice-pe/reference.webp) · [Nabu Casa · 官方图片](<https://www.home-assistant.io/voice-pe/>) | [AI 生成图](../assets/hardware/home-assistant-voice-pe/ai-exploded.png) | [完整提示词](../content/hardware/prompts/home-assistant-voice-pe.txt) |
+| [EDK-11T 数码相框](hardware/acronet-edk-11t.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AiMOR 10.1″ 32GB](hardware/aeezo-aimor-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 10.1″ 16GB](hardware/aeezo-frameo-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AiMOR 15.6″ 32GB](hardware/aeezo-aimor-156.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF700](hardware/agfaphoto-apf700.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF700WIFI](hardware/agfaphoto-apf700wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1000](hardware/agfaphoto-apf1000.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1000 Wi-Fi ONE](hardware/agfaphoto-apf1000-wi-fi-one.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1000WIFI](hardware/agfaphoto-apf1000wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1000WIFIGL](hardware/agfaphoto-apf1000wifigl.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1560WIFI](hardware/agfaphoto-apf1560wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF1700WIFI](hardware/agfaphoto-apf1700wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF2400WIFI](hardware/agfaphoto-apf2400wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Realiview APF3200WIFI](hardware/agfaphoto-apf3200wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [17″ 双频 Wi-Fi 触屏 32GB](hardware/aluratek-aws217f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15″ 感应 Wi-Fi 触屏 32GB](hardware/aluratek-aws215f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [13.3″ 仿旧木框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf13f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Wi-Fi 触屏 16GB](hardware/aluratek-aws210f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ 感应 Wi-Fi 触屏 32GB](hardware/aluratek-ackws10f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ Wi-Fi 触屏 16GB](hardware/aluratek-aws10f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ Wi-Fi 触屏 32GB](hardware/aluratek-awdmpf110f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ Frametime Wi-Fi 触屏 8GB](hardware/aluratek-ashdpwm10s.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [9″ 感应 Wi-Fi 触屏 16GB](hardware/aluratek-aws09f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [8″ Frametime Wi-Fi 触屏 16GB](hardware/aluratek-aws08f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [8″ 白框 Wi-Fi 触屏 16GB](hardware/aluratek-awdmpf8bb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [8″ Frametime Wi-Fi 触屏 8GB](hardware/aluratek-ashdpwm8s.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [7″ Wi-Fi 触屏 8GB](hardware/aluratek-awdmpf107f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6″ 全高清 Wi-Fi 触屏 16GB](hardware/aluratek-aws15f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [13.5″ 3K 双频 Wi-Fi 触屏 32GB](hardware/aluratek-aws13f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ 仿旧木框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf10f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ 银色外框 Wi-Fi 触屏 16GB](hardware/aluratek-ashdpf210f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [11.6″ Wi-Fi 相框与实时视频通话](hardware/aluratek-aft11f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 7 英寸离线相框](hardware/aluratek-adpf07sf.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 8 英寸离线相框](hardware/aluratek-adpf08sf.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 8 英寸多媒体离线相框](hardware/aluratek-admpf108f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 8 英寸做旧木纹离线相框](hardware/aluratek-adpfd08f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 10 英寸做旧木纹离线相框](hardware/aluratek-adpfd10f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 10 英寸 4GB 多媒体相框](hardware/aluratek-admpf310f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 13.3 英寸换框离线相框](hardware/aluratek-admpfd13f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek 15 英寸多媒体离线相框](hardware/aluratek-admpf315f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aluratek ePaper 13.3](hardware/aluratek-aeink13f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Amazon Alexa Photo Frame](hardware/amazon-alexa-photo-frame.md) | [图片](../assets/hardware/amazon-alexa-photo-frame/product.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0H3CPKKVN>) | [图片](../assets/hardware/amazon-alexa-photo-frame/reference.jpg) · [Amazon · 官方图片](<https://www.amazon.com/dp/B0H3CPKKVN>) | [AI 生成图](../assets/hardware/amazon-alexa-photo-frame/ai-exploded.png) | [完整提示词](../content/hardware/prompts/amazon-alexa-photo-frame.txt) |
+| [Amazon Echo Show 15（2024）](hardware/amazon-echo-show-15-2024.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Amazon Echo Show 21（2024）](hardware/amazon-echo-show-21-2024.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Digital Photo Frame 10.1″](hardware/amivo-ai-frame-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo WiFi Digital Picture Frame 10.1″](hardware/ankovo-frameo-10-1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Neon Light Digital Photo Frame 10.1″](hardware/apolosign-neon-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 21.5″ 32GB](hardware/arktronic-frameo-215.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [D10](hardware/arzopa-d10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [D14](hardware/arzopa-d14.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [D14 Pro](hardware/arzopa-d14-pro.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [D15](hardware/arzopa-d15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Carver 10″](hardware/aura-carver-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Carver Mat 10″](hardware/aura-carver-mat-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Parker 10″](hardware/aura-parker-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aspen 12″](hardware/aura-aspen-12.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Walden 15″](hardware/aura-walden-15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Stone 10″](hardware/aura-stone-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Astra 12″](hardware/aura-astra-12.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aura Ink 10″](hardware/aura-ink-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Aura Ink 13″](hardware/aura-ink-13.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 1011 WiFi mobil](hardware/braun-1011.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 1020 WiFi Acryl](hardware/braun-1020.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 10B / 10W WiFi](hardware/braun-10b-10w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 1019 WiFi](hardware/braun-1019.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 10X WiFi](hardware/braun-10x.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DigiFrame 1518 WiFi](hardware/braun-1518.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PhotoShare Frame v2 10.1″](hardware/brookstone-photoshare-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PhotoShare Friends and Family 14″](hardware/brookstone-photoshare-14.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DCF-010V(E) 无线数码相框](hardware/cabin-dcf-010v-e.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DCF-010V2 无线数码相框](hardware/cabin-dcf-010v2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [CPF1010IPS 触控云相框](hardware/camel-cpf1010ips.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [CPF1320IPS 云相框](hardware/camel-cpf1320ips.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [CEC1010W 智能日历电子相框](hardware/camel-cec1010w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PF8050IPS 8 英寸数字相框](hardware/camel-pf8050ips.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PF1040IPS 10 英寸数字相框](hardware/camel-pf1040ips.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PF1530IPS 15.6 英寸数字相框](hardware/camel-pf1530ips.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 16″ 32GB](hardware/canupdog-frameo-16.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Canvia Digital Art Canvas](hardware/canvia-digital-art-canvas.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 10″](hardware/cozyla-frame-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 17″](hardware/cozyla-frame-17.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 32″](hardware/cozyla-frame-32.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-725B](hardware/denver-pff-725b.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-3260](hardware/denver-pff-3260.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-3263LW](hardware/denver-pff-3263lw.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1970](hardware/denver-pff-1970.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1503MK3](hardware/denver-pff-1503mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1012MK3](hardware/denver-pff-1012mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-2160](hardware/denver-pff-2160.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1504](hardware/denver-pff-1504.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-2162LW](hardware/denver-pff-2162lw.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1015MK2](hardware/denver-pff-1015mk2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-2162LWMK2](hardware/denver-pff-2162lwmk2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1505LW](hardware/denver-pff-1505lw.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1018](hardware/denver-pff-1018.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1021MK3](hardware/denver-pff-1021mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1515B](hardware/denver-pff-1515b.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1516](hardware/denver-pff-1516.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1519](hardware/denver-pff-1519.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1543](hardware/denver-pff-1543.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1023](hardware/denver-pff-1023.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1024MK3](hardware/denver-pff-1024mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1026](hardware/denver-pff-1026.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1034](hardware/denver-pff-1034.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1037MK3](hardware/denver-pff-1037mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1040](hardware/denver-pff-1040.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1042MK3](hardware/denver-pff-1042mk3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1044](hardware/denver-pff-1044.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1063MK2](hardware/denver-pff-1063mk2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1070](hardware/denver-pff-1070.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1081](hardware/denver-pff-1081.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PFF-1082](hardware/denver-pff-1082.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [SmartWiz+ art 电子纸相框](hardware/disign-smartwiz-art.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Modern 10 Charm 10.1″ 16GB](hardware/dragon-touch-modern-10-charm.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [WiFi Touch Screen 10.1″ 32GB](hardware/dragon-touch-10-1-32gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Classic 15 15.6″](hardware/dragon-touch-classic-15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Classic 10 Elite 10″](hardware/dragon-touch-classic-10-elite.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Classic 21 21.5″](hardware/dragon-touch-classic-21-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [21.5″ WiFi Art Photo Frame](hardware/eco4life-cpf2210.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [4G Photo Frame 10″](hardware/familink-4g-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [4G Photo Frame 7″](hardware/familink-4g-7.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Wi-Fi 三边框版](hardware/fotostream-frameo-10-1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Rechargeable Digital Photo Frame](hardware/fotostream-frameo-rechargeable.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6″ Wi-Fi 三边框版](hardware/fotostream-frameo-15-6.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1 英寸 32 GB 智能电子相框](hardware/fpd-101-32-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [VISO PHOTO 10](hardware/geemarc-visophoto10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Google Nest Hub（第 2 代）](hardware/google-nest-hub-2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Google Nest Hub Max](hardware/google-nest-hub-max.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [GH-WDF10A 无线数码相框](hardware/green-house-gh-wdf10a.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [GH-DF10A 10.1 英寸数码相框](hardware/green-house-gh-df10a.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [S7 CanvasTV（2026）](hardware/hisense-canvastv-s7sg.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Magic Frame Classic 10.1″](hardware/homture-magic-frame-classic-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Magic Frame 10.1″](hardware/homture-magic-frame-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [13.3″ Color E-Paper Art Frame](hardware/huessen-color-epaper-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Nest 7.09 英寸](hardware/inkjoy-nest-7.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse 10 英寸](hardware/inkjoy-muse-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse 13.3 英寸](hardware/inkjoy-muse-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Gallery 28.5 英寸](hardware/inkjoy-gallery-285.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Affresco 13.3″](hardware/inkposter-affresco-13-3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Affresco 31.5″](hardware/inkposter-affresco-31-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Tela 28.5″](hardware/inkposter-tela-28-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Tela 40.5″](hardware/inkposter-tela-40-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Duna 40.5″](hardware/inkposter-duna-40-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Kodak SlideTag](hardware/kodak-slidetag.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 10.1 英寸三边框款（16 GB）](hardware/kogan-frameo-10-1-3-frames.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 10.1 英寸 Slim Bezel（32 GB）](hardware/kogan-frameo-10-1-slim-32gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 15.6 英寸 黑框（16 GB）](hardware/kogan-frameo-15-6-16gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 15.6 英寸 棕框（32 GB）](hardware/kogan-frameo-15-6-32gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 21.5 英寸 Blackened Oak（32 GB）](hardware/kogan-frameo-21-5-32gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 32 英寸 木框（32 GB）](hardware/kogan-frameo-32-32gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 10.1 英寸可充电木框（32 GB）](hardware/kogan-frameo-10-1-battery.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 10.1 英寸木框（32 GB）](hardware/kogan-frameo-10-1-32gb-wood.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI 电子纸画框 4 英寸迷你款](hardware/kokonna-ai-e-ink-4.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI 电子纸画框 7.3 英寸款](hardware/kokonna-ai-e-ink-73.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI 电子纸画框 13.3 英寸款](hardware/kokonna-ai-e-ink-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI 电子纸画框 28.5 英寸 Gallery 款](hardware/kokonna-ai-e-ink-285.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Layer Canvas](hardware/layer-canvas.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Gallery TV with Frame（2026）](hardware/lg-gallery-tv-frame-2026.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Wi-Fi Digital Photo Frame](hardware/lifelong-llepf09.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Looking Glass musubi](hardware/looking-glass-musubi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Loop 10.1″](hardware/loop-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Loop Pro 11″](hardware/loop-pro-11.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Loop Pro 15.6″](hardware/loop-pro-15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Marco Digital 10.1″](hardware/lovesmart-zn-dp1002.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Wi-Fi LCD 10″](hardware/minolta-mn632.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk020 人感 Wi-Fi 数码相框](hardware/moonka-mnk020.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk025-N 10.1 英寸 Wi-Fi 数码相框](hardware/moonka-mnk025-n.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk028 10.1 英寸 Frameo 相框](hardware/moonka-mnk028.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk029 15.6 英寸 Wi-Fi 相框](hardware/moonka-mnk029.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk029-F-32 15.6 英寸 Frameo 相框](hardware/moonka-mnk029-f-32.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk041 21.5 英寸 Frameo 相框](hardware/moonka-mnk041.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [mnk023-n 7 英寸数码相框](hardware/moonka-mnk023-n.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Gallery T2 MBSSP01](hardware/morningblues-t2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse Frame 2 10 英寸](hardware/muse-frame-2-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse Frame 2 32 英寸](hardware/muse-frame-2-32.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse Frame 2 55 英寸](hardware/muse-frame-2-55.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Muse Frame 2 33 英寸方形](hardware/muse-frame-2-33-square.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame Clario](hardware/myfirst-frame-clario.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame Live](hardware/myfirst-frame-live.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame Doodle](hardware/myfirst-frame-doodle.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Meural WiFi Photo Frame MC315GDW](hardware/netgear-meural-mc315.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Meural Canvas II MC321](hardware/netgear-meural-mc321.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Meural Canvas II MC327](hardware/netgear-meural-mc327.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Classic 10.1″](hardware/nixplay-w10p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Modern 10.1″](hardware/nixplay-w10k.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Big Classic 15.6″](hardware/nixplay-w15p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 15.6″ 64GB](hardware/nusican-frameo-156-64gb.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [2K 11″](hardware/pexar-2k-11.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [VivKeep Pro 11″](hardware/pexar-vivkeep-pro-11.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [VivKeep Pro 12.5″](hardware/pexar-vivkeep-pro-125.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Starlight 15.6″](hardware/pexar-starlight-156.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Terra 10.1″](hardware/pexar-terra-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 10.1″](hardware/pexar-frame-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Lite 10″](hardware/photospring-lite-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Classic 10″](hardware/photospring-classic-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [View Battery Powered 10″](hardware/photospring-view-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PicPak 迷你电子纸相框](hardware/picpak-e-ink-photo-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Pinpin 10.1 英寸云相框](hardware/pintura-pinpin-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Pinpin 10.1 英寸旗舰电池升级款](hardware/pintura-pinpin-101-battery.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Pinpin 13.3 英寸云相框](hardware/pintura-pinpin-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Pinpin 16 英寸云相框](hardware/pintura-pinpin-16.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [LUX 10″](hardware/pix-star-lux-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [LUX 15″](hardware/pix-star-lux-15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [LUX 17″](hardware/pix-star-lux-17.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [14.1″ Wi-Fi Digital Picture Frame](hardware/proscan-elite-pedpf1400.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Wi-Fi Digital Photo Frame](hardware/radioshack-6301722.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Uhale WiFi Digital Photo Frame 10.1″](hardware/rca-uhale-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Ringlet 10″](hardware/reflection-ringlet-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Skipper 13.3″](hardware/reflection-skipper-13-3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 100](hardware/rollei-100.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 103](hardware/rollei-103.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 105](hardware/rollei-105.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 107](hardware/rollei-107.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 108](hardware/rollei-108.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 109](hardware/rollei-109.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 110](hardware/rollei-110.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 1010](hardware/rollei-1010.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 151](hardware/rollei-151.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 152](hardware/rollei-152.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Smart Frame WiFi 212](hardware/rollei-212.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [The Frame（2026）](hardware/samsung-the-frame-2026.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [The Frame Pro（2026）](hardware/samsung-the-frame-pro-2026.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo 15.6″ 32GB](hardware/sbusfgt-frameo-156.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PhotoShare Gallery 10.1″](hardware/simply-smart-home-gallery-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [MyLuma LED PhotoShare 7″](hardware/simply-smart-home-myluma-7.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PhotoShare Resin 10″](hardware/simply-smart-home-resin-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [PhotoShare Original 8″](hardware/simply-smart-home-photoshare-original-8.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 10″](hardware/skylight-frame-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 15″](hardware/skylight-frame-15.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame 2 10″](hardware/skylight-frame-2-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10″ WiFi Digital Photo Frame（16 GB）](hardware/snug-frameo-10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ Digital Photo Frame](hardware/sonicgrace-sdpf10s.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Portarretratos digital Wi-Fi 10″](hardware/steren-dfr-101ne.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 7.3 英寸](hardware/switchbot-ai-art-frame-73.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 13.3 英寸](hardware/switchbot-ai-art-frame-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 31.5 英寸](hardware/switchbot-ai-art-frame-315.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 2 7.1 英寸](hardware/switchbot-ai-art-frame-2-71.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 2 13.3 英寸](hardware/switchbot-ai-art-frame-2-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [AI Art Frame 2 31.5 英寸](hardware/switchbot-ai-art-frame-2-315.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [A300L Designer Series Picture Frame TV（2026）](hardware/tcl-a300l-designer.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frame](hardware/trmnl-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Snap 无电池磁吸电子相框](hardware/vidabay-snap.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Duo](hardware/vidabay-duo.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Textura 27″](hardware/vieunite-textura-27.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Scene Series 10.1″](hardware/volkano-scene-10-1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1″ WiFi Digital Photo Frame](hardware/xelectron-wifi-10-1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6″ Large Digital Photo Frame](hardware/xelectron-frameo-15-6.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [21.5″ Large Digital Photo Frame](hardware/xelectron-frameo-21-5.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [7″ Digital Photo Frame with HD Display](hardware/xelectron-offline-7.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [8″ IPS LED Digital Photo Frame](hardware/xelectron-offline-8-wood.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Frameo WiFi Digital Picture Frame 10.1″](hardware/xiuwoo-frameo-10-1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [쑥쑥찰칵 自动同步数码相框](hardware/jejememe-jmf-10a1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Wibaily 家庭云相框](hardware/wibaily-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10 英寸 Wi-Fi 智能相框](hardware/premio-ym-df1003.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6 英寸大屏 Wi-Fi 智能相框](hardware/premio-ym-df1501.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 S3 Pro](hardware/boe-igallery-s3-pro.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 S3](hardware/boe-igallery-s3.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 S2](hardware/boe-igallery-s2.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 P1](hardware/boe-igallery-p1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 M1](hardware/boe-igallery-m1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [BOE 画屏 E1](hardware/boe-igallery-e1.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1 英寸 AI 日历数码相框](hardware/aoc-ai-calendar-frame-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [F7 彩色电子纸相框](hardware/bigme-f7.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [F7 Pro 彩色电子纸相框](hardware/bigme-f7-pro.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [F8 彩色电子纸相框](hardware/bigme-f8.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [F13 彩色电子纸相框](hardware/bigme-f13.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Toast 墨水屏相纸](hardware/insta360-toast.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [KDP07-N01 离线数码相框](hardware/keian-kdp07-n01.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [KDP10.1-N01 离线数码相框](hardware/keian-kdp101-n01.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [KDP10-H01 离线数码相框](hardware/keian-kdp10-h01.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1561P 数码相框](hardware/kodak-rcf-1561p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1012W 数码相框](hardware/kodak-rcf-1012w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1005P 数码相框](hardware/kodak-rcf-1005p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RWF-141 数码相框](hardware/kodak-rwf-141.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RDPF-1028C 数码相框](hardware/kodak-rdpf-1028c.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1013 数码相框](hardware/kodak-rcf-1013.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RWF-127V 数码相框](hardware/kodak-rwf-127v.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [WF-173V 数码相框](hardware/kodak-wf-173v.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1029 数码相框](hardware/kodak-rcf-1029.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1018W 数码相框](hardware/kodak-rcf-1018w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RWF-109V 数码相框](hardware/kodak-rwf-109v.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-1013W 数码相框](hardware/kodak-rcf-1013w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RDPF-708C 数码相框](hardware/kodak-rdpf-708c.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [RCF-702W 数码相框](hardware/kodak-rcf-702w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [13.3 英寸全彩墨水屏艺术相框](hardware/qiyi-art-frame-133.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [28.5 英寸全彩墨水屏艺术相框](hardware/qiyi-art-frame-285.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [1001p 云相框](hardware/thomson-1001p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [Times Frame 透明智能桌面相框](hardware/divoom-times-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DPS10 智能云相框](hardware/aigo-dps10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DPS10PRO 触屏数码相框](hardware/aigo-dps10-pro.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DPS80 数码相框](hardware/aigo-dps80.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DPS85 复古智能云相框](hardware/aigo-dps85.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [DP16 15.6 英寸智能相框](hardware/aigo-dp16.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [702P 数码相框](hardware/urain-702p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [106F 触屏数码相框](hardware/urain-106f.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [106P 数码相框](hardware/urain-106p.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [102 数码相框](hardware/urain-102.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [105W 实木数码相框](hardware/urain-105w.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6 英寸触屏云相框](hardware/urain-156-wifi.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [D10 智能相框](hardware/lenovo-d10.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1 英寸 Wi-Fi 数码相框 32 GB](hardware/greatwall-101-wifi-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6 英寸 Wi-Fi 数码相框 32 GB](hardware/greatwall-156-wifi-frame.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1 英寸木框智能云相册](hardware/nishi-frame-101.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [10.1 英寸 Pro 电池款智能云相册](hardware/nishi-frame-101-pro.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [13.5 英寸 3K 智能云相册](hardware/nishi-frame-135-3k.md) | 待补充 | 待补充 | 待补充 | 待补充 |
+| [15.6 英寸 64 GB 智能云相册](hardware/nishi-frame-156.md) | 待补充 | 待补充 | 待补充 | 待补充 |
 | [Anker SOLIX Solarbank 3 E2700 Pro](hardware/anker-solix-solarbank-3-pro.md) | [图片](../assets/hardware/anker-solix-solarbank-3-pro/product.png) · [Anker SOLIX](<https://www.anker.com/de/products/a17c5>) | [图片](../assets/hardware/anker-solix-solarbank-3-pro/reference.jpg) · [Anker SOLIX](<https://www.anker.com/de/products/a17c5>) | [AI 生成图](../assets/hardware/anker-solix-solarbank-3-pro/ai-exploded.png) | [完整提示词](../content/hardware/prompts/anker-solix-solarbank-3-pro.txt) |
 | [CleverCharge Home + CleverKey（J1772 NEMA 14-50）](hardware/clevercharge-home-cleverkey.md) | [图片](../assets/hardware/clevercharge-home-cleverkey/product.webp) · [CleverCharge / Danlaw · 官方图片](<https://www.clevercharge.com/shop/19-hwvk-qhmy-j1772-nema-14-50-3>) | [图片](../assets/hardware/clevercharge-home-cleverkey/reference.webp) · [CleverCharge / Danlaw · 官方图片](<https://www.clevercharge.com/shop/19-hwvk-qhmy-j1772-nema-14-50-3>) | [AI 生成图](../assets/hardware/clevercharge-home-cleverkey/ai-exploded.png) | [完整提示词](../content/hardware/prompts/clevercharge-home-cleverkey.txt) |
 | [Zendure SolarFlow 2400 AC+](hardware/zendure-solarflow-2400-ac-plus.md) | [图片](../assets/hardware/zendure-solarflow-2400-ac-plus/product.png) · [Zendure](<https://zendure.com/products/zendure-solarflow-2400-ac-plus>) | [图片](../assets/hardware/zendure-solarflow-2400-ac-plus/reference.jpg) · [Zendure](<https://zendure.com/products/zendure-solarflow-2400-ac-plus>) | [AI 生成图](../assets/hardware/zendure-solarflow-2400-ac-plus/ai-exploded.png) | [完整提示词](../content/hardware/prompts/zendure-solarflow-2400-ac-plus.txt) |
@@ -334,6 +639,6 @@
 | [ZWO Seestar S30 Pro](hardware/zwo-seestar-s30-pro.md) | [图片](../assets/hardware/zwo-seestar-s30-pro/product.jpg) · [ZWO Seestar · 官方资料](<https://us.seestar.com/products/seestar-s30-pro>) | [图片](../assets/hardware/zwo-seestar-s30-pro/reference.jpg) · [ZWO Seestar · 官方资料](<https://us.seestar.com/products/seestar-s30-pro>) | [AI 生成图](../assets/hardware/zwo-seestar-s30-pro/ai-exploded.png) | [完整提示词](../content/hardware/prompts/zwo-seestar-s30-pro.txt) |
 | [DNSYS Z1 Dual Joint](hardware/dnsys-z1-dual-joint.md) | [图片](../assets/hardware/dnsys-z1-dual-joint/product.png) · [DNSYS · 官方资料](<https://dnsys.ai/products/dnsys-z1-exoskeleton-every-step-is-a-leap-forward?variant=43988728447064>) | [图片](../assets/hardware/dnsys-z1-dual-joint/reference.png) · [DNSYS · 官方资料](<https://dnsys.ai/products/dnsys-z1-exoskeleton-every-step-is-a-leap-forward?variant=43988728447064>) | [AI 生成图](../assets/hardware/dnsys-z1-dual-joint/ai-exploded.png) | [完整提示词](../content/hardware/prompts/dnsys-z1-dual-joint.txt) |
 | [Hypershell X Pro S](hardware/hypershell-x-pro-s.md) | [图片](../assets/hardware/hypershell-x-pro-s/product.png) · [Hypershell 极壳 · 官方资料](<https://hypershell.tech/products/new-hypershell-x-series?variant=47628563939564>) | [图片](../assets/hardware/hypershell-x-pro-s/reference.png) · [Hypershell 极壳 · 官方资料](<https://hypershell.tech/products/new-hypershell-x-series?variant=47628563939564>) | [AI 生成图](../assets/hardware/hypershell-x-pro-s/ai-exploded.png) | [完整提示词](../content/hardware/prompts/hypershell-x-pro-s.txt) |
-| [Looking Glass Go（白色版）](hardware/looking-glass-go.md) | [图片](../assets/hardware/looking-glass-go/product.jpg) · [Looking Glass Factory · 官方资料](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) | [图片](../assets/hardware/looking-glass-go/reference.png) · [Looking Glass Factory · 官方资料](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) | [AI 生成图](../assets/hardware/looking-glass-go/ai-exploded.png) | [完整提示词](../content/hardware/prompts/looking-glass-go.txt) |
+| [Looking Glass Go](hardware/looking-glass-go.md) | [图片](../assets/hardware/looking-glass-go/product.jpg) · [Looking Glass Factory · 官方资料](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) | [图片](../assets/hardware/looking-glass-go/reference.png) · [Looking Glass Factory · 官方资料](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) | [AI 生成图](../assets/hardware/looking-glass-go/ai-exploded.png) | [完整提示词](../content/hardware/prompts/looking-glass-go.txt) |
 | [Samsung Odyssey 3D G90XF（27英寸）](hardware/samsung-odyssey-3d-g90xf.md) | [图片](../assets/hardware/samsung-odyssey-3d-g90xf/product.png) · [Samsung · 官方资料](<https://www.samsung.com/uk/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xuxxu/>) | [图片](../assets/hardware/samsung-odyssey-3d-g90xf/reference.png) · [Samsung · 官方资料](<https://www.samsung.com/uk/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xuxxu/>) | [AI 生成图](../assets/hardware/samsung-odyssey-3d-g90xf/ai-exploded.png) | [完整提示词](../content/hardware/prompts/samsung-odyssey-3d-g90xf.txt) |
 | [Govee Gaming Pixel Light H6631](hardware/govee-gaming-pixel-light-h6631.md) | [图片](../assets/hardware/govee-gaming-pixel-light-h6631/product.webp) · [Govee · 官方图片](<https://us.govee.com/products/govee-gaming-pixel-light>) | [图片](../assets/hardware/govee-gaming-pixel-light-h6631/reference.webp) · [Govee · 官方图片](<https://us.govee.com/products/govee-gaming-pixel-light>) | [AI 生成图](../assets/hardware/govee-gaming-pixel-light-h6631/ai-exploded.png) | [完整提示词](../content/hardware/prompts/govee-gaming-pixel-light-h6631.txt) |

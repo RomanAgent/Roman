@@ -1,0 +1,101 @@
+{
+  "id": "insta360-toast",
+  "brand": "影石 Insta360",
+  "name": "Toast 墨水屏相纸",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "model": "Toast",
+    "screen": "3.7 英寸 E Ink Spectra 6，720×480，234 ppi",
+    "design": "白色 43 克薄片，带桌面支架、短挂绳、皮革卡套和引磁贴片。",
+    "sharing": "Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+    "subscription": "常规手机传图和 Insta360+ 相机云照片同步是两个功能。后者要求支持的相机和已开通的 Insta360+。",
+    "insight": "将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。",
+    "priceAmount": 429,
+    "currency": "CNY"
+  },
+  "tagline": "将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。",
+  "officialUrl": "https://www.insta360.com/cn/product/insta360-toast",
+  "status": "on_sale",
+  "statusEvidence": "中国大陆官方商城显示可加入购物车。",
+  "regions": [
+    "中国大陆"
+  ],
+  "china": {
+    "availability": "domestic",
+    "note": "中国大陆官方商城显示可加入购物车。"
+  },
+  "price": {
+    "text": "CNY 429",
+    "note": "中国大陆官方商城标准套餐标价"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "Toast",
+    "3.7 英寸 E Ink Spectra 6，720×480，234 ppi",
+    "白色 43 克薄片，带桌面支架、短挂绳、皮革卡套和引磁贴片。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。3.7 英寸 E Ink Spectra 6，720×480，234 ppi Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为3.7 英寸 E Ink Spectra 6，720×480，234 ppi 内容路径为Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+    "aesthetics": "外观与摆放。白色 43 克薄片，带桌面支架、短挂绳、皮革卡套和引磁贴片。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，中国大陆官方商城显示可加入购物车。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "3.7 英寸 E Ink Spectra 6，720×480，234 ppi",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Insta360 App 或微信小程序传图。蓝牙本地最多 30 张，配网后可用最多 200 张的相纸专属云空间和远程投图。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "白色 43 克薄片，带桌面支架、短挂绳、皮革卡套和引磁贴片。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "影石 Toast 官方产品与规格",
+      "url": "https://www.insta360.com/cn/product/insta360-toast",
+      "note": "屏幕、整机、联网、续航和配件参数。",
+      "kind": "product-source",
+      "imageUrl": "https://wassets.insta360.com/store/e26d4279147945e7a9d53ccb233d0cbd/35824_5ce48d6d-77f6-44b9-a2ed-8305c1951c97.png",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "影石中国大陆官方商城",
+      "url": "https://store.insta360.com/cn/product/toast",
+      "note": "标准套餐价格与问答。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

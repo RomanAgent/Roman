@@ -1,0 +1,96 @@
+{
+  "id": "nishi-frame-101-pro",
+  "brand": "霓时",
+  "name": "10.1 英寸 Pro 电池款智能云相册",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10.1 英寸高清触摸显示屏",
+    "design": "胡桃实木边框，自带可充电电池。",
+    "sharing": "渠道标题称智能云相册，公开资料未列 App 与续航。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "适合需要移动摆设的空间，续航是区别基础款的关键信息。"
+  },
+  "tagline": "适合需要移动摆设的空间，续航是区别基础款的关键信息。",
+  "officialUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+  "status": "needs_check",
+  "statusEvidence": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
+  "regions": [
+    "中国大陆"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "有中国大陆型号线索，付款和交付情况待复核。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "渠道标题称智能云相册，公开资料未列 App 与续航。"
+  },
+  "highlights": [
+    "联网相框",
+    "10.1 英寸高清触摸显示屏",
+    "胡桃实木边框，自带可充电电池。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是适合需要移动摆设的空间，续航是区别基础款的关键信息。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。渠道标题称智能云相册，公开资料未列 App 与续航。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸高清触摸显示屏 渠道标题称智能云相册，公开资料未列 App 与续航。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸高清触摸显示屏 内容路径为渠道标题称智能云相册，公开资料未列 App 与续航。",
+    "aesthetics": "外观与摆放。胡桃实木边框，自带可充电电池。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。适合需要移动摆设的空间，续航是区别基础款的关键信息。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 适合需要移动摆设的空间，续航是区别基础款的关键信息。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸高清触摸显示屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "渠道标题称智能云相册，公开资料未列 App 与续航。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "胡桃实木边框，自带可充电电池。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "京东自营相框公开商品目录",
+      "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "note": "核对商品名称、屏幕、木纹或颜色和主要用途。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "京东商品链接",
+      "url": "https://item.jd.com/100274649917.html",
+      "note": "按独立零售 SKU 定位。页面可能要求登录。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "kogan-frameo-10-1-slim-32gb",
+  "brand": "Kogan",
+  "name": "Frameo 10.1 英寸 Slim Bezel（32 GB）",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10.1 英寸 1280×800 触屏",
+    "design": "黑色窄边，带桌面支架，支持壁挂",
+    "sharing": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。",
+    "priceAmount": 79.99,
+    "currency": "AUD"
+  },
+  "tagline": "同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。",
+  "officialUrl": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+  "status": "on_sale",
+  "statusEvidence": "Kogan 澳洲自营页面显示可加入购物车。",
+  "regions": [
+    "澳大利亚"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "AUD 79.99",
+    "note": "Kogan 澳洲页面核对的非会员价，促销会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。"
+  },
+  "highlights": [
+    "联网相框",
+    "10.1 英寸 1280×800 触屏",
+    "黑色窄边，带桌面支架，支持壁挂"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1280×800 触屏 Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1280×800 触屏 内容路径为Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+    "aesthetics": "外观与摆放。黑色窄边，带桌面支架，支持壁挂 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Kogan 澳洲自营页面显示可加入购物车。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1280×800 触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 经 Wi-Fi 接收照片和视频。32 GB。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色窄边，带桌面支架，支持壁挂",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kogan 澳洲 10.1 英寸 Slim Bezel（32 GB）",
+      "url": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+      "note": "核对澳洲自营规格、售价及状态。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

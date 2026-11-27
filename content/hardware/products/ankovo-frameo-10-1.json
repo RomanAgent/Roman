@@ -1,0 +1,89 @@
+{
+  "id": "ankovo-frameo-10-1",
+  "brand": "ANKOVO",
+  "name": "Frameo WiFi Digital Picture Frame 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "Noon Z403DC960F8E5FD",
+    "screen": "10.1 英寸 1280×800 IPS 触屏",
+    "design": "支持自动旋转与壁挂",
+    "sharing": "Frameo 远程照片与视频，32 GB",
+    "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
+    "insight": "在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。"
+  },
+  "tagline": "在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。",
+  "officialUrl": "https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/",
+  "status": "needs_check",
+  "statusEvidence": "Noon 沙特可见商品信息，现货和结账价格待核。",
+  "regions": [
+    "沙特阿拉伯"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 远程照片与视频，32 GB"
+  },
+  "highlights": [
+    "联网相框",
+    "Noon Z403DC960F8E5FD",
+    "10.1 英寸 1280×800 IPS 触屏",
+    "支持自动旋转与壁挂"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 远程照片与视频，32 GB",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1280×800 IPS 触屏 Frameo 远程照片与视频，32 GB",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1280×800 IPS 触屏 内容路径为Frameo 远程照片与视频，32 GB",
+    "aesthetics": "外观与摆放。支持自动旋转与壁挂 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Noon 沙特可见商品信息，现货和结账价格待核。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1280×800 IPS 触屏",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 远程照片与视频，32 GB",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "支持自动旋转与壁挂",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ANKOVO Frameo WiFi Digital Picture Frame 10.1″",
+      "url": "https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/",
+      "note": "核对当地挂牌、型号及已公开的规格。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

@@ -10,7 +10,7 @@ const count=status=>products.filter(p=>p.status===status).length;
 const available=count('on_sale')+count('preorder');
 const categories=new Set(products.map(p=>p.category)).size;
 let text=await read('README.md');
-text=text.replace(/全球C端市场目录：\d+款可订购产品、\d+类、完整八维详析与供应链关联/,`全球C端市场目录：${available}款可订购产品、${categories}类、完整八维详析与供应链关联`);
+text=text.replace(/全球C端市场目录：\d+款可订购产品、\d+类、逐款八维分析与资料来源/,`全球C端市场目录：${available}款可订购产品、${categories}类、逐款八维分析与资料来源`);
 text=text.replace(/\[\d+张图像与生成记录\]/,`[${hardware.mediaCoverage.totalImages}张图像与生成记录]`);
 const start=text.indexOf('本轮收录 **'),end=text.indexOf('\n\n覆盖个人',start);
 assert(start>=0&&end>start,'README 研究摘要位置已改变，请更新摘要模板');

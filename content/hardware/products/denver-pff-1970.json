@@ -1,0 +1,91 @@
+{
+  "id": "denver-pff-1970",
+  "brand": "Denver",
+  "name": "PFF-1970",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "model": "PFF-1970",
+    "screen": "19 英寸 1280×960 IPS 触屏，4:3",
+    "design": "大幅边框，有壁挂孔",
+    "sharing": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+    "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
+    "insight": "4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。"
+  },
+  "tagline": "4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。",
+  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/19/denver-pff-1970-id4812",
+  "status": "needs_check",
+  "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
+  "regions": [
+    "欧洲",
+    "丹麦"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。"
+  },
+  "highlights": [
+    "联网相框",
+    "PFF-1970",
+    "19 英寸 1280×960 IPS 触屏，4:3",
+    "大幅边框，有壁挂孔"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。19 英寸 1280×960 IPS 触屏，4:3 Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为19 英寸 1280×960 IPS 触屏，4:3 内容路径为Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+    "aesthetics": "外观与摆放。大幅边框，有壁挂孔 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Denver 官网列有该型号及规格，具体零售渠道库存待核。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 4:3 更接近许多手机默认照片比例，优势在合适取景，近看像素密度低于 15.6 英寸 FHD 款。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "19 英寸 1280×960 IPS 触屏，4:3",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Frameo 经 Wi-Fi 远程发送照片和视频。32 GB、USB-C。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "大幅边框，有壁挂孔",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Denver PFF-1970 官网",
+      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/19/denver-pff-1970-id4812",
+      "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+      "kind": "product-source",
+      "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14545%2FDENVER+PFF-1970+%281%29.jpg&width=1280",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

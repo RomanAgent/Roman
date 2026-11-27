@@ -1,0 +1,107 @@
+{
+  "id": "familink-4g-7",
+  "brand": "Familink",
+  "name": "4G Photo Frame 7″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "7 英寸 1024 × 600 显示。",
+    "design": "小尺寸桌摆框，机身约 20 × 15 × 5 厘米。",
+    "sharing": "支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+    "subscription": "欧洲版 Wi-Fi 免费，4G 试用后需购买蜂窝服务。",
+    "insight": "更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。",
+    "priceAmount": 169.9,
+    "currency": "EUR"
+  },
+  "tagline": "更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。",
+  "officialUrl": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+  "status": "needs_check",
+  "statusEvidence": "欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。",
+  "regions": [
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "EUR 169.9",
+    "note": "2026-11-27 Familink 欧洲官方渠道页所列含税参考价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。"
+  },
+  "highlights": [
+    "联网相框",
+    "7 英寸 1024 × 600 显示。",
+    "小尺寸桌摆框，机身约 20 × 15 × 5 厘米。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。7 英寸 1024 × 600 显示。 支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为7 英寸 1024 × 600 显示。 内容路径为支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+    "aesthetics": "外观与摆放。小尺寸桌摆框，机身约 20 × 15 × 5 厘米。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "7 英寸 1024 × 600 显示。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "支持 Wi-Fi 与已配置 SIM，App、网页、邮箱或受品牌支持的通讯应用传图。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "小尺寸桌摆框，机身约 20 × 15 × 5 厘米。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Familink 欧洲官方商城",
+      "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+      "note": "欧洲价格、款式和 SIM 服务。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Familink 欧洲官方销售渠道",
+      "url": "https://www.familinkframe.com/en/where-to-buy/",
+      "note": "官方曾列欧洲 7 英寸含税硬件价格。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Familink 7 英寸欧洲官方规格",
+      "url": "https://help.familinkframe.com/hc/en-us/articles/360013096420-What-is-the-size-of-the-Familink-frame",
+      "note": "两尺寸相框及分辨率。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

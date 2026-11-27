@@ -1,0 +1,90 @@
+{
+  "id": "inkposter-tela-40-5",
+  "brand": "InkPoster",
+  "name": "Tela 40.5″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO",
+    "design": "A1 大幅铝框，内置电池",
+    "sharing": "InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。",
+    "priceAmount": 4200,
+    "currency": "USD"
+  },
+  "tagline": "在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。",
+  "officialUrl": "https://inkposter.com/products/inkposter-tela-40-5",
+  "status": "on_sale",
+  "statusEvidence": "美国品牌商店商品页已显示可加入购物车。",
+  "regions": [
+    "美国",
+    "欧洲"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 4,200",
+    "note": "所列品牌商品页该地区价格，促销及库存会变动。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "InkPoster App，Wi-Fi／蓝牙，USB-C 充电"
+  },
+  "highlights": [
+    "电子纸相框",
+    "40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO",
+    "A1 大幅铝框，内置电池"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO 内容路径为InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+    "aesthetics": "外观与摆放。A1 大幅铝框，内置电池 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国品牌商店商品页已显示可加入购物车。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "40.5 英寸 3060×4320 彩色 E Ink Spectra 6，Sharp IGZO",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "InkPoster App，Wi-Fi／蓝牙，USB-C 充电",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "A1 大幅铝框，内置电池",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "InkPoster Tela 40.5″ 官方商品页",
+      "url": "https://inkposter.com/products/inkposter-tela-40-5",
+      "note": "核对尺寸、外观、内容传输及市场状态。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

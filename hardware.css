@@ -25,3 +25,17 @@ main:focus{outline:none}
 @media(min-width:761px){.hw-toy-kind>.hw-select{display:none}.hw-toy-kind{margin-top:-6px;margin-bottom:20px}}
 
 .hw-toy-scope{margin-top:8px}.hw-toy-scope summary{font-size:12px;cursor:pointer;line-height:24px;min-height:44px;padding:10px 0}.hw-toy-scope[open]>p{padding-top:10px}
+
+/* Smart photo frames */
+.hw-tabs{flex-wrap:wrap;column-gap:clamp(12px,2.4vw,30px);row-gap:0}
+.hw-frame-page .hw-research-note a{display:inline-flex;align-items:center;min-height:32px;margin-left:0}
+.hw-frame-page .hw-select select,.hw-frame-page .hw-category{min-height:44px}
+.hw-no-thumbnail{grid-template-columns:minmax(0,1fr)}
+.hw-frame-specs{padding:20px 0 25px;border-top:1px solid var(--hw-border)}
+.hw-frame-specs h2{font-size:19px;font-weight:500;margin:0 0 12px}
+.hw-frame-specs dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:15px 24px;margin:0}
+.hw-frame-specs dt{font-size:11px;color:var(--hw-sub)}
+.hw-frame-specs dd{margin:5px 0 0;font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.hw-frame-photo{margin:0 0 24px;max-width:420px;background:var(--hw-bg)}
+.hw-frame-photo img{display:block;width:100%;max-height:320px;object-fit:contain}
+.hw-frame-photo figcaption{padding:10px 12px;font-size:11px;text-decoration:underline}

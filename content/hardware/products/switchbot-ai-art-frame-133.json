@@ -1,0 +1,101 @@
+{
+  "id": "switchbot-ai-art-frame-133",
+  "brand": "SwitchBot",
+  "name": "AI Art Frame 13.3 英寸",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "model": "810150547412JP",
+    "screen": "13.3 英寸 E Ink Spectra 6，1600×1200",
+    "design": "带支架和挂装配件，可随房间布置悬挂或摆放。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "大于常见桌面相框，能够兼顾书桌与墙面。",
+    "priceAmount": 59800,
+    "currency": "JPY"
+  },
+  "tagline": "大于常见桌面相框，能够兼顾书桌与墙面。",
+  "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+  "status": "on_sale",
+  "statusEvidence": "日本品牌站单台规格显示可购买。",
+  "regions": [
+    "日本"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "JPY 59,800",
+    "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+  },
+  "ai": {
+    "type": "generative",
+    "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+    "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "810150547412JP",
+    "13.3 英寸 E Ink Spectra 6，1600×1200",
+    "带支架和挂装配件，可随房间布置悬挂或摆放。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是大于常见桌面相框，能够兼顾书桌与墙面。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。13.3 英寸 E Ink Spectra 6，1600×1200 SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为13.3 英寸 E Ink Spectra 6，1600×1200 内容路径为SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "aesthetics": "外观与摆放。带支架和挂装配件，可随房间布置悬挂或摆放。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，日本品牌站单台规格显示可购买。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。大于常见桌面相框，能够兼顾书桌与墙面。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 大于常见桌面相框，能够兼顾书桌与墙面。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "13.3 英寸 E Ink Spectra 6，1600×1200",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "带支架和挂装配件，可随房间布置悬挂或摆放。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SwitchBot 日本官方商城",
+      "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+      "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+      "kind": "product-source",
+      "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_13.3in_1.5x.webp?v=1772005252",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "SwitchBot AI Studio 官方说明",
+      "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+      "note": "核对生成、编辑与订阅条件。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

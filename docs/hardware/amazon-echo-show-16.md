@@ -1,6 +1,6 @@
-# Amazon Echo Show 16
+# Amazon Echo Show 16（2026）
 
-**Amazon** · 家庭助手 · 核查 2026-11-04
+**Amazon** · 家庭助手 · 核查 2026-11-27
 
 以生成式交互卡片组织家庭日程和控制
 
@@ -34,15 +34,29 @@ Amazon Echo Show 16 官方外观、结构或使用参考 · 来源：[Amazon · 
 
 ## 销售与购买
 
-- 状态：预售 / 接受延期订单。官方商品链接已实际打开，2026年10月28日发布页明确接受预订、计划年内发货；按预售，不把标准屏和Nanomatte表面版本拆成两款。
+- 状态：预售 / 接受延期订单。美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。
 
-- 地区：美国Amazon预订
+- 地区：美国
 
-- 价格：标准屏US$499.99；预售活动减US$100。核查时官方地区参考价，保留原币种；订阅、税运、附件及优惠以结账为准，预订定金不等于整机价格。
+- 价格：USD 499.99。标准屏美国标价。Nanomatte 屏官方标价 USD 569.99。历史首发优惠以结算为准。
 
 - 中国大陆：本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。
 
-- [官方产品 / 商店](<https://www.amazon.com/dp/B0G37245M5>)
+- [产品资料 / 购买渠道](<https://www.amazon.com/dp/B0G37245M5>)
+
+## 相框规格
+
+- 形态：带相框模式的智能屏
+
+- 型号：B0G37245M5（标准屏）
+
+- 屏幕：16 英寸高清触屏，有标准和 Nanomatte 防眩屏选项。
+
+- 外观与摆放：可挂墙，另可购支架。标准屏与 Nanomatte 保留在同一系列。
+
+- 导入与分享：Screen Styles 提供全屏相框，照片通过 Amazon Photos 进入，也可以切换日历和家庭控制。
+
+- 服务和订阅：照片、Alexa+、Fire TV 内容依各服务与地区条款。
 
 ## AI 的实际作用
 
@@ -256,8 +270,8 @@ Echo Show 16的需求可从多人共享的家庭日程、信息查看和语音�
 
 ## 来源
 
-1. [Amazon Echo Show 16 官方购买页](<https://www.amazon.com/dp/B0G37245M5>) — 实际打开核查当前购买或预订入口，未实际下单；价格与交付按具体地区。
+1. [Amazon 美国商品页](<https://www.amazon.com/dp/B0G37245M5>) — 标准屏零售入口。
 
-2. [Amazon Echo Show 16 官方预售及技术](<https://www.aboutamazon.com/news/devices/echo-show-16-smart-display>) — 实际打开的官方技术与使用资料，宣传效果并非本轮独立实测。
+2. [Amazon Echo Show 16 发布说明](<https://www.aboutamazon.com/news/devices/echo-show-16-smart-display>) — 核对预购、两类屏幕售价及全屏相框模式。
 
-[返回目录](../hardware-market.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/amazon-echo-show-16)
+[返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/amazon-echo-show-16)

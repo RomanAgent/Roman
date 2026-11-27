@@ -1,0 +1,109 @@
+{
+  "id": "layer-canvas",
+  "brand": "Layer",
+  "name": "Layer Canvas",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "model": "Canvas",
+    "screen": "59 英寸级 1:1 方形显示，实时渲染生成艺术。",
+    "design": "方形壁挂，带壁板，有单独供电走线要求。",
+    "sharing": "应用驱动展陈，可添加自有作品及选择策展内容。",
+    "subscription": "Layer Curation 官方列 USD 99/月，含策展库和智能排序。",
+    "insight": "主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。",
+    "priceAmount": 6999,
+    "currency": "USD"
+  },
+  "tagline": "主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。",
+  "officialUrl": "https://layer.com/faq",
+  "status": "reservation",
+  "statusEvidence": "美国品牌官网接受可退 USD 99 预约，官网预计 2027 年中交付。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 6,999",
+    "note": "美国官方公布的整机税前价格，USD 99 仅预约款。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "应用驱动展陈，可添加自有作品及选择策展内容。"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "Canvas",
+    "59 英寸级 1:1 方形显示，实时渲染生成艺术。",
+    "方形壁挂，带壁板，有单独供电走线要求。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。应用驱动展陈，可添加自有作品及选择策展内容。",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。59 英寸级 1:1 方形显示，实时渲染生成艺术。 应用驱动展陈，可添加自有作品及选择策展内容。",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为59 英寸级 1:1 方形显示，实时渲染生成艺术。 内容路径为应用驱动展陈，可添加自有作品及选择策展内容。",
+    "aesthetics": "外观与摆放。方形壁挂，带壁板，有单独供电走线要求。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国品牌官网接受可退 USD 99 预约，官网预计 2027 年中交付。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "59 英寸级 1:1 方形显示，实时渲染生成艺术。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "应用驱动展陈，可添加自有作品及选择策展内容。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "方形壁挂，带壁板，有单独供电走线要求。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Layer 美国官网 FAQ",
+      "url": "https://layer.com/faq",
+      "note": "整机价、可退预约款、预计交付及自有内容。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Layer Canvas 官方页",
+      "url": "https://layer.com/canvas",
+      "note": "显示与挂墙设计。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "Layer Curation 官方说明",
+      "url": "https://layer.com/curation",
+      "note": "核对策展服务费用。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "reservation",
+  "images": [],
+  "mediaNotes": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "picpak-e-ink-photo-frame",
+  "brand": "PicPak",
+  "name": "PicPak 迷你电子纸相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "四色彩色电子纸静态显示",
+    "design": "拍立得风格薄片，带磁吸背部与支架，可贴冰箱或摆桌。",
+    "sharing": "手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。",
+    "priceAmount": 568,
+    "currency": "HKD"
+  },
+  "tagline": "内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。",
+  "officialUrl": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+  "status": "on_sale",
+  "statusEvidence": "香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。",
+  "regions": [
+    "中国香港",
+    "跨境官网"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "HKD 568",
+    "note": "香港 Ideal Digital 行货标价"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "四色彩色电子纸静态显示",
+    "拍立得风格薄片，带磁吸背部与支架，可贴冰箱或摆桌。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。四色彩色电子纸静态显示 手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为四色彩色电子纸静态显示 内容路径为手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+    "aesthetics": "外观与摆放。拍立得风格薄片，带磁吸背部与支架，可贴冰箱或摆桌。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "四色彩色电子纸静态显示",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "手机通过蓝牙或 Wi-Fi 更新照片，存储 500 多张，可按键切换或自动轮播。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "拍立得风格薄片，带磁吸背部与支架，可贴冰箱或摆桌。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PicPak 官方产品资料",
+      "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+      "note": "官方外观、屏幕颜色和使用方式。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Ideal Digital 香港商品页",
+      "url": "https://idealdigitalhk.com/products/picpak-%E8%BF%B7%E4%BD%A0-e-ink-%E6%95%B8%E7%A2%BC%E7%9B%B8%E6%9E%B6-%E9%9B%BB%E5%AD%90%E7%9B%B8%E8%96%84-%E9%A6%99%E6%B8%AF%E8%A1%8C%E8%B2%A8",
+      "note": "香港行货报价与门店库存提示。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

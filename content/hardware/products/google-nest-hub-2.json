@@ -1,0 +1,100 @@
+{
+  "id": "google-nest-hub-2",
+  "brand": "Google",
+  "name": "Google Nest Hub（第 2 代）",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "smart-display",
+    "model": "Nest Hub (2nd gen)",
+    "screen": "7 英寸 LCD 触摸屏。",
+    "design": "桌摆式，屏幕立在织物音箱底座上，无摄像头。",
+    "sharing": "用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+    "subscription": "照片功能需要适用的 Google 账号与照片服务，其他家庭会员权益另计。",
+    "insight": "适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。",
+    "priceAmount": 99.99,
+    "currency": "USD"
+  },
+  "tagline": "适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。",
+  "officialUrl": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+  "status": "on_sale",
+  "statusEvidence": "Google Store 美国型号页面显示价格和 Buy。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 99.99",
+    "note": "Google Store 美国公开标价。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "用 Google Home 设定 Google Photos 相册，可在空闲时显示。"
+  },
+  "highlights": [
+    "带相框模式的智能屏",
+    "Nest Hub (2nd gen)",
+    "7 英寸 LCD 触摸屏。",
+    "桌摆式，屏幕立在织物音箱底座上，无摄像头。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是为已经需要家庭中控、音箱或日历的用户复用一块屏幕。本型号的取舍是适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。",
+    "userProfile": "潜在用户包括使用家庭语音助手或共享日历，也会浏览家庭相册的用户。实际适配度取决于以下内容入口及维护方式。用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+    "competition": "可与专用联网相框、闲置平板、其他同生态家庭助手比较。主要差异可从显示规格与内容入口观察。7 英寸 LCD 触摸屏。 用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+    "supplyChain": "按功能推断涉及显示、音频与网络模组；摄像头和隐私开关按型号确定。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为7 英寸 LCD 触摸屏。 内容路径为用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+    "aesthetics": "外观与摆放。桌摆式，屏幕立在织物音箱底座上，无摄像头。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，Google Store 美国型号页面显示价格和 Buy。 使用上可优先核验以下事项。检查照片模式持续时间、通知和广告插入、账号授权以及地区服务范围。",
+    "opportunity": "差异化判断。适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。 可用以下方式验证。连续观察一周空闲屏幕，记录照片展示占比和非照片内容出现频率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照专用联网相框、闲置平板、其他同生态家庭助手。 适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "7 英寸 LCD 触摸屏。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "用 Google Home 设定 Google Photos 相册，可在空闲时显示。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "桌摆式，屏幕立在织物音箱底座上，无摄像头。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Store Nest Hub 2",
+      "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+      "note": "美国页面购买入口和参考价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "Google Store 智能屏对比",
+      "url": "https://store.google.com/us/magazine/compare_nest_hub?hl=en-US",
+      "note": "核对显示规格、相册与摄像头差异。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

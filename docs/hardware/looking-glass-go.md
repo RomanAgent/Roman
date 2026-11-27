@@ -1,6 +1,6 @@
-# Looking Glass Go（白色版）
+# Looking Glass Go
 
-**Looking Glass Factory** · 空间显示与交互 · 核查 2026-11-04
+**Looking Glass** · 空间显示与交互 · 核查 2026-11-27
 
 将AI推断的照片深度呈现在桌面多视图光场中的小屏
 
@@ -34,15 +34,29 @@ Looking Glass Go 官方深度观看效果示意（非物体悬浮实拍） · �
 
 ## 销售与购买
 
-- 状态：在售。核查日官方白色变体US$199且公开商品数据available=true；商店及帮助页说明新订单通常2–3工作日发出。透明外壳同硬件不另计，已停售Portrait不混入。
+- 状态：在售。美国品牌商店导航将 Go 列为可购买机型，商品提供加购，FAQ 说明订单发货时间。配件和不同外壳库存按变体。
 
-- 地区：美国、加拿大、欧洲、日本等商店支持地区
+- 地区：美国
 
-- 价格：官方白色版US$199（参考US$299）。不含内置电池；外置电池为另购配件，核查时相关附件有缺货提示。不同外壳、税运费与桌面电脑不包含在同一价格中。
+- 价格：USD 199。美国直售页面白色基础价，透明外壳加价 USD 49。外接电池另购。
 
 - 中国大陆：官网地区列表含香港、澳门及台湾，未确认中国大陆直送或官方本地售后。照片上传、账号和App获取条件须独立核对；Android官方文档目前提供APK替代暂缺的Play上架。
 
-- [官方产品 / 商店](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>)
+- [产品资料 / 购买渠道](<https://checkout.lookingglassfactory.com/products/looking-glass-go>)
+
+## 相框规格
+
+- 形态：裸眼立体相框
+
+- 型号：Go
+
+- 屏幕：6 英寸光场显示，1440 × 2560，最多 100 视点，标称观看锥 58°。
+
+- 外观与摆放：白色或透明机身，竖屏，桌摆，USB-C 供电。可另配电池和相框结构。
+
+- 导入与分享：Looking Glass App 可转换普通照片并管理歌单式播放列表。设备内存可离线显示，Wi-Fi 可用于分享。
+
+- 服务和订阅：使用云端 Blocks 时需要账户，本地已同步内容可离线观看。
 
 ## AI 的实际作用
 
@@ -256,12 +270,14 @@ Looking Glass Go的官方流程允许用户上传照片，由AI生成深度并�
 
 ## 来源
 
-1. [Looking Glass Go官方白色商品页](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) — 实际打开并读取公开商品数据；白色199美元有货、无内置电池与照片用途。
+1. [Looking Glass Go 美国店](<https://checkout.lookingglassfactory.com/products/looking-glass-go>) — 商品选配、二维转三维、付款入口、价格与规格。
 
-2. [Looking Glass官方发货说明](<https://looking-glass.helpscoutdocs.com/article/236-when-do-looking-glass-displays-ship>) — 实际打开；Go通常2–3个工作日发货，Portrait已停售。
+2. [Looking Glass Go官方白色商品页](<https://checkout.lookingglassfactory.com/products/looking-glass-go?variant=40821839822937>) — 实际打开并读取公开商品数据；白色199美元有货、无内置电池与照片用途。
 
-3. [Looking Glass Go官方入门流程](<https://lfdocs.lookingglassfactory.com/getting-started/looking-glass-go/get-started-with-looking-glass-go>) — 实际打开；上传后AI深度、编辑焦点、独立和桌面模式、2.4GHz网络与Android APK临时方案。
+3. [Looking Glass官方发货说明](<https://looking-glass.helpscoutdocs.com/article/236-when-do-looking-glass-displays-ship>) — 实际打开；Go通常2–3个工作日发货，Portrait已停售。
 
-4. [Looking Glass官方软件能力](<https://lookingglassfactory.com/software>) — 实际打开；无需眼追踪、多视图内容、Go陈列和不同创作工具分工。
+4. [Looking Glass Go官方入门流程](<https://lfdocs.lookingglassfactory.com/getting-started/looking-glass-go/get-started-with-looking-glass-go>) — 实际打开；上传后AI深度、编辑焦点、独立和桌面模式、2.4GHz网络与Android APK临时方案。
 
-[返回目录](../hardware-market.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/looking-glass-go)
+5. [Looking Glass官方软件能力](<https://lookingglassfactory.com/software>) — 实际打开；无需眼追踪、多视图内容、Go陈列和不同创作工具分工。
+
+[返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/looking-glass-go)

@@ -1,0 +1,110 @@
+{
+  "id": "switchbot-ai-art-frame-2-315",
+  "brand": "SwitchBot",
+  "name": "AI Art Frame 2 31.5 英寸",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "model": "810224631313JP",
+    "screen": "31.5 英寸 E Ink Spectra 6，1440×2560",
+    "design": "宽约 76.1 厘米的大尺寸树脂外框，附固定用膨胀螺栓。",
+    "sharing": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "subscription": "AI Studio 日本定价每月 590 日元，品牌站列首次订阅 30 天试用。",
+    "insight": "适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。",
+    "priceAmount": 269800,
+    "currency": "JPY"
+  },
+  "tagline": "适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。",
+  "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+  "status": "preorder",
+  "statusEvidence": "日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。",
+  "regions": [
+    "日本"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "JPY 269,800",
+    "note": "SwitchBot 日本官网含税原价，活动折扣以购物车为准"
+  },
+  "ai": {
+    "type": "generative",
+    "description": "AI Studio 可根据文字或上传的图片生成、编辑并显示作品。",
+    "dependency": "AI Studio 需在 SwitchBot App 订阅。普通照片上传可使用基础功能。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "810224631313JP",
+    "31.5 英寸 E Ink Spectra 6，1440×2560",
+    "宽约 76.1 厘米的大尺寸树脂外框，附固定用膨胀螺栓。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。31.5 英寸 E Ink Spectra 6，1440×2560 SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为31.5 英寸 E Ink Spectra 6，1440×2560 内容路径为SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+    "aesthetics": "外观与摆放。宽约 76.1 厘米的大尺寸树脂外框，附固定用膨胀螺栓。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "31.5 英寸 E Ink Spectra 6，1440×2560",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "SwitchBot App 通过无线连接上传照片、选择艺术图并安排更新。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "宽约 76.1 厘米的大尺寸树脂外框，附固定用膨胀螺栓。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SwitchBot 日本官方商城",
+      "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+      "note": "对应尺寸的 SKU、日元原价、外观与购买入口。",
+      "kind": "product-source",
+      "imageUrl": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_31.5_1x_3e36532f-9b23-4b6f-bc16-b0cad2892729.png?v=1793946560",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
+      "title": "SoftBank Selection 日本零售商",
+      "url": "https://shop.softbankselection.jp/item/0810224631238.html",
+      "note": "13.3 英寸商品页列 2026 年 11 月 27 日日本发售。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    },
+    {
+      "title": "SwitchBot AI Studio 官方说明",
+      "url": "https://support.switch-bot.com/hc/en-us/articles/36306692112279-What-Is-the-AI-Studio-of-SwitchBot-AI-Art-Frame",
+      "note": "核对生成、编辑与订阅条件。",
+      "kind": "product-source",
+      "supports": [
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "preorder",
+  "images": [],
+  "mediaNotes": []
+}

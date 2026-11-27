@@ -1,0 +1,87 @@
+{
+  "id": "qiyi-art-frame-285",
+  "brand": "栖忆",
+  "name": "28.5 英寸全彩墨水屏艺术相框",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "e-paper",
+    "screen": "28.5 英寸彩色电子纸",
+    "design": "大画幅壁挂画框，京东列白框与艺术家套图。",
+    "sharing": "商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
+    "insight": "大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。"
+  },
+  "tagline": "大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。",
+  "officialUrl": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+  "status": "needs_check",
+  "statusEvidence": "京东公开目录有同尺寸、不同签约画作套装。品牌规格、库存与成交价未核实。",
+  "regions": [
+    "中国大陆"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "有中国大陆型号线索，付款和交付情况待复核。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。"
+  },
+  "highlights": [
+    "电子纸相框",
+    "28.5 英寸彩色电子纸",
+    "大画幅壁挂画框，京东列白框与艺术家套图。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是以较低更新频率展示照片或艺术，减少常亮屏幕和布线对室内的影响。本型号的取舍是大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。",
+    "userProfile": "潜在用户包括看重纸感、固定构图或挂墙效果，并愿意慢速换图的家庭。实际适配度取决于以下内容入口及维护方式。商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "competition": "可与高质量打印、其他彩色电子纸设备和哑光 LCD比较。主要差异可从显示规格与内容入口观察。28.5 英寸彩色电子纸 商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "supplyChain": "按功能推断涉及电子纸模组、对应驱动与色彩映射；供电、充电和外框需按具体尺寸评估。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为28.5 英寸彩色电子纸 内容路径为商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+    "aesthetics": "外观与摆放。大画幅壁挂画框，京东列白框与艺术家套图。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，京东公开目录有同尺寸、不同签约画作套装。品牌规格、库存与成交价未核实。 使用上可优先核验以下事项。现场比较自然光与夜间可读性、肤色、换图耗时和供电条件。",
+    "opportunity": "差异化判断。大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。 可用以下方式验证。用人像、暗部和高饱和照片，在实际摆放位置与纸质照片并排测试。"
+  },
+  "niche": {
+    "level": "emerging",
+    "reason": "可对照高质量打印、其他彩色电子纸设备和哑光 LCD。 大幅静态画与画作包是差异点，同一硬件的不同作品包合并为一条。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "28.5 英寸彩色电子纸",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "商品标题称可按需换画，所需 Wi-Fi、App 或本地输入由对应销售页确认。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "大画幅壁挂画框，京东列白框与艺术家套图。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "京东栖忆画屏公开商品目录",
+      "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+      "note": "对应尺寸和艺术主题的可核商品线索。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

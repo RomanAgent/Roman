@@ -1,0 +1,87 @@
+{
+  "id": "netgear-meural-mc321",
+  "brand": "NETGEAR",
+  "name": "Meural Canvas II MC321",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "art-display",
+    "screen": "21.5 英寸 1920×1080 防眩光 AHVA LCD",
+    "design": "黑色相框版本，面向室内图片和艺术陈设",
+    "sharing": "Meural App 管理私人照片或艺术作品，支持存储卡输入",
+    "subscription": "Meural 艺术库会员可选。",
+    "insight": "适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。"
+  },
+  "tagline": "适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。",
+  "officialUrl": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+  "status": "needs_check",
+  "statusEvidence": "NETGEAR 美国官网仍列规格和型号，库存未核实。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "暂无可核价格",
+    "note": "所列来源未提供本轮可核实的整机价格。"
+  },
+  "ai": {
+    "type": "undisclosed",
+    "description": "所列资料中的 AI 能力待核实。",
+    "dependency": "Meural App 管理私人照片或艺术作品，支持存储卡输入"
+  },
+  "highlights": [
+    "画框电视与艺术屏",
+    "21.5 英寸 1920×1080 防眩光 AHVA LCD",
+    "黑色相框版本，面向室内图片和艺术陈设"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是将大幅艺术或照片常态化展示，并融入墙面布置。本型号的取舍是适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。",
+    "userProfile": "潜在用户包括愿意为装饰、视觉尺寸或电视与相框合用付费的用户。实际适配度取决于以下内容入口及维护方式。Meural App 管理私人照片或艺术作品，支持存储卡输入",
+    "competition": "可与画框电视、独立艺术屏、投影及大型实体装裱比较。主要差异可从显示规格与内容入口观察。21.5 英寸 1920×1080 防眩光 AHVA LCD Meural App 管理私人照片或艺术作品，支持存储卡输入",
+    "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为21.5 英寸 1920×1080 防眩光 AHVA LCD 内容路径为Meural App 管理私人照片或艺术作品，支持存储卡输入",
+    "aesthetics": "外观与摆放。黑色相框版本，面向室内图片和艺术陈设 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，NETGEAR 美国官网仍列规格和型号，库存未核实。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "opportunity": "差异化判断。适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
+  },
+  "niche": {
+    "level": "specialist",
+    "reason": "可对照画框电视、独立艺术屏、投影及大型实体装裱。 适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "21.5 英寸 1920×1080 防眩光 AHVA LCD",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Meural App 管理私人照片或艺术作品，支持存储卡输入",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "黑色相框版本，面向室内图片和艺术陈设",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NETGEAR Meural Canvas II MC321 官方商品页",
+      "url": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+      "note": "核对尺寸、外观、内容传输及市场状态。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}

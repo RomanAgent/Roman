@@ -1,0 +1,89 @@
+{
+  "id": "homture-magic-frame-101",
+  "brand": "Homture",
+  "name": "Magic Frame 10.1″",
+  "category": "smart-frames",
+  "frame": {
+    "kind": "wifi",
+    "screen": "10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。",
+    "design": "塑料加铝合金机身，约 12.5 毫米基本厚度，横竖显示。",
+    "sharing": "Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+    "subscription": "品牌公布基础相框和云存储无需订阅；AI 生成消费点数，随设备附赠 2,000 点。",
+    "insight": "相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。",
+    "priceAmount": 139.99,
+    "currency": "USD"
+  },
+  "tagline": "相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。",
+  "officialUrl": "https://store.homture.com/products/homture-magic-frame",
+  "status": "on_sale",
+  "statusEvidence": "美国商品页显示购买入口，实际库存以结账时为准。",
+  "regions": [
+    "美国"
+  ],
+  "china": {
+    "availability": "unclear",
+    "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
+  },
+  "price": {
+    "text": "USD 139.99",
+    "note": "2026-11-27 Homture 美国店活动价，页面对照价 179 美元。"
+  },
+  "ai": {
+    "type": "generative",
+    "description": "AI Magic 可以修复旧照片，并把静态照片转成动态短片。",
+    "dependency": "通过 Homture App 使用，生成消耗点数，基础相框和云存储见品牌服务规则。"
+  },
+  "highlights": [
+    "联网相框",
+    "10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。",
+    "塑料加铝合金机身，约 12.5 毫米基本厚度，横竖显示。"
+  ],
+  "analysis": {
+    "demand": "需求假设。主要任务是让异地家庭持续共享近况，降低收件人操作频率。本型号的取舍是相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。",
+    "userProfile": "潜在用户包括送礼人和负责传照片的家人，以及主要看照片的收件人。实际适配度取决于以下内容入口及维护方式。Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+    "competition": "可与同价位联网相框、家庭共享相册和闲置平板比较。主要差异可从显示规格与内容入口观察。10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。 Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+    "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
+    "technology": "显示规格为10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。 内容路径为Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+    "aesthetics": "外观与摆放。塑料加铝合金机身，约 12.5 毫米基本厚度，横竖显示。 展示效果可沿所列屏幕规格对照实际观看位置。",
+    "risks": "本型号销售证据显示，美国商品页显示购买入口，实际库存以结账时为准。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "opportunity": "差异化判断。相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
+  },
+  "niche": {
+    "level": "crowded",
+    "reason": "可对照同价位联网相框、家庭共享相册和闲置平板。 相比 Classic 有更清晰的面板和双倍本地存储，保留触碰或接近时触发的动态效果。"
+  },
+  "architecture": [
+    {
+      "name": "显示",
+      "detail": "10.1 英寸 1920 × 1200 防眩光触屏，64GB 本地存储。",
+      "evidence": "source"
+    },
+    {
+      "name": "内容入口",
+      "detail": "Homture App 远程上传照片与视频，可邀请家庭成员并管理 AI 作品。 支持双频 Wi-Fi。",
+      "evidence": "source"
+    },
+    {
+      "name": "机身及摆放",
+      "detail": "塑料加铝合金机身，约 12.5 毫米基本厚度，横竖显示。",
+      "evidence": "source"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Homture Magic Frame 美国官方商品页",
+      "url": "https://store.homture.com/products/homture-magic-frame",
+      "note": "屏幕尺寸、材质、存储、感应交互及美国下单价。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-27",
+  "audience": "consumer",
+  "saleMode": "retail",
+  "images": [],
+  "mediaNotes": []
+}
