@@ -13,6 +13,33 @@
     "priceAmount": 17990,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "XElectron 21.5″ Large Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "XElectron 官方商店",
+        "url": "https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "market": "印度",
+        "status": "needs_check",
+        "note": "印度官网列有商品和规格，目录标为缺货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.xelectron.com/api/media/products/2026-09-28/b93ccb0d-2690-4f4f-a66a-d2e165ac01c8-71dvyh4uyol._sl1500_.jpg",
+      "sourceUrl": "https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+      "credit": "XElectron",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "从桌面向客厅大幅摆设扩展，适合和 15.6 英寸版本对比观看距离。",
   "officialUrl": "https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
   "status": "needs_check",

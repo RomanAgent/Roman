@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://media.us.lg.com/transform/c3e47320-e193-4730-898d-9ec07e222ceb/lg-gallery-plus-the-met-thumbnail-1>) · [LG](<https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service>)。LG LX7B / 65LX7BPUA 的型号页面主图。
+
+- [LG Gallery TV with Frame（2026） 官方](<https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-brings-masterpieces-from-the-met-into-your-living-room-with-art-inspired-gallery-tv-and-lg-gallery-service>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [LG 在售商品页](<https://www.lg.com/us/tvs/lg-65lx7bpua-4k-uhd-tv?region_id=REGIONN1D>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [LG 官方商店](<https://www.lg.com/us/tvs/lg-65lx7bpua-4k-uhd-tv?region_id=REGIONN1D>) · 美国 · 在售。LG 美国官方公告明列 Gallery TV with Frame 已开售。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

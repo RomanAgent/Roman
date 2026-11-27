@@ -14,6 +14,33 @@
     "priceAmount": 249.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1700WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/138-connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches-3760265543793.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/138-connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches-3760265543793.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/2261-large_default/connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/138-connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches-3760265543793.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "在大尺寸中仍保留接近照片的 4:3 画幅，适用于人像和旧照片。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/138-connected-digital-photo-frame-agfaphoto-realiview-apf1700wifi-17-inches-3760265543793.html",
   "status": "on_sale",

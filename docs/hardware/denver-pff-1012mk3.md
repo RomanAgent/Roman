@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14493%2FPFF-1012BMK3+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735>)。Denver PFF-1012BMK3 的型号页面主图。
+
+- [Denver PFF-1012BMK3 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [iBOOD 荷兰 PFF-1012BMK3](<https://www.ibood.com/nl/s-de/o/denver-digitale-fotolijst-wifi-10-1/2674066>) · 荷兰 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -13,6 +13,33 @@
     "priceAmount": 139,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Carver 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-gravel",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/carver-gravel",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/CARVER_GRAVEL/product-image--1-57c477c999ae6a4cb64a0f24c6e7184da557d2e3e71d792f75e87bebc56bf3ac.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/carver-gravel",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "用横向面板并排显示竖图，适合混合手机拍摄方向的家庭相册。",
   "officialUrl": "https://auraframes.com/digital-frames/color/carver-gravel",
   "status": "on_sale",

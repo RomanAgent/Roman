@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 110 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-frameo-110",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-frameo-110",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30530_Smart_Frame_WiFi_110_Big_Art_02.png?v=1776408438&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smarter-bilderrahmen-frameo-110",
+      "credit": "Rollei",
+      "note": "Rollei 110 的型号页面主图。"
+    }
+  },
   "tagline": "照片之外还能充当桌面信息屏，主要价值在复用摆放空间。",
   "officialUrl": "https://www.rollei.de/products/smarter-bilderrahmen-frameo-110",
   "status": "on_sale",

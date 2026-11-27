@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297>)
+- [产品资料 / 购买渠道](<https://prod.danawa.com/info/?pcode=64375721>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://photo3.enuri.info/data/images/service/dnw/master/127911000/127911963.jpg>) · [Enuri 韩国商品索引](<https://www.enuri.com/detail.jsp?modelno=127911963>)。Enuri 商品索引明确标注 Premio YM-DF1003。
+
+- 品牌官网待核查。
+
+- [Danawa 韩国比价渠道](<https://prod.danawa.com/info/?pcode=64375721>) · 韩国 · 待复核。对应型号比价页面，具体商家和库存以结账为准。
+
+- [Coupang 韩国渠道](<https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297>) · 韩国 · 待复核。韩国公开零售或品牌页面列该产品，当前库存未核实。
 
 ## 相框规格
 

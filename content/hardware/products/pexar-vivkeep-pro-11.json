@@ -13,6 +13,33 @@
     "priceAmount": 149.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar VivKeep Pro 11″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Vivkeep_Pro_11.webp?v=1780913084",
+      "sourceUrl": "https://pexar.com/products/pexar-vivkeep-pro-11",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "由 Pexar 自有 App 支持无订阅的批量传图，App 与同系列 12.5 英寸型号不同。",
   "officialUrl": "https://pexar.com/products/pexar-vivkeep-pro-11",
   "status": "on_sale",

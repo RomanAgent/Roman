@@ -14,6 +14,33 @@
     "priceAmount": 69.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 103 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-103",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-103",
+        "market": "德国",
+        "status": "needs_check",
+        "note": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30287.png?v=1780300091&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smart-frame-wifi-103",
+      "credit": "Rollei",
+      "note": "Rollei 103 的型号页面主图。"
+    }
+  },
   "tagline": "把木纹版本与同分辨率塑料边框放在一起，可辨别外观溢价。",
   "officialUrl": "https://www.rollei.de/products/smart-frame-wifi-103",
   "status": "needs_check",

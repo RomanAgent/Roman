@@ -14,8 +14,42 @@
     "priceAmount": 780,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售商可下单。京东目录可见 1005P，地址库存待查。"
+      },
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "market": "中国香港",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RCF-1005P-001.jpg?v=1789568069",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "电池能让照片短时移到餐台或床头展示。长时间播放需考虑充电。",
-  "officialUrl": "https://elechid.com/collections/digital-photo-frames",
+  "officialUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
   "status": "on_sale",
   "statusEvidence": "香港零售商可下单。京东目录可见 1005P，地址库存待查。",
   "regions": [

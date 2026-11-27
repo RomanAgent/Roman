@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://shop.familinkframe.com/wp-content/uploads/2017/05/Presentation-du-cadre-photo-Familink.png>) · [Familink](<https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/>)。对应型号的商品图库图片。
+
+- [Familink 欧洲官方商城](<https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Familink 品牌官网](<https://www.familink.io/en/pricing/>) · 品牌主页。品牌销售范围和服务资费。
+
+- [Familink 官方渠道](<https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/>) · 欧洲 · 待复核。欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。
+
 ## 相框规格
 
 - 形态：联网相框

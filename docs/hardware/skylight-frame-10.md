@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame>)
+- [产品资料 / 购买渠道](<https://myskylight.com/products/the-skylight-frame>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/1353/3805/files/00_Close-Up_10_Black_Frame.jpg?v=1765486753&width=800>) · [Skylight](<https://myskylight.com/products/the-skylight-frame>)。对应型号的商品图库图片。
+
+- [Skylight Frame 10″ 美国官方商品页](<https://myskylight.com/products/the-skylight-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Skylight 官方渠道](<https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
 
 ## 相框规格
 

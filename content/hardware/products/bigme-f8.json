@@ -14,6 +14,33 @@
     "priceAmount": 109,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/13_106b7643-84ea-487d-900d-374067c3666b.jpg?v=1793717927",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同品牌小屏中像素密度突出，更适合贴近观看细节和文字。",
   "officialUrl": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
   "status": "on_sale",

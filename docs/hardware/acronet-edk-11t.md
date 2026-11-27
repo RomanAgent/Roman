@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image3.compuzone.co.kr/img/product_img/2024/0430/1140042/1140042_2_600.jpg>) · [韩国品牌或零售商品页](<https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042>)。同型号商品页面中的产品图。
+
+- 品牌官网待核查。
+
+- [Compuzone 韩国商品页](<https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042>) · 韩国 · 在售。韩国公开零售或品牌经营页面可找到购买入口。
+
 ## 相框规格
 
 - 形态：联网相框

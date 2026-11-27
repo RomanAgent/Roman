@@ -1,0 +1,682 @@
+[
+  {
+    "id": "amazon-alexa-photo-frame",
+    "official": [
+      {
+        "title": "Amazon 型号发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0H3CPKKVN",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。"
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg",
+      "sourceUrl": "https://www.amazon.com/dp/B0H3CPKKVN",
+      "credit": "Amazon",
+      "note": "黑色版官方商品图。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-16",
+    "official": [
+      {
+        "title": "Amazon 型号发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0G37245M5",
+        "market": "美国",
+        "status": "preorder",
+        "note": "美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。"
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/092f6c4/2147483647/strip/true/crop/1600x800+0+68/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F7f%2F79%2Ff56c293c42fe9d939af99112925a%2Fechoshow16-inline-amazonnews-ck101526.png",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+      "credit": "Amazon",
+      "note": "官方场景图，所示为 2026 款 Echo Show 16。"
+    }
+  },
+  {
+    "id": "google-nest-hub-2",
+    "official": [
+      {
+        "title": "Google Store 型号资料",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Google Store 美国",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Google Store 美国型号页面显示价格和 Buy。"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/h8mWnGdUB0lZcq4nfJMDKNQxdylRqToops3iWxorrN4ph9gYdrhMZtL7Q0Y8IAfb37ax=h450",
+      "sourceUrl": "https://support.google.com/googlehome/answer/7072284?hl=en",
+      "credit": "Google Nest 帮助",
+      "note": "厂商帮助中心所示型号外观。"
+    }
+  },
+  {
+    "id": "google-nest-hub-max",
+    "official": [
+      {
+        "title": "Google Store 型号资料",
+        "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Google Store 美国",
+        "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Google Store 美国规格页面显示 Out of stock，保留型号档案。"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/VeewtIjVzJcSDOvg_snG4UHbZ8tK0J8FC0oXfNA6Z9o2jfuXZ8uzHcvc2YlgURsGCA=h450",
+      "sourceUrl": "https://support.google.com/googlehome/answer/7072284?hl=en",
+      "credit": "Google Nest 帮助",
+      "note": "厂商帮助中心所示型号外观。"
+    }
+  },
+  {
+    "id": "looking-glass-go",
+    "official": [
+      {
+        "title": "Looking Glass 官方型号页",
+        "url": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Looking Glass 美国直营",
+        "url": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌商店导航将 Go 列为可购买机型，商品提供加购，FAQ 说明订单发货时间。配件和不同外壳库存按变体。"
+      }
+    ],
+    "image": {
+      "url": "https://checkout.lookingglassfactory.com/cdn/shop/files/GO-square13_f66c7557-a6b0-4acb-8758-68196e6bc8b8.jpg?v=1733234687&width=720",
+      "sourceUrl": "https://checkout.lookingglassfactory.com/products/looking-glass-go",
+      "credit": "Looking Glass",
+      "note": "对应型号的产品图。"
+    }
+  },
+  {
+    "id": "kodak-slidetag",
+    "official": [
+      {
+        "title": "Kodak 官方型号页",
+        "url": "https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/",
+        "scope": "model",
+        "note": "柯达品牌官网列出该设备及被许可商 RETO。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "RETO 授权商直售",
+        "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。"
+      },
+      {
+        "title": "RETO 授权商跨境订单",
+        "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "页面明列台湾送货地址规则，实际运费与批次按结算。"
+      }
+    ],
+    "image": {
+      "url": "https://www.kodak.retopro.co/cdn/shop/files/Slidertag_Packaging_Listing-photo_C_2.jpg?v=1795405770&width=720",
+      "sourceUrl": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+      "credit": "RETO / Kodak",
+      "note": "SlideTag 单盒的包装与产品图，外观款式随盲盒而异。"
+    }
+  },
+  {
+    "id": "aluratek-adpf07sf",
+    "official": [
+      {
+        "title": "Aluratek ADPF07SF 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌型号页显示缺货，保留链接用于查看补货。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/7inch-Digital-Photo-Frame-with-Automatic-Slideshow_Main-min.jpg?v=1762987107&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-adpf08sf",
+    "official": [
+      {
+        "title": "Aluratek ADPF08SF 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页明确列出该制造商型号。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-automatic-slideshow-main-min.jpg?v=1755887101&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-admpf108f",
+    "official": [
+      {
+        "title": "Aluratek ADMPF108F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "Walmart 美国商品页",
+        "url": "https://www.walmart.com/ip/14151284",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "同一 ADMPF108F 型号的消费零售页，邮编库存按结算。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-4gb-main-min.jpg?v=1755818129&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-adpfd08f",
+    "official": [
+      {
+        "title": "Aluratek ADPFD08F 型号页",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-distressed-wood-automatic-slideshow-main-min.jpg?v=1755713205&width=720",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-adpfd10f",
+    "official": [
+      {
+        "title": "Aluratek ADPFD10F 型号页",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-10-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-10-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-digital-photo-frame-distressed-wood-automatic-slideshow-main-min.jpg?v=1755728137&width=720",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-10-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-admpf310f",
+    "official": [
+      {
+        "title": "Aluratek ADMPF310F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌型号页显示缺货，保留链接用于查看补货。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+        "market": "美国",
+        "status": "preorder",
+        "note": "页面接受特殊订单并标预计等待时间。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-digital-photo-frame-4gb-main-min.jpg?v=1756331298&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-admpfd13f",
+    "official": [
+      {
+        "title": "Aluratek ADMPFD13F 型号页",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1505424-REG/aluratek_admpfd13f_13_3_distressed_wood.html/overview",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页明确列出该制造商型号。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-13-digital-photo-frame-interchangeable-frames-main-min.jpg?v=1755735080&width=720",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-admpf315f",
+    "official": [
+      {
+        "title": "Aluratek ADMPF315F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/521912-REG/Aluratek_ADMPF315F_15_Hi_Res_Digital_Picture.html/overview",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页明确列出该制造商型号。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-15-digital-photo-frame-4gb-main-min.jpg?v=1756403007&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "aluratek-aeink13f",
+    "official": [
+      {
+        "title": "Aluratek AEINK13F 型号页",
+        "url": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-epaper-wifi-digital-art-frame-main-min.jpg?v=1784675766&width=720",
+      "sourceUrl": "https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
+  {
+    "id": "looking-glass-musubi",
+    "official": [
+      {
+        "title": "Looking Glass 官方型号页",
+        "url": "https://checkout.lookingglassfactory.com/products/musubi",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Looking Glass 美国直营",
+        "url": "https://checkout.lookingglassfactory.com/products/musubi",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商店标为首批生产售罄，当前未见普通零售订单入口。"
+      }
+    ],
+    "image": {
+      "url": "https://checkout.lookingglassfactory.com/cdn/shop/files/HLD-7-1.png?v=1779369141&width=720",
+      "sourceUrl": "https://checkout.lookingglassfactory.com/products/musubi",
+      "credit": "Looking Glass",
+      "note": "对应型号的产品图。"
+    }
+  },
+  {
+    "id": "canvia-digital-art-canvas",
+    "official": [
+      {
+        "title": "Canvia 官方系列与外观选项",
+        "url": "https://canvia.art/pages/digital-art-canvas",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Canvia 美国型号商品页",
+        "url": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。"
+      }
+    ],
+    "image": {
+      "url": "https://canvia.art/cdn/shop/products/Canvia_s-Amazon-1_600x.jpg?v=1608587846&width=720",
+      "sourceUrl": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+      "credit": "Canvia",
+      "note": "对应型号的产品图。"
+    }
+  },
+  {
+    "id": "layer-canvas",
+    "official": [
+      {
+        "title": "Layer Canvas 官方型号资料",
+        "url": "https://layer.com/canvas",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Layer 官方预约说明",
+        "url": "https://layer.com/faq",
+        "market": "美国",
+        "status": "reservation",
+        "note": "官方 FAQ 提供可退预约金入口及交付条件。"
+      }
+    ],
+    "image": {
+      "url": "https://layer-website-assets.b-cdn.net/cosmos-preorder/layer-canvas-consumer-bg/video_poster.jpg",
+      "sourceUrl": "https://layer.com/canvas",
+      "credit": "Layer",
+      "note": "客户端型号的官方墙面布置图。"
+    }
+  },
+  {
+    "id": "muse-frame-2-10",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官网两种饰面都标为不可购，补货时间待确认。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/10__Black_-_5.jpg?v=1773010471&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+      "credit": "Muse Frame",
+      "note": "10 英寸黑色木框对应官方变体图。"
+    }
+  },
+  {
+    "id": "muse-frame-2-32",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "厂商商品数据列为可选并可购。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/32-black.gif?v=1773010250&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+      "credit": "Muse Frame",
+      "note": "32 英寸黑色木框对应官方变体图。"
+    }
+  },
+  {
+    "id": "muse-frame-2-55",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316664996",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316664996",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "厂商商品数据列为可选并可购。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/55-black.gif?v=1773010285&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316664996",
+      "credit": "Muse Frame",
+      "note": "55 英寸黑色木框对应官方变体图。"
+    }
+  },
+  {
+    "id": "muse-frame-2-33-square",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316861604",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316861604",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "厂商商品数据列为可选并可购。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/33-black.gif?v=1773010278&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316861604",
+      "credit": "Muse Frame",
+      "note": "33 Square 英寸黑色木框对应官方变体图。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-15-2024",
+    "official": [
+      {
+        "title": "Amazon 官方上市资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+        "scope": "model",
+        "note": "2024 款 Echo Show 15 的厂商资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0C5DPSW5Y",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "型号 B0C5DPSW5Y，以具体地址对应的库存为准。"
+      },
+      {
+        "title": "Best Buy 美国商品页",
+        "url": "https://www.bestbuy.com/product/amazon-echo-show-15-full-hd-15-6-smart-display-for-home-organization-with-built-in-fire-tv-and-alexa-black/J39HW6R2VX",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "商品页和对应型号已对照，收货地址库存待复核。"
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71hYQ7iEU9L._AC_SY300_SX300_QL70_ML2_.jpg",
+      "sourceUrl": "https://www.amazon.com/dp/B0C5DPSW5Y",
+      "credit": "Amazon",
+      "note": "2024 款 Echo Show 15 黑色产品图。"
+    }
+  },
+  {
+    "id": "amazon-echo-show-21-2024",
+    "official": [
+      {
+        "title": "Amazon 官方上市资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+        "scope": "model",
+        "note": "2024 款 Echo Show 21 的厂商资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0CDWWS127",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "型号 B0CDWWS127，以具体地址对应的库存为准。"
+      },
+      {
+        "title": "Best Buy 美国商品页",
+        "url": "https://www.bestbuy.com/product/amazon-echo-show-21-full-hd-21-smart-display-for-home-organization-with-built-in-fire-tv-and-alexa-black/J39HW6R5LZ",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "商品页和对应型号已对照，收货地址库存待复核。"
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71DBB6tnurL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "sourceUrl": "https://www.amazon.com/dp/B0CDWWS127",
+      "credit": "Amazon",
+      "note": "2024 款 Echo Show 21 黑色产品图。"
+    }
+  }
+]

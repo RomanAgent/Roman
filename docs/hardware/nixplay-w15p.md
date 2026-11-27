@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.nixplay.com/cdn/shop/files/01_Box_frame_W15P_ee4a8487-234d-4ed3-8df2-531982f0bea2.png?v=1767604271&width=1600>) · [Nixplay](<https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame>)。对应商品页产品图。
+
+- [Nixplay Big Classic 15.6″ 官方商品页](<https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Best Buy · Nixplay W15P 15.6 英寸](<https://www.bestbuy.com/product/nixplay-15-6-inch-digital-picture-frame-big-touch-screen-display-securely-share-photos-videos-via-email-or-app/CLXJPJ7CTZ/sku/12596361>) · 美国 · 待复核。零售产品页核对 W15P 型号，库存按购买地址。
+
+- [Walmart · Nixplay 商品目录](<https://www.walmart.com/browse/photo-center/digital-photo-frames/nixplay/5426/YnJhbmQ6Tml4cGxheQieie>) · 美国 · 待复核。Nixplay 分类页列出同系列 15.6 英寸黑框款，需核对具体页面和收货地。
+
 ## 相框规格
 
 - 形态：联网相框

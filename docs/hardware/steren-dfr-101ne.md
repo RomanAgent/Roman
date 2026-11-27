@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.steren.com.mx/media/catalog/product/cache/a68cd95282f629852e6b9e296b7a5618/d/f/dfr-101ne_x1x.jpg>) · [Steren](<https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html>)。Steren DFR-101NE 的型号页面主图。
+
+- [Steren Portarretratos digital Wi-Fi 10″](<https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Mercado Libre 墨西哥 Steren 官方店](<https://www.mercadolibre.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas-color-blanco/p/MLM45442969>) · 墨西哥 · 在售。Steren 官方店条目标明 DFR-101NE 与下单选项。
+
+- [Steren 官方商店](<https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html>) · 墨西哥 · 在售。墨西哥官方商品页显示库存、可加入购物车及门店自提。
+
 ## 相框规格
 
 - 形态：联网相框

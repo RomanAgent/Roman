@@ -14,6 +14,40 @@
     "priceAmount": 699.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Hisense S7 CanvasTV（2026） 官方",
+        "url": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Hisense 官方商店",
+        "url": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Hisense 美国列型号，Best Buy 显示可加购。"
+      },
+      {
+        "title": "Hisense 在售商品页",
+        "url": "https://www.bestbuy.com/product/hisense-55-class-s7-series-canvassmart-google-tv-4k-qled-smart-google-tv-with-hi-matte-display-and-ultraslim-wall-mount-2026/J3Z9Z42HZ6/sku/6673874",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Hisense 美国列型号，Best Buy 显示可加购。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.hisense.com/us/en/tv/s7-series/media_1c00cb715b2638d638ff9e0213e1fe6d37735eeab.png?width=1200&format=pjpg&optimize=medium",
+      "sourceUrl": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
+      "credit": "Hisense",
+      "note": "Hisense 55S7SG 的型号页面主图。"
+    }
+  },
   "tagline": "作为壁挂照片和视频合用的邻近品类，价格按 55 英寸促销样本比较。",
   "officialUrl": "https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg",
   "status": "on_sale",

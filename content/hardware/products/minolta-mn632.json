@@ -12,6 +12,33 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "巴西本地说明书能核实型号及输入方式，零售状态需要另行复查。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Opeco 巴西发行方 MN632 说明书",
+        "url": "https://www.opeco.com.br/manuais/MN632.PDF",
+        "scope": "model",
+        "note": "巴西市场产品说明书注明 MN632。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Minolta 当地零售商页面",
+        "url": "https://www.kengaral.com.br/shop/p/B08KFPQSLB/porta-retratos-digital-inteligente-minolta-smart-wi-fi-lcd-10-touch-screen-8gb-mn632-preto",
+        "market": "巴西",
+        "status": "needs_check",
+        "note": "巴西经销方仍保留说明书及零售信息，当前库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/51FOycGSSnL.jpg",
+      "sourceUrl": "https://www.kengaral.com.br/shop/p/B08KFPQSLB/porta-retratos-digital-inteligente-minolta-smart-wi-fi-lcd-10-touch-screen-8gb-mn632-preto",
+      "credit": "Minolta",
+      "note": "Minolta MN632 的型号页面主图。"
+    }
+  },
   "tagline": "巴西本地说明书能核实型号及输入方式，零售状态需要另行复查。",
   "officialUrl": "https://www.opeco.com.br/manuais/MN632.PDF",
   "status": "needs_check",

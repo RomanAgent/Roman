@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://divoom.com/products/times-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://divoom.com/cdn/shop/files/time_frame-1.jpg?v=1779953481>) · [Divoom Times Frame 品牌直销](<https://divoom.com/products/times-frame>)。同型号商品页面中的产品图。
+
+- [Divoom Times Frame 品牌直销](<https://divoom.com/products/times-frame>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Divoom Times Frame 品牌直销](<https://divoom.com/products/times-frame>) · 跨境官网 · 在售。品牌直销入口。跨境官网显示独立产品可加入购物车。
+
 ## 相框规格
 
 - 形态：带相框模式的智能屏

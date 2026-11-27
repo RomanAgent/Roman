@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-8gb-main-min.jpg?v=1751582555&width=2000>) · [Aluratek](<https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory>)。对应商品页产品图。
+
+- [Aluratek ASHDPWM10S 美国官方商品页](<https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory>) · 美国 · 在售。Aluratek 美国官方商品页标注现货并显示加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

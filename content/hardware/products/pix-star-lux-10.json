@@ -13,6 +13,33 @@
     "priceAmount": 139.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pix-Star LUX 10 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pix-Star 官方渠道",
+        "url": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国官方商品页可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://api.pix-star.com/frontend/images/photo_cadre_lux10.webp",
+      "sourceUrl": "https://api.pix-star.com/frames",
+      "credit": "Pix-Star",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "照片留在机内且有遥控、USB 和 SD，适合同时需要远程代管和离线输入的家庭。",
   "officialUrl": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
   "status": "on_sale",

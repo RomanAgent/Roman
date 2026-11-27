@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.netgear.com/home/digital-art-canvas/mc321bl/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://assets.netgear.com/transform/8d7a811c-a495-45c6-a9f4-4e07d8ebcaba/MC321BL_1>) · [NETGEAR](<https://www.netgear.com/home/digital-art-canvas/mc321bl/>)。NETGEAR Meural Canvas II MC321 的型号页面主图。
+
+- [NETGEAR Meural Canvas II MC321 官方商品页](<https://www.netgear.com/home/digital-art-canvas/mc321bl/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [NETGEAR 官方商店](<https://www.netgear.com/home/digital-art-canvas/mc321bl/>) · 美国 · 待复核。NETGEAR 美国官网仍列规格和型号，库存未核实。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

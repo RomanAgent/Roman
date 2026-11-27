@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://mall.eco4lifehome.com/cdn/shop/files/10s_01.jpg?v=1786013587&width=1000>) · [Sonicgrace](<https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable>)。对应型号的商品图库图片。
+
+- [Sonicgrace SDPF10S 美国官方商品页](<https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Sonicgrace 官方渠道](<https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：离线数码相框

@@ -14,6 +14,33 @@
     "priceAmount": 77.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "RadioShack 6301722 美国官方商品页",
+        "url": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "RadioShack 官方渠道",
+        "url": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.radioshack.com/media/catalog/product/i/n/infografi_a_6301722-_1.jpg",
+      "sourceUrl": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+      "credit": "RadioShack",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "定位是低价常规触屏相框，Frameo 适合已有同生态设备的家庭。",
   "officialUrl": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
   "status": "on_sale",

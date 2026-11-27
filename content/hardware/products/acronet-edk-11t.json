@@ -14,6 +14,26 @@
     "priceAmount": 80000,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Compuzone 韩国商品页",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image3.compuzone.co.kr/img/product_img/2024/0430/1140042/1140042_2_600.jpg",
+      "sourceUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
+      "credit": "韩国品牌或零售商品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同时提供手机远传和不联网导入，用户可以自行决定使用方式。",
   "officialUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
   "status": "on_sale",

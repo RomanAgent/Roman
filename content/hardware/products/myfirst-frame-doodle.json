@@ -13,6 +13,33 @@
     "priceAmount": 79.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "myFirst Frame Doodle 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商品页含 Sold out 和加购文案，须按变体和收货地确认库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://us.myfirst.tech/cdn/shop/files/framedoodle3.jpg?v=1713915454&width=1946",
+      "sourceUrl": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "可涂写外框让小孩参与装饰，4:3 画面适合手机照片。",
   "officialUrl": "https://us.myfirst.tech/products/myfirst-frame-doodle",
   "status": "on_sale",

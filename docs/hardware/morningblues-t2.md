@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.morningblues.com/products/morningblues-t2>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.morningblues.com/cdn/shop/files/BF_2026_t2.png?v=1792399648&width=1254>) · [MorningBlues](<https://www.morningblues.com/products/morningblues-t2>)。从相应型号主图图库核对。
+
+- [MorningBlues Gallery T2 MBSSP01 官方商品页](<https://www.morningblues.com/products/morningblues-t2>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [MorningBlues 官方商店](<https://www.morningblues.com/products/morningblues-t2>) · 美国 · 在售。美国品牌商城美元促销价，当前显示可加入购物车。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

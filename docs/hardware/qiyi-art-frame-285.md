@@ -18,7 +18,19 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc>)
+- [产品资料 / 购买渠道](<https://item.jd.com/10239652697200.html>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img30.360buyimg.com/n7/jfs/t1/576865/31/6043/165881/6affd7adFbc05ea12/00834e64e6683d8d.png>) · [京东商品卡](<https://www.jd.com/brand/652a774c9572b622ef3.html>)。京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。
+
+- [栖忆 XIYI 官网](<https://www.xiyi.art/>) · 品牌主页。品牌介绍数字画屏及数字艺术服务。对应尺寸可查看京东单品。
+
+- [京东对应商品（10239652697200）](<https://item.jd.com/10239652697200.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
+- [京东目录](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

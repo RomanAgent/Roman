@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://ecimg.cafe24img.com/pg2015b57656866056/jejememe24/web/product/big/20261117/875b14062c61139941d9c7f111909d10.png>) · [韩国品牌或零售商品页](<https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/>)。同型号商品页面中的产品图。
+
+- [韩国规格或渠道参考](<https://www.jejememe.com/kr/faq>) · 品牌主页。品牌常见问题页有相框服务说明。
+
+- [Customagic 韩国商品页](<https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/>) · 韩国 · 在售。韩国公开零售或品牌经营页面可找到购买入口。
+
 ## 相框规格
 
 - 形态：联网相框

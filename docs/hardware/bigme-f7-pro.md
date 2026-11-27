@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://store.bigme.vip/cdn/shop/files/00_498f73e8-9a5b-41e8-84cb-d26e217fe096.jpg?v=1779279355>) · [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame>)。同型号商品页面中的产品图。
+
+- [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame>) · 跨境官网 · 在售。品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。
+
 ## 相框规格
 
 - 形态：电子纸相框

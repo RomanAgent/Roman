@@ -18,7 +18,23 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://business.walmart.com/ip/18443569665>)
+- [产品资料 / 购买渠道](<https://www.walmart.com/ip/18443569665>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/Arktronic-FRAMEO-21-5-inch-Digital-Photo-Frame-1920-x-1080-Touchscreen-32GB-Black_198b4081-d7d8-4f48-ba95-1346a8e5feee.dbf2e4c7370492a36aff1cc4b2d56b7f.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/18443569665>)。对应型号的商品图库图片。
+
+- 品牌官网待核查。
+
+- [Walmart 美国 · Arktronic 21.5 英寸黑色](<https://www.walmart.com/ip/18443569665>) · 美国 · 在售。零售页对应同型号规格，库存按收货地。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴国际站 · 21.5 英寸 32GB Frameo 同规格供货](<https://www.alibaba.com/product-introduction/21-5-Inch-WiFi-Cloud-Picture_1601248588805.html>)。供应商品列 21.5 英寸 1920×1080、IPS 触控、32GB、Frameo。外壳、固件及代工关系需要供应商核对。
 
 ## 相框规格
 

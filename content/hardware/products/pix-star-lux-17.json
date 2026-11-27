@@ -13,6 +13,33 @@
     "priceAmount": 259.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pix-Star LUX 17 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pix-Star 官方渠道",
+        "url": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
+        "market": "美国",
+        "status": "preorder",
+        "note": "美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://api.pix-star.com/frontend/images/photo_cadre_lux17.webp",
+      "sourceUrl": "https://api.pix-star.com/frames",
+      "credit": "Pix-Star",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "比 15 英寸版多约 56% 像素，较适合大幅合照和横竖混播。",
   "officialUrl": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
   "status": "preorder",

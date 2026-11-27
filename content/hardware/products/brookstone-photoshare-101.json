@@ -11,8 +11,35 @@
     "subscription": "基础分享 App 免费。",
     "insight": "新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home Brookstone PhotoShare 系列页",
+        "url": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
+        "scope": "model",
+        "note": "PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart Brookstone PhotoShare v2 美国商品页",
+        "url": "https://www.walmart.com/ip/17241870721",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Brookstone-10-1-WiFi-Digital-Photo-Frame-Send-Photo-Video-Phone-Digital-Picture-Frame-Free-PhotoShare-Frame-v2-app-End-to-End-Encryption-Quick-Easy-S_69b67613-39eb-4a1f-9ee1-531d21c89b2d.36cb04ce97ec059214fe6b3a67637328.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/17241870721",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "新零售页面明确标 v2 App，对旧款用户而言，换机前需核对新旧 App 兼容性。",
-  "officialUrl": "https://www.walmart.com/ip/17241870721",
+  "officialUrl": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
   "status": "needs_check",
   "statusEvidence": "美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。",
   "regions": [

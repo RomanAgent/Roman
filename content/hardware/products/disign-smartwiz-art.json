@@ -12,6 +12,33 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "集成 Thread 边界路由器；照片框和家庭网络设备两种用途在这里合并。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "DISIGN SmartWiz+ art 官方产品",
+        "url": "https://www.disign-store.com/en/smartwiz-art/",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "みらいの暮らし 日本品牌指定商城",
+        "url": "https://www.mirainokurashi.net/product/smartwiz-art/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌指定商城可选择 7.3 英寸并加购，配送范围以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.mirainokurashi.net/wp-content/uploads/2025/09/smartwiz_art1-1024x683.jpg",
+      "sourceUrl": "https://www.mirainokurashi.net/smartwiz_art_android/",
+      "credit": "みらいの暮らし",
+      "note": "品牌商城的 SA073-ES3-B1 7.3 英寸测评图。"
+    }
+  },
   "tagline": "集成 Thread 边界路由器；照片框和家庭网络设备两种用途在这里合并。",
   "officialUrl": "https://www.disign-store.com/en/smartwiz-art/",
   "status": "needs_check",

@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1015wmk2-white-id4731>)
+- [产品资料 / 购买渠道](<https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14488%2FPFF-1015BMK2+%281%29.jpg&width=1280>) · [Denver](<https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf>)。Denver PFF-1015BMK2 的产品图；图源文件名含对应型号。
+
+- [Denver PFF-1015BMK2 官方型号页](<https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Kärkkäinen 芬兰 PFF-1015BMK2](<https://www.karkkainen.com/en/denver-smart-photo-frame-frameo-10-)>) · 芬兰 · 在售。对应黑色 PFF-1015BMK2，零售页显示 20 件以上库存。
 
 ## 相框规格
 

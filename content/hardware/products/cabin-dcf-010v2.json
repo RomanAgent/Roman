@@ -14,8 +14,48 @@
     "priceAmount": 26400,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Cabin 日本官方产品页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238828699",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Cabin 官方品牌页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin",
+        "scope": "brand",
+        "note": "品牌归属见浅沼商会；型号购置查日本零售单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "浅沼商会 Cabin 官方商城",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238828699",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城公开商品与订购入口。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001008735015/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/008/735/015/100000001008735015_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001008735015/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
   "tagline": "有人感唤醒和更大本地存储，适合以自动在场播放为需求的用户。",
-  "officialUrl": "https://www.flashtrade.net/uploads/pdf2/20240913-cabin.pdf",
+  "officialUrl": "https://www.asanumashoukai.co.jp/c/cabin/4906238828699",
   "status": "on_sale",
   "statusEvidence": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
   "regions": [

@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://kokonna.art/products/kokonna-ai-e-ink-frame-13>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-133-alu.webp?v=97367502140282052021785514181>) · [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-13>)。同型号商品页面中的产品图。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-13>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-13>) · 澳大利亚 · 在售。品牌直销入口。品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。
+
+- [京东目录](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：电子纸相框

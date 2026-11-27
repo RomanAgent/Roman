@@ -14,6 +14,33 @@
     "priceAmount": 44.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ASHDPWM8S 美国官方商品页",
+        "url": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-touchscreen-wifi-digital-photo-frame-auto-rotation-8gb-main-min.jpg?v=1751329918&width=2000",
+      "sourceUrl": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "8GB 机内储存较少，壁挂和 USB 或 SD 导入更能发挥小尺寸优势。",
   "officialUrl": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
   "status": "on_sale",

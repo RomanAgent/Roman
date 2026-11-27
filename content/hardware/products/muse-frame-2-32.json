@@ -14,8 +14,35 @@
     "priceAmount": 1019.15,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "厂商商品数据列为可选并可购。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/32-black.gif?v=1773010250&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
+      "credit": "Muse Frame",
+      "note": "32 英寸黑色木框对应官方变体图。"
+    }
+  },
   "tagline": "可容纳更大的单幅摄影作品，要按房间尺度选择观看距离。",
-  "officialUrl": "https://www.museframe.io/products/muse-frame",
+  "officialUrl": "https://www.museframe.io/products/muse-frame?variant=50754316566692",
   "status": "on_sale",
   "statusEvidence": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
   "regions": [

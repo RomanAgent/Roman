@@ -14,6 +14,33 @@
     "priceAmount": 9980,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.green-house.co.jp/products/gh-df10a/",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kakaku 日本渠道",
+        "url": "https://kakaku.com/shopitem/2220/CategoryCD%3D0059/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.green-house.co.jp/wp-content/uploads/wm-gh-df10a.png",
+      "sourceUrl": "https://www.green-house.co.jp/products/gh-df10a/",
+      "credit": "日本官方或零售单品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "用于现场稳定播放，不需要为家人维护 App 权限。",
   "officialUrl": "https://www.green-house.co.jp/products/gh-df10a/",
   "status": "on_sale",

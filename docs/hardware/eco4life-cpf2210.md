@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://mall.eco4lifehome.com/cdn/shop/files/21.5_01.jpg?v=1739295449&width=1000>) · [eco4life](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210>)。对应型号的商品图库图片。
+
+- [eco4life CPF2210 美国官方商品页](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [eco4life 官方渠道](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

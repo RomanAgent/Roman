@@ -14,6 +14,33 @@
     "priceAmount": 89.9,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1011 WiFi mobil 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/785-braun-digiframe-1011-wifi-mobil-weiss.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "BRAUN Photo Technik 官方商店",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/785-braun-digiframe-1011-wifi-mobil-weiss.html",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://braun-germany.de/3239-large_default/braun-digiframe-1011-wifi-mobil-weiss.jpg",
+      "sourceUrl": "https://braun-germany.de/de/displaygroesse-7-bis-15/785-braun-digiframe-1011-wifi-mobil-weiss.html",
+      "credit": "BRAUN Photo Technik",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "短时无线展示方便挪动，标称约 3 小时的播放时间适合临时摆放。",
   "officialUrl": "https://braun-germany.de/de/displaygroesse-7-bis-15/785-braun-digiframe-1011-wifi-mobil-weiss.html",
   "status": "on_sale",

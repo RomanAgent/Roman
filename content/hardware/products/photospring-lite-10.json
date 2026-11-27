@@ -13,6 +13,33 @@
     "priceAmount": 89,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "PhotoSpring Lite 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-lite-10-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-lite-10-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://photospring.com/cdn/shop/files/PS-WB-168-1a.jpg?v=1764786826&width=1200",
+      "sourceUrl": "https://photospring.com/products/photospring-lite-10-frame",
+      "credit": "PhotoSpring",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "基础机型保留 32GB、SD 和 USB，不依赖联网才能访问已载入的照片。",
   "officialUrl": "https://photospring.com/products/photospring-lite-10-frame",
   "status": "on_sale",

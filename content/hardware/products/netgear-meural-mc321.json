@@ -11,6 +11,33 @@
     "subscription": "Meural 艺术库会员可选。",
     "insight": "适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "NETGEAR Meural Canvas II MC321 官方商品页",
+        "url": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "NETGEAR 官方商店",
+        "url": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "NETGEAR 美国官网仍列规格和型号，库存未核实。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://assets.netgear.com/transform/8d7a811c-a495-45c6-a9f4-4e07d8ebcaba/MC321BL_1",
+      "sourceUrl": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
+      "credit": "NETGEAR",
+      "note": "NETGEAR Meural Canvas II MC321 的型号页面主图。"
+    }
+  },
   "tagline": "适合和同尺寸 Frameo 相框对比防眩光与艺术库的附加价值。",
   "officialUrl": "https://www.netgear.com/home/digital-art-canvas/mc321bl/",
   "status": "needs_check",

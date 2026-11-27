@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1000WIFIGL 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/251-5555-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display-3760265543779.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/251-5555-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display-3760265543779.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/1899-large_default/connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/251-5555-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display-3760265543779.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "感应和玻璃面是同尺寸产品间更易感知的差异，摆放时需留意反光。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/251-5555-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifigl-touchscreen-display-3760265543779.html",
   "status": "on_sale",

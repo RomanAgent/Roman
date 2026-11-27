@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.asanumashoukai.co.jp/c/cabin/4906238829252>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://asanuma1871.itembox.cloud/product/026/000000002688/000000002688-01.jpg?size=l&w=ODAw&t=20250818091900>) · [Cabin 浅沼商会官网](<https://www.asanumashoukai.co.jp/c/cabin/4906238829252>)。同型号商品页面中的产品图。
+
+- [日本官方或零售单品页](<https://www.asanumashoukai.co.jp/c/cabin/4906238829252>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [浅沼商会 Cabin 官方商城](<https://www.asanumashoukai.co.jp/c/cabin/4906238829252>) · 日本 · 在售。日本品牌商城公开商品与订购入口。
+
+- [Yodobashi 日本商品页](<https://www.yodobashi.com/category/19055/38096/m0000000591/>) · 日本 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：联网相框

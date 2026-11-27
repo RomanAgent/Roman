@@ -14,6 +14,33 @@
     "priceAmount": 159000,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.jejememe.com/kr/faq",
+        "scope": "brand",
+        "note": "品牌常见问题页有相框服务说明。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Customagic 韩国商品页",
+        "url": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://ecimg.cafe24img.com/pg2015b57656866056/jejememe24/web/product/big/20261117/875b14062c61139941d9c7f111909d10.png",
+      "sourceUrl": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+      "credit": "韩国品牌或零售商品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "为已经记录孩子成长的家庭省掉手动选图步骤，长期体验与育儿 App 的账号维护绑定。",
   "officialUrl": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
   "status": "on_sale",

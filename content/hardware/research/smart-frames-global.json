@@ -754,10 +754,9 @@
     "insight": "浅木版本更容易融入家具场景，适合和同系列黑框比陈设效果。",
     "sources": [
       {
-        "title": "Denver PFF-2162LW 官网",
-        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
-        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
-        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=1280"
+        "title": "Denver PFF-2162LW 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707",
+        "note": "官方型号资料，可核对照片或技术规格。"
       }
     ]
   },
@@ -1012,9 +1011,9 @@
     "insight": "少见的亮彩边框适合儿童房或按颜色搭配，但软件和同类 Frameo 一致。",
     "sources": [
       {
-        "title": "Denver PFF-1023BU 官网",
-        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740",
-        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+        "title": "Denver PFF-1023BU 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743",
+        "note": "官方型号资料，可核对照片或技术规格。"
       }
     ]
   },
@@ -1063,10 +1062,9 @@
     "insight": "中性色调与常见木纹区分，面板指标与该品牌其他主流 10.1 英寸型号接近。",
     "sources": [
       {
-        "title": "Denver PFF-1026B 官网",
-        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742",
-        "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
-        "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=1280"
+        "title": "Denver PFF-1026B 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+        "note": "官方型号资料，可核对照片或技术规格。"
       }
     ]
   },
@@ -1165,9 +1163,9 @@
     "insight": "同尺寸下用木边框和 USB-C 组合形成差异。",
     "sources": [
       {
-        "title": "Denver PFF-1042LWMK3 官网",
-        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736",
-        "note": "核对产品型号、显示、外观及 Frameo 分享规格。"
+        "title": "Denver PFF-1042LWMK3 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727",
+        "note": "官方型号资料，可核对照片或技术规格。"
       }
     ]
   },
@@ -2640,12 +2638,12 @@
       "澳大利亚"
     ],
     "kind": "wifi",
-    "status": "needs_check",
-    "statusNote": "澳洲品牌目录显示售罄，所列为该产品标价。",
+    "status": "on_sale",
+    "statusNote": "澳大利亚 Harvey Norman 对应型号 HNTECH04N 可加购，配送与库存按邮编。品牌直售页显示售罄。",
     "price": {
-      "amount": 229.95,
+      "amount": 248,
       "currency": "AUD",
-      "note": "所列市场商品页标价，促销和库存会变动。"
+      "note": "澳大利亚 Harvey Norman 页面核查快照，促销与库存以结算为准。"
     },
     "screen": "15.6 英寸显示",
     "design": "随附可切换外框",
@@ -2654,11 +2652,17 @@
     "insight": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
     "sources": [
       {
+        "title": "Harvey Norman 澳大利亚商品页",
+        "url": "https://www.harveynorman.com.au/fotostream-15-6-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html",
+        "note": "商品页和品牌页面型号均为 HNTECH04N，零售页给出 32 GB 规格及加购。"
+      },
+      {
         "title": "FotoStream 15.6″ Wi-Fi 三边框版",
         "url": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
         "note": "核对当地挂牌、型号及已公开的规格。"
       }
-    ]
+    ],
+    "model": "HNTECH04N"
   },
   {
     "id": "geemarc-visophoto10",

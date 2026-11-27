@@ -14,8 +14,41 @@
     "priceAmount": 5830,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "恵安官方型号页",
+        "url": "https://www.keian.co.jp/archives/products/kdp10-1-n01",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "scope": "brand",
+        "note": "品牌型号总表。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.keian.co.jp/img/2024/07/KDP10.1-N01-WH_1.jpg",
+      "sourceUrl": "https://www.keian.co.jp/archives/products/kdp10-1-n01",
+      "credit": "恵安官网",
+      "note": "官网对应型号外观，代表性配色。"
+    }
+  },
   "tagline": "日本低价数码相框的典型产品，能通过存储卡管理使用，更新内容需要接触设备。",
-  "officialUrl": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+  "officialUrl": "https://www.keian.co.jp/archives/products/kdp10-1-n01",
   "status": "on_sale",
   "statusEvidence": "Yodobashi 公开目录列型号、标价和库存提示，具体颜色库存按商品页。",
   "regions": [

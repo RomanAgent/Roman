@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://vidabay.net/shop/>)
+- [产品资料 / 购买渠道](<https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://vidabay.net/wp-content/uploads/2026/10/double-screen-red-1-2.webp>) · [VidaBay](<https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/>)。VidaBay Duo 的型号页面主图。
+
+- [VidaBay Duo 官方型号页](<https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [VidaBay Duo 官方商品页](<https://vidabay.net/shop/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [VidaBay 官方商店](<https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/>) · 美国 · 预售 / 接受延期订单。官方页面接受预订，页面预计 2026-12-06 发货。
+
+- [VidaBay 官方商店](<https://vidabay.net/shop/>) · 美国 · 预售 / 接受延期订单。官方页面接受预订，页面预计 2026-12-06 发货。
 
 ## 相框规格
 

@@ -14,6 +14,40 @@
     "priceAmount": 74.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek AWDMPF110F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      },
+      {
+        "title": "B&H 美国 · Aluratek AWDMPF110F",
+        "url": "https://www.bhphotovideo.com/c/product/1503513-REG/aluratek_awdmpf110f_10_wifi_digital_photo.html",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国经销商列为 In Stock。据品牌和各零售商的公开资料，同型号还有内存不同的批次，下单前应确认容量。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-motion-sensor-32gb-main-min.jpg?v=1751478827&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "同为 10 英寸，32GB 和全尺寸 SD 适合长期在本机保存图片。",
   "officialUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
   "status": "on_sale",

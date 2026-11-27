@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://dragontouch.com/cdn/shop/files/20251113-021210.png?v=1777519546&width=1500>) · [Dragon Touch](<https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb>)。对应商品页产品图。
+
+- [Dragon Touch WiFi Touch Screen 10.1″ 32GB 美国官方商品页](<https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Dragon Touch 官方渠道](<https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb>) · 美国 · 在售。Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。
+
 ## 相框规格
 
 - 形态：联网相框

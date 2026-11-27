@@ -14,6 +14,40 @@
     "priceAmount": 24800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bic Camera 日本商品页",
+        "url": "https://www.biccamera.com/bc/item/15061628/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009346322/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/346/322/100000001009346322_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009346322/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
   "tagline": "适用于希望沿用 Frameo 共享且扩大画幅的家庭。",
   "officialUrl": "https://www.biccamera.com/bc/item/15061628/",
   "status": "on_sale",

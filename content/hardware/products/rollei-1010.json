@@ -14,6 +14,33 @@
     "priceAmount": 153,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 1010 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-frameo-modell-1010",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-frameo-modell-1010",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/50014_Smart_Frame_WiFi_1010_Holzoptik_Eiche_01_Kalender-Ansicht.png?v=1776411961&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-frameo-modell-1010",
+      "credit": "Rollei",
+      "note": "Rollei 1010 的型号页面主图。"
+    }
+  },
   "tagline": "与 107 属同尺寸平台，比较时应进一步核对边框与接口。",
   "officialUrl": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-frameo-modell-1010",
   "status": "on_sale",

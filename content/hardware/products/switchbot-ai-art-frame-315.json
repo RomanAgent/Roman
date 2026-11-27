@@ -14,6 +14,33 @@
     "priceAmount": 249800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本品牌站单台规格显示可购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_31.5in_1.5x.webp?v=1772005558",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同代大幅款适合远距离赏画，价格跨度说明电子纸面积对整机定位的影响。",
   "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
   "status": "on_sale",

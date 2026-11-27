@@ -20,6 +20,22 @@
 
 - [产品资料 / 购买渠道](<https://supermall.noon.com/uae-en/frameo-wifi-digital-picture-frame-with-10-1-inch-ips-touch-screen-loading-pictures-to-32gb-smart-digital-photo-frame-via-frameo-app-rotation-and-backup-to-sd-card-automaticly/ZB804554E4C8DA5F956F2Z/p/?o=c96128f3c589fbfb>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://f.nooncdn.com/p/pzsku/ZB804554E4C8DA5F956F2Z/45/_/1722579543/268bd23e-554b-4bab-a4a0-3efea454b1ca.jpg?width=320>) · [Noon](<https://www.noon.com/uae-en/frameo-wifi-digital-picture-frame-with-10-1-inch-ips-touch-screen-loading-pictures-to-32gb-smart-digital-photo-frame-via-frameo-app-rotation-and-backup-to-sd-card-automaticly/ZB804554E4C8DA5F956F2Z/p/>)。Noon 商品图库；图片地址与在册料号 ZB804554E4C8DA5F956F2Z 完全一致。
+
+- 品牌官网待核查。
+
+- [XiuWoo Frameo WiFi Digital Picture Frame 10.1″](<https://supermall.noon.com/uae-en/frameo-wifi-digital-picture-frame-with-10-1-inch-ips-touch-screen-loading-pictures-to-32gb-smart-digital-photo-frame-via-frameo-app-rotation-and-backup-to-sd-card-automaticly/ZB804554E4C8DA5F956F2Z/p/?o=c96128f3c589fbfb>) · 阿联酋 · 在售。Noon 阿联酋页面显示配送时效和付款选项，整机一次性标价待核。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴 10.1 英寸 Frameo 定制相框](<https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html>)。供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。
+
 ## 相框规格
 
 - 形态：联网相框

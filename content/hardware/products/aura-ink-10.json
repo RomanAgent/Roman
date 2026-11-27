@@ -13,6 +13,33 @@
     "priceAmount": 299,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Ink 10 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE_10/product-image--1-8ad52b0e071420c2cf36abeff80ef21bcfc922f2d20496fb1dd7a5e50dfe492e.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "与 13 英寸同分辨率，较小的面板更适合近看；刷新次数和前光设置会影响续航。",
   "officialUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
   "status": "on_sale",

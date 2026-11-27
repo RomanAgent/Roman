@@ -13,6 +13,33 @@
     "priceAmount": 189.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Skylight Frame 2 10″ 美国官方商品页",
+        "url": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://us.manage.myskylight.com/cdn/shop/files/frame2-cover-black-01_600x800.jpg?v=1727739299",
+      "sourceUrl": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+      "credit": "Skylight",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "相同占地内比初代 10 英寸增加像素，磁吸外框也可随陈设调整。",
   "officialUrl": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
   "status": "on_sale",

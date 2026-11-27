@@ -14,6 +14,33 @@
     "priceAmount": 59.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF700WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/136-connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch-3760265544066.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/136-connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch-3760265544066.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/2810-large_default/connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/136-connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch-3760265544066.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "小尺寸仍有 32 GB，局限主要在远看时的显示面积。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/136-connected-digital-photo-frame-agfaphoto-realiview-apf700wifi-7-inch-3760265544066.html",
   "status": "on_sale",

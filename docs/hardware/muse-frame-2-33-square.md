@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.museframe.io/products/muse-frame>)
+- [产品资料 / 购买渠道](<https://www.museframe.io/products/muse-frame?variant=50754316861604>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/0611/4256/5028/files/33-black.gif?v=1773010278&width=720>) · [Muse Frame](<https://www.museframe.io/products/muse-frame?variant=50754316861604>)。33 Square 英寸黑色木框对应官方变体图。
+
+- [Muse Frame 2 对应尺寸页面](<https://www.museframe.io/products/muse-frame?variant=50754316861604>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Muse Frame 官方商城](<https://www.museframe.io/products/muse-frame?variant=50754316861604>) · 美国 · 在售。厂商商品数据列为可选并可购。
 
 ## 相框规格
 

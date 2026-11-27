@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box>)
+- [产品资料 / 购买渠道](<https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.kodak.retopro.co/cdn/shop/files/Slidertag_Packaging_Listing-photo_C_2.jpg?v=1795405770&width=720>) · [RETO / Kodak](<https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box>)。SlideTag 单盒的包装与产品图，外观款式随盲盒而异。
+
+- [Kodak 官方型号页](<https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/>) · 厂商型号资料。柯达品牌官网列出该设备及被许可商 RETO。
+
+- [RETO 授权商直售](<https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box>) · 美国 · 在售。授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。
+
+- [RETO 授权商跨境订单](<https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box>) · 中国台湾 · 在售。页面明列台湾送货地址规则，实际运费与批次按结算。
 
 ## 相框规格
 

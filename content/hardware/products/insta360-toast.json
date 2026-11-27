@@ -14,6 +14,33 @@
     "priceAmount": 429,
     "currency": "CNY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "影石 Toast 官方产品与规格",
+        "url": "https://www.insta360.com/cn/product/insta360-toast",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "影石中国大陆官方商城",
+        "url": "https://store.insta360.com/cn/product/toast",
+        "market": "中国大陆",
+        "status": "on_sale",
+        "note": "品牌中国大陆官方商城可加购。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://wassets.insta360.com/store/e26d4279147945e7a9d53ccb233d0cbd/35824_5ce48d6d-77f6-44b9-a2ed-8305c1951c97.png",
+      "sourceUrl": "https://www.insta360.com/cn/product/insta360-toast",
+      "credit": "影石 Toast 官方产品与规格",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "将相框做成可以随身带的电子相纸。完整彩色刷图约 30 秒，适合少量精选静态照片。",
   "officialUrl": "https://www.insta360.com/cn/product/insta360-toast",
   "status": "on_sale",

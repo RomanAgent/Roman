@@ -14,6 +14,33 @@
     "priceAmount": 143.95,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 152 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-fameo-modell-152-50016",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-fameo-modell-152-50016",
+        "market": "德国",
+        "status": "needs_check",
+        "note": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/50016_Smart_Frame_WiFi_152_Holzoptik_Eiche_01_Kalender-Ansicht.png?v=1776408595&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-fameo-modell-152-50016",
+      "credit": "Rollei",
+      "note": "Rollei 152 的型号页面主图。"
+    }
+  },
   "tagline": "可用来比较 15.6 英寸 USB-C 版本，官网缺货时需按渠道核对。",
   "officialUrl": "https://www.rollei.de/products/smarter-bilderrahmen-wifi-fameo-modell-152-50016",
   "status": "needs_check",

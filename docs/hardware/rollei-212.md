@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.rolleifilm.de/cdn/shop/files/50018_Smart_Frame_WiFi_212_Holzoptik_Eiche_01_Kalender-Ansicht.png?v=1776408536&width=2000>) · [Rollei](<https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212>)。Rollei 212 的型号页面主图。
+
+- [Rollei Smart Frame WiFi 212 官网](<https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Rollei 官方商店](<https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212>) · 德国 · 在售。德国品牌官网商品页可售或可加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

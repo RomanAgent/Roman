@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://vieunite.com/product/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://vieunite.com/img/vieunite-social-card-homepage.jpg>) · [Vieunite](<https://vieunite.com/product/>)。Vieunite Textura 27″ 的型号页面主图。
+
+- [Vieunite Textura 27″ 官方商品页](<https://vieunite.com/product/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Vieunite 官方商店](<https://vieunite.com/product/>) · 英国 · 在售。英国品牌页显示英镑价和 Order Now。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

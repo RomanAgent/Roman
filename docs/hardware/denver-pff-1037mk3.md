@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14485%2FPFF-1037WMK3+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728>)。Denver PFF-1037WMK3 的型号页面主图。
+
+- [Denver PFF-1037WMK3 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Kärkkäinen 芬兰 PFF-1037WMK3](<https://www.karkkainen.com/verkkokauppa/denver-frameo-10-1-wifi-valokuvakehys-valkoinen>) · 芬兰 · 在售。白色 WMK3，零售页显示 20 件以上库存。
+
 ## 相框规格
 
 - 形态：联网相框

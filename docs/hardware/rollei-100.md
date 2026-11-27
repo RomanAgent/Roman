@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.rollei.de/cdn/shop/products/Rollei-Bilderrahmen-Smart-Frame-WiFi-100---Digitaler-Bilderrahmen-1667084011.png?v=1776425798&width=2000>) · [Rollei](<https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100>)。Rollei 100 的型号页面主图。
+
+- [Rollei Smart Frame WiFi 100 官网](<https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Rollei 官方商店](<https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100>) · 德国 · 在售。德国品牌官网商品页可售或可加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

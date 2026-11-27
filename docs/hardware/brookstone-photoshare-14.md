@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/>)
+- [产品资料 / 购买渠道](<https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://media.officedepot.com/images/f_auto%2Cq_auto%2Ce_sharpen%2Ch_450/products/8924099/8924099_o51_et_7862629/8924099>) · [Office Depot](<https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/>)。对应型号的商品图库图片。
+
+- [Simply Smart Home Brookstone PhotoShare 系列页](<https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/>) · 厂商型号资料。PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。
+
+- [Office Depot 美国 Brookstone 14 英寸零售商品页](<https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/>) · 美国 · 待复核。Office Depot 有零售报价，公开快照未确认当前在线库存。
 
 ## 相框规格
 

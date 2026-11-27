@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14520%2FDENVER+PFF-1515B+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115>)。Denver PFF-1515B 的型号页面主图。
+
+- [Denver PFF-1515B 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 丹麦 PFF-1515B](<https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-1515B-Black/3252551>) · 丹麦 · 在售。丹麦零售页面标注现货，具体库存和配送以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

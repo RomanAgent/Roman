@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1044lw-light-wood-id5119>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-18800%2FPFF-1044LW+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1044lw-light-wood-id5119>)。Denver PFF-1044LW 的型号页面主图。
+
+- [Denver PFF-1044LW 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1044lw-light-wood-id5119>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 德国 PFF-1044LW](<https://www.proshop.de/Digitale-Bilderrahmen/DENVER-FRAMEO-PFF-1044LW-Light-Wood/3481741>) · 德国 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
+
 ## 相框规格
 
 - 形态：联网相框

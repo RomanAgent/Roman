@@ -1,0 +1,2341 @@
+[
+  {
+    "id": "aura-carver-10",
+    "official": [
+      {
+        "title": "Aura Carver 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-gravel",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/carver-gravel",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/CARVER_GRAVEL/product-image--1-57c477c999ae6a4cb64a0f24c6e7184da557d2e3e71d792f75e87bebc56bf3ac.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/carver-gravel",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-carver-mat-10",
+    "official": [
+      {
+        "title": "Aura Carver Mat 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/carver-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/CARVER_MAT/product-image--1-6ca5558154e7621a97451bfab9ea1f8aff94acf32968ae55e8d1226e5f106733.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/carver-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-parker-10",
+    "official": [
+      {
+        "title": "Aura Parker 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/PARKER_REEDED_SLATE/product-image--1-8afdcc3db6595f4292c0d5461caddb7085a6b23dc12da4ad39a8934ba4e29371.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-aspen-12",
+    "official": [
+      {
+        "title": "Aura Aspen 12″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/ASPEN_INK_MAT/product-image--1-70ca7fa431bf4c69d9ffa4d32d806de9cf22b44d2992d891a5185a87e4fdcc9c.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-walden-15",
+    "official": [
+      {
+        "title": "Aura Walden 15″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/WALDEN_INK_MAT/product-image--1-00abb7e0480f9ede62cf6be5bbbb5991e881ebab6719b42d7bec5742d403fd24.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-stone-10",
+    "official": [
+      {
+        "title": "Aura Stone 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/stone-boulder",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/stone-boulder",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Aura 官网标注已补货、库存仅剩少量。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/STONE_BOULDER/product-image--1-2452714e06bc2ac0aee3730ad2d9f21792fc54a345e6dd84ace84b7ffa31f602.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/stone-boulder",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-astra-12",
+    "official": [
+      {
+        "title": "Aura Astra 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/ASTRA_MOONSTONE/schema-c20ab42af82a0e48b1cb7c4c86a8b9566751b5ec928aac389ff02005469d688e.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+      "credit": "Aura",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aura-ink-10",
+    "official": [
+      {
+        "title": "Aura Ink 10 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE_10/product-image--1-8ad52b0e071420c2cf36abeff80ef21bcfc922f2d20496fb1dd7a5e50dfe492e.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite-10",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aura-ink-13",
+    "official": [
+      {
+        "title": "Aura Ink 13 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE/product-image--1-23351070a67b46b79ddba86c2b58abedae2015ae2a128bd9127e47b43b5b8250.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "skylight-frame-10",
+    "official": [
+      {
+        "title": "Skylight Frame 10″ 美国官方商品页",
+        "url": "https://myskylight.com/products/the-skylight-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1353/3805/files/00_Close-Up_10_Black_Frame.jpg?v=1765486753&width=800",
+      "sourceUrl": "https://myskylight.com/products/the-skylight-frame",
+      "credit": "Skylight",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "skylight-frame-15",
+    "official": [
+      {
+        "title": "Skylight Frame 15″ 美国官方商品页",
+        "url": "https://myskylight.com/products/the-skylight-frame-15/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://myskylight.com/products/the-skylight-frame-15/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1353/3805/files/Frame-15-PDP-1.jpg?v=1702920185",
+      "sourceUrl": "https://myskylight.com/products/the-skylight-frame-15/",
+      "credit": "Skylight",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "skylight-frame-2-10",
+    "official": [
+      {
+        "title": "Skylight Frame 2 10″ 美国官方商品页",
+        "url": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://us.manage.myskylight.com/cdn/shop/files/frame2-cover-black-01_600x800.jpg?v=1727739299",
+      "sourceUrl": "https://us.manage.myskylight.com/products/skylight-frame-2-cover-black",
+      "credit": "Skylight",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "nixplay-w10p",
+    "official": [
+      {
+        "title": "Nixplay Classic 10.1″ 官方商品页",
+        "url": "https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart · Nixplay W10P 黑色款",
+        "url": "https://www.walmart.com/ip/1342178596",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "商品页列 W10P，由 Nixplay 销售、Walmart 履约。"
+      }
+    ],
+    "image": {
+      "url": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W10PM_a75452da-2b15-42f2-96a8-cc00c83953ff.png?v=1775545645&width=1600",
+      "sourceUrl": "https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame",
+      "credit": "Nixplay",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "nixplay-w10k",
+    "official": [
+      {
+        "title": "Nixplay Modern 10.1″ 官方商品页",
+        "url": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart · Nixplay W10K 白色款",
+        "url": "https://www.walmart.com/ip/977797159",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "商品页列 W10K 白色及加购；由 Nixplay 销售、Walmart 履约。"
+      }
+    ],
+    "image": {
+      "url": "https://www.nixplay.com/cdn/shop/files/01_Box_frame__W10K_Black_Silver.png?v=1776130788&width=1600",
+      "sourceUrl": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
+      "credit": "Nixplay",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "nixplay-w15p",
+    "official": [
+      {
+        "title": "Nixplay Big Classic 15.6″ 官方商品页",
+        "url": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Best Buy · Nixplay W15P 15.6 英寸",
+        "url": "https://www.bestbuy.com/product/nixplay-15-6-inch-digital-picture-frame-big-touch-screen-display-securely-share-photos-videos-via-email-or-app/CLXJPJ7CTZ/sku/12596361",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "零售产品页核对 W15P 型号，库存按购买地址。"
+      },
+      {
+        "title": "Walmart · Nixplay 商品目录",
+        "url": "https://www.walmart.com/browse/photo-center/digital-photo-frames/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Nixplay 分类页列出同系列 15.6 英寸黑框款，需核对具体页面和收货地。"
+      }
+    ],
+    "image": {
+      "url": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W15P_ee4a8487-234d-4ed3-8df2-531982f0bea2.png?v=1767604271&width=1600",
+      "sourceUrl": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
+      "credit": "Nixplay",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "pix-star-lux-10",
+    "official": [
+      {
+        "title": "Pix-Star LUX 10 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pix-Star 官方渠道",
+        "url": "https://shop.pix-star.com/products/lux-10-wi-fi-cloud-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国官方商品页可加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://api.pix-star.com/frontend/images/photo_cadre_lux10.webp",
+      "sourceUrl": "https://api.pix-star.com/frames",
+      "credit": "Pix-Star",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "pix-star-lux-15",
+    "official": [
+      {
+        "title": "Pix-Star LUX 15 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/collections/pix-star-products/products/lux-15-wi-fi-cloud-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pix-Star 官方渠道",
+        "url": "https://shop.pix-star.com/collections/pix-star-products/products/lux-15-wi-fi-cloud-digital-photo-frame",
+        "market": "美国",
+        "status": "preorder",
+        "note": "美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。"
+      }
+    ],
+    "image": {
+      "url": "https://api.pix-star.com/frontend/images/photo_cadre_lux15.webp",
+      "sourceUrl": "https://api.pix-star.com/frames",
+      "credit": "Pix-Star",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "pix-star-lux-17",
+    "official": [
+      {
+        "title": "Pix-Star LUX 17 英寸美国官方商城",
+        "url": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pix-Star 官方渠道",
+        "url": "https://shop.pix-star.com/products/lux-17-wi-fi-cloud-digital-photo-frame",
+        "market": "美国",
+        "status": "preorder",
+        "note": "美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。"
+      }
+    ],
+    "image": {
+      "url": "https://api.pix-star.com/frontend/images/photo_cadre_lux17.webp",
+      "sourceUrl": "https://api.pix-star.com/frames",
+      "credit": "Pix-Star",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "photospring-lite-10",
+    "official": [
+      {
+        "title": "PhotoSpring Lite 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-lite-10-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-lite-10-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://photospring.com/cdn/shop/files/PS-WB-168-1a.jpg?v=1764786826&width=1200",
+      "sourceUrl": "https://photospring.com/products/photospring-lite-10-frame",
+      "credit": "PhotoSpring",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "photospring-classic-10",
+    "official": [
+      {
+        "title": "PhotoSpring Classic 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-10-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-10-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/816uplXZHkL._AC_SL1500_.jpg",
+      "sourceUrl": "https://photospring.com/products/photospring-10-frame",
+      "credit": "PhotoSpring",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "photospring-view-10",
+    "official": [
+      {
+        "title": "PhotoSpring View Battery Powered 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://photospring.com/cdn/shop/files/PS-WB-168-2a.jpg?v=1762895398",
+      "sourceUrl": "https://photospring.com/products/photospring-view-10-digital-frame",
+      "credit": "PhotoSpring",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "arzopa-d10",
+    "official": [
+      {
+        "title": "Arzopa D10 官方商品页",
+        "url": "https://www.arzopa.com/products/d10-gold",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/d10-gold",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · Arzopa D10 香槟金品牌批发",
+        "url": "https://www.alibaba.com/product-detail/Arzopa-D10-Champagne-Gold-10-1_1600940442594.html",
+        "note": "供应商为 SHENZHEN ARZOPA TECHNOLOGY INCORPORATED COMPANY，商品明确写有 Arzopa D10 香槟金 10.1 英寸。批量采购条件按报价。"
+      }
+    ],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d10-champagne-gold-101-digital-photo-frame-2273940.png?v=1788840555&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/d10-gold",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "arzopa-d14",
+    "official": [
+      {
+        "title": "Arzopa D14 官方商品页",
+        "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d14-14-digital-photo-frame-9953211.jpg?v=1788840555&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "arzopa-d14-pro",
+    "official": [
+      {
+        "title": "Arzopa D14 Pro 官方商品页",
+        "url": "https://www.arzopa.com/products/d14-pro",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/d14-pro",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d14-pro-14-2k-digital-photo-frame-3436964.webp?v=1788849967&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/d14-pro",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "arzopa-d15",
+    "official": [
+      {
+        "title": "Arzopa D15 官方商品页",
+        "url": "https://global.arzopa.com/products/d15-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://global.arzopa.com/products/d15-digital-photo-frame",
+        "market": "欧洲",
+        "status": "needs_check",
+        "note": "欧洲品牌商品页同时展示加购与缺货文案，具体库存待复核。"
+      }
+    ],
+    "image": {
+      "url": "https://global.arzopa.com/cdn/shop/files/img_v3_0214o_0498529a-d36a-49fe-88b2-75ca9dace41g.png?v=1789034293&width=1254",
+      "sourceUrl": "https://global.arzopa.com/products/d15-digital-photo-frame",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "loop-10",
+    "official": [
+      {
+        "title": "Loop Loop 10.1″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-10",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Loop 官方渠道",
+        "url": "https://www.loopfamily.com/products/loop-10",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-10_landscape_tile_1600.jpg?v=1793730953",
+      "sourceUrl": "https://www.loopfamily.com/products/loop-10",
+      "credit": "Loop",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "loop-pro-11",
+    "official": [
+      {
+        "title": "Loop Loop Pro 11″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-11",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Loop 官方渠道",
+        "url": "https://www.loopfamily.com/products/loop-pro-11",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-11_landscape_tile_1600.jpg?v=1793730953",
+      "sourceUrl": "https://www.loopfamily.com/products/loop-pro-11",
+      "credit": "Loop",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "loop-pro-15",
+    "official": [
+      {
+        "title": "Loop Loop Pro 15.6″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-15",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Loop 官方渠道",
+        "url": "https://www.loopfamily.com/products/loop-pro-15",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-15_landscape_tile_1600.jpg?v=1793730894",
+      "sourceUrl": "https://www.loopfamily.com/products/loop-pro-15",
+      "credit": "Loop",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "dragon-touch-modern-10-charm",
+    "official": [
+      {
+        "title": "Dragon Touch Modern 10 Charm 10.1″ 16GB 美国官方商品页",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/Modern10Charm-00.jpg?v=1777519656&width=2000",
+      "sourceUrl": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "dragon-touch-10-1-32gb",
+    "official": [
+      {
+        "title": "Dragon Touch WiFi Touch Screen 10.1″ 32GB 美国官方商品页",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/20251113-021210.png?v=1777519546&width=1500",
+      "sourceUrl": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame-32gb",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "dragon-touch-classic-15",
+    "official": [
+      {
+        "title": "Dragon Touch Classic 15 15.6″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/20251112-005508.png?v=1777519555&width=2000",
+      "sourceUrl": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "dragon-touch-classic-10-elite",
+    "official": [
+      {
+        "title": "Dragon Touch Classic 10 Elite 10″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/1_aedb73c1-50c5-4d02-96f9-a954bd39584f.png?v=1777519434&width=1785",
+      "sourceUrl": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "dragon-touch-classic-21-5",
+    "official": [
+      {
+        "title": "Dragon Touch Classic 21 21.5″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Dragon Touch 美国官网标记 Sold out，尚未验证其他销售方现货。"
+      }
+    ],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/01_08c32924-5801-48f1-affa-a9e4f9f308b9.jpg?v=1725519851&width=1200",
+      "sourceUrl": "https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram",
+      "credit": "Dragon Touch",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "pexar-2k-11",
+    "official": [
+      {
+        "title": "Pexar 2K 11″ 官方商品页",
+        "url": "https://pexar.com/products/11-inch-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/11-inch-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Featured_Products_11_Black_2_2x_7bc10d04-ce8c-43fc-a5c7-2ce585f8c8e0.webp?v=1772617425",
+      "sourceUrl": "https://pexar.com/products/11-inch-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "pexar-vivkeep-pro-11",
+    "official": [
+      {
+        "title": "Pexar VivKeep Pro 11″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-11",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Vivkeep_Pro_11.webp?v=1780913084",
+      "sourceUrl": "https://pexar.com/products/pexar-vivkeep-pro-11",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "pexar-vivkeep-pro-125",
+    "official": [
+      {
+        "title": "Pexar VivKeep Pro 12.5″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Pexar_Vivkeep_12.5_4x_dbdab607-9ecc-40a8-9363-e28798082f2d.webp?v=1787635519",
+      "sourceUrl": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "pexar-starlight-156",
+    "official": [
+      {
+        "title": "Pexar Starlight 15.6″ 官方商品页",
+        "url": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/15.6.png?v=1774431471",
+      "sourceUrl": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "pexar-terra-101",
+    "official": [
+      {
+        "title": "Pexar Terra 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      },
+      {
+        "title": "Amazon 美国 · Pexar Terra 10.1″",
+        "url": "https://www.amazon.com/dp/B0FY2YJTJS",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "由品牌产品页指向的 Amazon 商品，库存与销售商以结账页面为准。"
+      }
+    ],
+    "image": {
+      "url": "https://pexar.com/cdn/shop/files/pexar-christmas-terra-10-1-plain.webp?v=1794796389&width=1600",
+      "sourceUrl": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "pexar-frame-101",
+    "official": [
+      {
+        "title": "Pexar Frame 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/10-1-digital-picture-frame",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Pexar 美国商品目录列价，但未在型号商品页确认直购库存。"
+      }
+    ],
+    "image": {
+      "url": "https://pexar.com/cdn/shop/files/10.1.jpg?v=1762485004&width=1600",
+      "sourceUrl": "https://pexar.com/products/10-1-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aluratek-aws217f",
+    "official": [
+      {
+        "title": "Aluratek AWS217F 美国官方商品页",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-17-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-17-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-17-inch-dual-band-ips-touchscreen-wifi-digital-photo-frame-auto-rotation-motion-sensor-32gb-main-min.jpg?v=1754948664&width=2000",
+      "sourceUrl": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-17-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws215f",
+    "official": [
+      {
+        "title": "Aluratek AWS215F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-auto-rotation-motion-sensor-32gb-main-hoirzontal-min.jpg?v=1754522802&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-auto-rotation-and-32gb-built-in-memory-15-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-ashdpf13f",
+    "official": [
+      {
+        "title": "Aluratek ASHDPF13F 美国官方商品页",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-lcd-display-and-16gb-built-in-memory-13-3-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-lcd-display-and-16gb-built-in-memory-13-3-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-13-inch-distressed-wood-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754498556&width=2000",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-lcd-display-and-16gb-built-in-memory-13-3-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws210f",
+    "official": [
+      {
+        "title": "Aluratek AWS210F 美国官方商品页",
+        "url": "https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/10.1-inch-WiFi-Digital-Photo-Frame-with-Touchscreen-IPS-LCD-Display-and-16GB-Built-in-Memory-Main-min.jpg?v=1782855365&width=2000",
+      "sourceUrl": "https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-ackws10f",
+    "official": [
+      {
+        "title": "Aluratek ACKWS10F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-32gb-built-in-memory",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-32gb-built-in-memory",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-lcd-touchscreen-wifi-digital-photo-frame-32gb-main-min.jpg?v=1752538334&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-32gb-built-in-memory",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws10f",
+    "official": [
+      {
+        "title": "Aluratek AWS10F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751476543&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-awdmpf110f",
+    "official": [
+      {
+        "title": "Aluratek AWDMPF110F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      },
+      {
+        "title": "B&H 美国 · Aluratek AWDMPF110F",
+        "url": "https://www.bhphotovideo.com/c/product/1503513-REG/aluratek_awdmpf110f_10_wifi_digital_photo.html",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国经销商列为 In Stock。据品牌和各零售商的公开资料，同型号还有内存不同的批次，下单前应确认容量。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-motion-sensor-32gb-main-min.jpg?v=1751478827&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aluratek-ashdpwm10s",
+    "official": [
+      {
+        "title": "Aluratek ASHDPWM10S 美国官方商品页",
+        "url": "https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-8gb-main-min.jpg?v=1751582555&width=2000",
+      "sourceUrl": "https://aluratek.com/products/10-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws09f",
+    "official": [
+      {
+        "title": "Aluratek AWS09F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-9-inch-touchscreen-wifi-digital-photo-frame-motion-sensor-16gb-main-min.jpg?v=1751330046&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws08f",
+    "official": [
+      {
+        "title": "Aluratek AWS08F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-16gb-built-in-memory-8-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-16gb-built-in-memory-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-touchscreen-wifi-digital-photo-frame-auto-rotation-16gb-main-min.jpg?v=1751329291&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-16gb-built-in-memory-8-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-awdmpf8bb",
+    "official": [
+      {
+        "title": "Aluratek AWDMPF8BB 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751329420&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-ashdpwm8s",
+    "official": [
+      {
+        "title": "Aluratek ASHDPWM8S 美国官方商品页",
+        "url": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-touchscreen-wifi-digital-photo-frame-auto-rotation-8gb-main-min.jpg?v=1751329918&width=2000",
+      "sourceUrl": "https://aluratek.com/products/8-wifi-touchscreen-digital-photo-frame-with-auto-rotation-and-8gb-built-in-memory",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-awdmpf107f",
+    "official": [
+      {
+        "title": "Aluratek AWDMPF107F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-7-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-7-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-7-inch-ips-touchscreen-wifi-digital-photo-frame-8gb-main-min.jpg?v=1751327251&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-7-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws15f",
+    "official": [
+      {
+        "title": "Aluratek AWS15F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      },
+      {
+        "title": "Best Buy 美国 AWS15F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-15-6-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX954F",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国零售商品页，实际履约和库存按收货地址。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754520696&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-aws13f",
+    "official": [
+      {
+        "title": "Aluratek AWS13F 美国官方商品页",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      },
+      {
+        "title": "Best Buy 美国 AWS13F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-13-5-3k-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX9VX2/sku/11079005",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国零售商品页，实际履约和库存按收货地址。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-13-inch-dual-band-3k-touchscreen-wifi-digital-photo-frame-light-sensor-32gb-main-min.jpg?v=1757976752&width=2000",
+      "sourceUrl": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-ashdpf10f",
+    "official": [
+      {
+        "title": "Aluratek ASHDPF10F 美国官方商品页",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/10-inch-Distressed-wood-wifi-digital-Photo-Frame-with-touchscreen-IPS-16GB-built-in-Main-min_5f642070-f2bb-4113-a91d-bab57f6810ce.jpg?v=1764724423&width=2000",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "aluratek-ashdpf210f",
+    "official": [
+      {
+        "title": "Aluratek ASHDPF210F 美国官方商品页",
+        "url": "https://aluratek.com/products/silver-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/silver-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      }
+    ],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-silver-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751477559&width=2000",
+      "sourceUrl": "https://aluratek.com/products/silver-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "familink-4g-10",
+    "official": [
+      {
+        "title": "Familink 美国官方 4G 相框商城",
+        "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      },
+      {
+        "title": "Familink 品牌官网",
+        "url": "https://www.familink.io/en/pricing/",
+        "scope": "brand",
+        "note": "品牌销售范围和服务资费。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Familink 官方渠道",
+        "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://shop.familink.io/wp-content/uploads/2017/05/USA_F10_produit-1.jpg",
+      "sourceUrl": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+      "credit": "Familink",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "familink-4g-7",
+    "official": [
+      {
+        "title": "Familink 欧洲官方商城",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      },
+      {
+        "title": "Familink 品牌官网",
+        "url": "https://www.familink.io/en/pricing/",
+        "scope": "brand",
+        "note": "品牌销售范围和服务资费。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Familink 官方渠道",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "market": "欧洲",
+        "status": "needs_check",
+        "note": "欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://shop.familinkframe.com/wp-content/uploads/2017/05/Presentation-du-cadre-photo-Familink.png",
+      "sourceUrl": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+      "credit": "Familink",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "homture-magic-frame-classic-101",
+    "official": [
+      {
+        "title": "Homture Magic Frame Classic 美国商品页",
+        "url": "https://homture.com/products/classic-magic-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Homture 官方渠道",
+        "url": "https://homture.com/products/classic-magic-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img-va.myshopline.com/image/store/1757578740244/-2-1.jpg?h=2000&q=80&w=2000",
+      "sourceUrl": "https://homture.com/products/classic-magic-frame",
+      "credit": "Homture",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "homture-magic-frame-101",
+    "official": [
+      {
+        "title": "Homture Magic Frame 美国官方商品页",
+        "url": "https://store.homture.com/products/homture-magic-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Homture 官方渠道",
+        "url": "https://store.homture.com/products/homture-magic-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img-va.myshopline.com/image/store/1757578740244/20251209-103957.png?h=1200&q=80&w=1200",
+      "sourceUrl": "https://store.homture.com/products/homture-magic-frame",
+      "credit": "Homture",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "amivo-ai-frame-101",
+    "official": [
+      {
+        "title": "Amivo AI 相框官方下单页",
+        "url": "https://amivoframe.com/products/amivo-smart-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amivo 官方渠道",
+        "url": "https://amivoframe.com/products/amivo-smart-digital-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://amivoframe.com/cdn/shop/files/200KB_72c9e5da-c775-4eaa-a74f-d6eb3e686fc3.jpg?v=1794219755&width=1445",
+      "sourceUrl": "https://amivoframe.com/products/amivo-smart-digital-frame",
+      "credit": "Amivo",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "simply-smart-home-gallery-101",
+    "official": [
+      {
+        "title": "Simply Smart Home PhotoShare Gallery 10.1″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/gallery_midnight-black_silo-front_02-scaled-100x100.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应商品页产品图。"
+    }
+  },
+  {
+    "id": "simply-smart-home-myluma-7",
+    "official": [
+      {
+        "title": "Simply Smart Home MyLuma LED PhotoShare 7″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/myluma/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/myluma/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌店列为促销机型，商品页提供购买入口；公开文本未展示金额。"
+      }
+    ],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/01_myluma_white-lightning_silo-front-scaled.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/myluma/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "simply-smart-home-resin-10",
+    "official": [
+      {
+        "title": "Simply Smart Home PhotoShare Resin 10″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2023/11/10in-cloud-white_silo-front_01-scaled.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "simply-smart-home-photoshare-original-8",
+    "official": [
+      {
+        "title": "Simply Smart Home 原版 PhotoShare 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Simply Smart Home 原版系列品牌商城标缺货。"
+      }
+    ],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2021/09/simply-smart-home_photoshare-frame_black_8-inch_white-matte.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "brookstone-photoshare-101",
+    "channels": [
+      {
+        "title": "Walmart Brookstone PhotoShare v2 美国商品页",
+        "url": "https://www.walmart.com/ip/17241870721",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Simply Smart Home Brookstone PhotoShare 系列页",
+        "url": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
+        "scope": "model",
+        "note": "PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Brookstone-10-1-WiFi-Digital-Photo-Frame-Send-Photo-Video-Phone-Digital-Picture-Frame-Free-PhotoShare-Frame-v2-app-End-to-End-Encryption-Quick-Easy-S_69b67613-39eb-4a1f-9ee1-531d21c89b2d.36cb04ce97ec059214fe6b3a67637328.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/17241870721",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "brookstone-photoshare-14",
+    "channels": [
+      {
+        "title": "Office Depot 美国 Brookstone 14 英寸零售商品页",
+        "url": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Office Depot 有零售报价，公开快照未确认当前在线库存。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Simply Smart Home Brookstone PhotoShare 系列页",
+        "url": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
+        "scope": "model",
+        "note": "PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。"
+      }
+    ],
+    "image": {
+      "url": "https://media.officedepot.com/images/f_auto%2Cq_auto%2Ce_sharpen%2Ch_450/products/8924099/8924099_o51_et_7862629/8924099",
+      "sourceUrl": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+      "credit": "Office Depot",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aeezo-aimor-101",
+    "official": [
+      {
+        "title": "AEEZO 10.1 英寸 AiMOR 美国官网",
+        "url": "https://aeezo.com/products/10-1-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AEEZO 官方渠道",
+        "url": "https://aeezo.com/products/10-1-digital-picture-frame",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌产品页公开列价，但库存模板同时显示有货、预购和无货，实际可售状态待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://aeezo.com/cdn/shop/files/71dRBhjR34L._AC_SL1500.jpg?v=1782117022&width=720",
+      "sourceUrl": "https://aeezo.com/products/10-1-digital-picture-frame",
+      "credit": "AEEZO",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aeezo-frameo-101",
+    "channels": [
+      {
+        "title": "Walmart AEEZO 10.1 英寸 Frameo 白款",
+        "url": "https://www.walmart.com/ip/5383891229",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国商品页显示白色 16GB 款缺货；销售商为 KAPOLAND TRADING，Walmart 配送。"
+      }
+    ],
+    "official": [
+      {
+        "title": "AEEZO 品牌官网",
+        "url": "https://aeezo.com/",
+        "scope": "brand",
+        "note": "品牌网站。此配置的同型号官方商品页待核。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/AEEZO-10-1-Inch-WiFi-Digital-Picture-Frame-IPS-Touch-Screen-Smart-Cloud-Photo-Frame-16GB-Storage-Auto-Rotate-Easy-Setup-Share-Photos-Videos-via-Frame_fc1394f8-533f-4473-b501-0c0908c21d1d.a87f715198efa07e3ba6a315802da807.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/5383891229",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aeezo-aimor-156",
+    "channels": [
+      {
+        "title": "Walmart 美国 AEEZO 15.6 英寸商品页",
+        "url": "https://www.walmart.com/ip/5386446235",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Walmart 美国品牌相框分类有销售入口，库存随收货地址变化。"
+      }
+    ],
+    "official": [
+      {
+        "title": "AEEZO 品牌官网",
+        "url": "https://aeezo.com/",
+        "scope": "brand",
+        "note": "品牌网站。此配置的同型号官方商品页待核。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/AEEZO-15-6-Inch-Large-Digital-Photo-Frame-Full-HD-IPS-Touchscreen-32GB-Storage-WiFi-Photo-Frame-Share-Photos-Videos-via-Aimor-App-Perfect-Gift-Mother_6d18d7ed-c079-4759-9e84-5aa1d4c1f2fd.67be3844f587d9d8d09e8c0f5a92e68a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/5386446235",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "radioshack-6301722",
+    "official": [
+      {
+        "title": "RadioShack 6301722 美国官方商品页",
+        "url": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "RadioShack 官方渠道",
+        "url": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.radioshack.com/media/catalog/product/i/n/infografi_a_6301722-_1.jpg",
+      "sourceUrl": "https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p",
+      "credit": "RadioShack",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "aluratek-aft11f",
+    "official": [
+      {
+        "title": "Aluratek 官方 AFT11F 产品介绍",
+        "url": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "B&H 美国 AFT11F 商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1750149-REG/aluratek_aft11f_11_6_wifi_digital_photo.html",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "现有美国零售产品页面及品牌支持，当前新机库存或成交价待核验。"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0721/5395/6674/files/AFT11F_Environment2.jpg?v=1724437486",
+      "sourceUrl": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
+      "credit": "Aluratek",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "canupdog-frameo-16",
+    "channels": [
+      {
+        "title": "Walmart 美国 · Canupdog 16 英寸 Frameo",
+        "url": "https://www.walmart.com/ip/2875928392",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "商品页核对 16 英寸黑框、32GB 和 Frameo，库存按收货地。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Canupdog 品牌官网",
+        "url": "https://www.canupdog.org/",
+        "scope": "brand",
+        "note": "品牌网站描述 16 英寸、大尺寸 32GB 相框；需按各渠道确认应用版本。"
+      }
+    ],
+    "image": {
+      "url": "https://www.canupdog.org/wp-content/uploads/Canupdog-16-Inch-Large-Digital-Picture-Frame.webp",
+      "sourceUrl": "https://www.canupdog.org/",
+      "credit": "Canupdog",
+      "note": "品牌站展示该系列 16 英寸机身，具体应用版本看零售渠道。"
+    }
+  },
+  {
+    "id": "nusican-frameo-156-64gb",
+    "channels": [
+      {
+        "title": "Walmart 美国 NUSICAN 商品页",
+        "url": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Walmart 美国线上商品页有报价和配送入口，实际库存按地址。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 15.6 英寸 64GB Frameo 同规格供货",
+        "url": "https://www.alibaba.com/product-detail/15-6-Inch-WiFi-Frameo-Digital_1601089002772.html",
+        "note": "挂售资料列 15.6 英寸 FHD IPS、64GB 与 Frameo。该商品是询价线索，尚无 NUSICAN 同厂证据。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Frameo-digital-Photo-Frame_bdcd5d79-4ec6-460d-b796-53f381303990.a228f98f42061338c253468dc49c57d0.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+      "sourceUrl": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "arktronic-frameo-215",
+    "channels": [
+      {
+        "title": "Walmart 美国 · Arktronic 21.5 英寸黑色",
+        "url": "https://www.walmart.com/ip/18443569665",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页对应同型号规格，库存按收货地。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 21.5 英寸 32GB Frameo 同规格供货",
+        "url": "https://www.alibaba.com/product-introduction/21-5-Inch-WiFi-Cloud-Picture_1601248588805.html",
+        "note": "供应商品列 21.5 英寸 1920×1080、IPS 触控、32GB、Frameo。外壳、固件及代工关系需要供应商核对。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Arktronic-FRAMEO-21-5-inch-Digital-Photo-Frame-1920-x-1080-Touchscreen-32GB-Black_198b4081-d7d8-4f48-ba95-1346a8e5feee.dbf2e4c7370492a36aff1cc4b2d56b7f.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/18443569665",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "sbusfgt-frameo-156",
+    "channels": [
+      {
+        "title": "Walmart 美国 SBUSFGT 商品页",
+        "url": "https://www.walmart.com/ip/17082807825",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 15.6 英寸 32GB Frameo 同规格供货",
+        "url": "https://germany.alibaba.com/product-detail/32GB-Large-Size-Digital-Photo-Frame_1601894108198.html",
+        "note": "同样标注 15.6 英寸 1920×1080、32GB、Frameo，平台型号为 SJD-156F-LABS。尚无两者代工关系证据。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/SBUSFGT-Frameo-15-6-Inch-Digital-Photo-Frame-WiFi-Enabled-with-32GB-Storage-HD-IPS-Touch-Screen-for-Family-Gift-Home-Decoration_c350f5f9-0a02-4b2e-acf4-71064e526754.255866f47bb80b13fa669dec4fde937a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/17082807825",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "cozyla-frame-10",
+    "official": [
+      {
+        "title": "Cozyla Frame 10 美国官方商品页",
+        "url": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Cozyla 官方渠道",
+        "url": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.cozyla.com/cdn/shop/files/Cozyla_digital_photo_frame_cb8b1d8d-c8a5-4439-babc-9e367b8a1fdd.webp?v=1793325893&width=1720",
+      "sourceUrl": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+      "credit": "Cozyla",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "cozyla-frame-17",
+    "official": [
+      {
+        "title": "Cozyla Frame 17 美国官方商品页",
+        "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Cozyla 官方渠道",
+        "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.cozyla.com/cdn/shop/files/Cozyla_digital_picture_frame_43ac6dc2-fb9f-4ef9-96ba-71d8c4f03175.webp?v=1793583986&width=1720",
+      "sourceUrl": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+      "credit": "Cozyla",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "cozyla-frame-32",
+    "official": [
+      {
+        "title": "Cozyla Frame 32 美国官方商品页",
+        "url": "https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Cozyla 官方渠道",
+        "url": "https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.cozyla.com/cdn/shop/files/Cozyla_digital_32-inch_frame_d0fc7a6f-e584-4064-a649-4342d3c52dc6.webp?v=1793326257&width=1720",
+      "sourceUrl": "https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame",
+      "credit": "Cozyla",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "myfirst-frame-clario",
+    "official": [
+      {
+        "title": "myFirst Frame Clario 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://us.myfirst.tech/cdn/shop/files/imgi_19_cd5a55c7-6ac1-4d30-8023-f3744283e3fa.png?v=1774346137&width=1946",
+      "sourceUrl": "https://us.myfirst.tech/products/myfirst-frame-clario",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "myfirst-frame-live",
+    "official": [
+      {
+        "title": "myFirst Frame Live 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-live",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-live",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商品页含 Sold out 和加购文案，须按变体和收货地确认库存。"
+      }
+    ],
+    "image": {
+      "url": "https://shop.myfirst.tech/cdn/shop/files/FrameLive_01.jpg?v=1731468922&width=533",
+      "sourceUrl": "https://shop.myfirst.tech/collections/digital-photo-frame",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "myfirst-frame-doodle",
+    "official": [
+      {
+        "title": "myFirst Frame Doodle 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商品页含 Sold out 和加购文案，须按变体和收货地确认库存。"
+      }
+    ],
+    "image": {
+      "url": "https://us.myfirst.tech/cdn/shop/files/framedoodle3.jpg?v=1713915454&width=1946",
+      "sourceUrl": "https://us.myfirst.tech/products/myfirst-frame-doodle",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "apolosign-neon-101",
+    "official": [
+      {
+        "title": "Apolosign 美国 Neon Light 官方商品页",
+        "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Apolosign 官方渠道",
+        "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.apolosign.com/cdn/shop/files/10.1NeonPhotoFrame_PI01_02c491c8-ac3f-47d1-8441-51c4b1b98b87.webp?v=1749698072&width=1600",
+      "sourceUrl": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+      "credit": "Apolosign",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "proscan-elite-pedpf1400",
+    "channels": [
+      {
+        "title": "Walmart 美国 Proscan Elite 商品页",
+        "url": "https://www.walmart.com/ip/7772400285",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Proscan 品牌官网",
+        "url": "https://www.proscan-brand.com/en-US/index.html",
+        "scope": "brand",
+        "note": "PEDPF1400 的型号说明书列为 Proscan 品牌网站。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Proscan-Elite-14-1-Wi-Fi-Digital-Picture-Frame-Send-Photos-Videos-Instantly-via-the-Free-Frameo-App-PEDPF1400-Black_2d9c46f5-ca06-497d-a759-fa8c7343015a.c8b7f4b6c9f38a78a08b8ec02e952bff.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/7772400285",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "rca-uhale-101",
+    "channels": [
+      {
+        "title": "Walmart 美国 RCA Uhale 商品页",
+        "url": "https://www.walmart.com/ip/17528705141",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/RCA-10-1-WiFi-Digital-Photo-Frame_5792e141-2d8c-4b0d-8254-cd17eba54049.34b6ae9185f3a9151f13a77968ae55d8.jpeg?odnBg=FFFFFF&odnHeight=576&odnWidth=576",
+      "sourceUrl": "https://www.walmart.com/ip/17528705141",
+      "credit": "Walmart",
+      "note": "对应商品页产品图。"
+    },
+    "official": [
+      {
+        "title": "RCA 美国品牌官网",
+        "url": "https://global.rca.com/us_en",
+        "scope": "brand",
+        "note": "品牌入口，同款相框的官方型号页待核。"
+      }
+    ]
+  },
+  {
+    "id": "sonicgrace-sdpf10s",
+    "official": [
+      {
+        "title": "Sonicgrace SDPF10S 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Sonicgrace 官方渠道",
+        "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/10s_01.jpg?v=1786013587&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+      "credit": "Sonicgrace",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "eco4life-cpf2210",
+    "official": [
+      {
+        "title": "eco4life CPF2210 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "eco4life 官方渠道",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/21.5_01.jpg?v=1739295449&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+      "credit": "eco4life",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
+  {
+    "id": "huessen-color-epaper-133",
+    "official": [
+      {
+        "title": "Huessen 13.3 英寸电子纸美国商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Huessen 官方渠道",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/8caae086-4edb-4435-aa94-6c661d6a83e7.png?v=1790729172&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+      "credit": "Huessen",
+      "note": "对应型号的商品图库图片。"
+    }
+  }
+]

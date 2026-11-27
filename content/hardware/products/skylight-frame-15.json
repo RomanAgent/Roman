@@ -13,6 +13,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Skylight Frame 15″ 美国官方商品页",
+        "url": "https://myskylight.com/products/the-skylight-frame-15/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://myskylight.com/products/the-skylight-frame-15/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1353/3805/files/Frame-15-PDP-1.jpg?v=1702920185",
+      "sourceUrl": "https://myskylight.com/products/the-skylight-frame-15/",
+      "credit": "Skylight",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "适合客厅等远距离看图；同系列的大屏让聚会合照更易辨认。",
   "officialUrl": "https://myskylight.com/products/the-skylight-frame-15/",
   "status": "on_sale",

@@ -13,6 +13,33 @@
     "priceAmount": 399,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Astra 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/ASTRA_MOONSTONE/schema-c20ab42af82a0e48b1cb7c4c86a8b9566751b5ec928aac389ff02005469d688e.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
+      "credit": "Aura",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "相比 Aspen，价格差主要体现于水晶装饰与专用支架，适合婚礼礼赠及陈设。",
   "officialUrl": "https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US",
   "status": "on_sale",

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://inkposter.com/products/inkposter-affresco-31-5>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://inkposter.com/cdn/shop/files/InkPoster_Affresco_31.5.png?height=390&v=1784644827&width=390>) · [InkPoster](<https://inkposter.com/products/inkposter-affresco-31-5>)。从相应型号主图图库核对。
+
+- [InkPoster Affresco 31.5″ 官方商品页](<https://inkposter.com/products/inkposter-affresco-31-5>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [InkPoster 官方商店](<https://inkposter.com/products/inkposter-affresco-31-5>) · 美国 · 在售。美国品牌商店商品可入购物车。
+
 ## 相框规格
 
 - 形态：电子纸相框

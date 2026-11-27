@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://fotostream.com.au/cdn/shop/files/1-HNTECH02-Front-Elevation_Oak.jpg?v=1694745867&width=416>) · [FotoStream](<https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white>)。从相应型号主图图库核对。
+
+- [FotoStream 10.1″ Wi-Fi 三边框版](<https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [FotoStream 当地零售商页面](<https://www.harveynorman.com.au/fotostream-10-1-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html>) · 澳大利亚 · 在售。澳洲 Harvey Norman 商品页可加购，品牌目录部分款标为售罄。
+
 ## 相框规格
 
 - 形态：联网相框

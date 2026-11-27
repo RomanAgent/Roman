@@ -13,6 +13,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Loop Loop Pro 15.6″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-15",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Loop 官方渠道",
+        "url": "https://www.loopfamily.com/products/loop-pro-15",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-15_landscape_tile_1600.jpg?v=1793730894",
+      "sourceUrl": "https://www.loopfamily.com/products/loop-pro-15",
+      "credit": "Loop",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "适用于在多人空间显示多个共享相册，局域网断开时仍可看已有内容。",
   "officialUrl": "https://www.loopfamily.com/products/loop-pro-15",
   "status": "needs_check",

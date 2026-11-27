@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.walmart.com/ip/17241870721>)
+- [产品资料 / 购买渠道](<https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/Brookstone-10-1-WiFi-Digital-Photo-Frame-Send-Photo-Video-Phone-Digital-Picture-Frame-Free-PhotoShare-Frame-v2-app-End-to-End-Encryption-Quick-Easy-S_69b67613-39eb-4a1f-9ee1-531d21c89b2d.36cb04ce97ec059214fe6b3a67637328.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/17241870721>)。对应型号的商品图库图片。
+
+- [Simply Smart Home Brookstone PhotoShare 系列页](<https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/>) · 厂商型号资料。PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。
+
+- [Walmart Brookstone PhotoShare v2 美国商品页](<https://www.walmart.com/ip/17241870721>) · 美国 · 待复核。美国 Walmart 有公开零售商品资料，当前成交价格和库存待核验。
 
 ## 相框规格
 

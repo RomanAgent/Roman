@@ -14,6 +14,46 @@
     "priceAmount": 690,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=62",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1012w-10-inch-wifi-touchscreen-photo-frame-wood",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。"
+      },
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=62",
+        "market": "中国台湾",
+        "status": "preorder",
+        "note": "香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/06/29/a18201c5bea251930eba46c7036e3cb8.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=62",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "桌面尺寸与木色外观兼顾家居摆放，Google 服务可用性按地区核实。",
   "officialUrl": "https://www.kodak.tw/product/product&product_id=62",
   "status": "on_sale",

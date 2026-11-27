@@ -14,6 +14,33 @@
     "priceAmount": 119.01,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 10X WiFi 官网",
+        "url": "https://braun-germany.de/de/digiframes-wifi/503-braun-digiframe-10x-wifi.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "BRAUN Photo Technik 官方商店",
+        "url": "https://braun-germany.de/de/digiframes-wifi/503-braun-digiframe-10x-wifi.html",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://braun-germany.de/1452-home_default/braun-digiframe-10x-wifi.jpg",
+      "sourceUrl": "https://braun-germany.de/de/digiframes-wifi/503-braun-digiframe-10x-wifi.html",
+      "credit": "BRAUN Photo Technik",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "像素密度高于同门 1019，价差主要体现为近看细节。",
   "officialUrl": "https://braun-germany.de/de/digiframes-wifi/503-braun-digiframe-10x-wifi.html",
   "status": "on_sale",

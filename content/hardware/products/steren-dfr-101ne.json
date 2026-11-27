@@ -14,6 +14,40 @@
     "priceAmount": 1249,
     "currency": "MXN"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Steren Portarretratos digital Wi-Fi 10″",
+        "url": "https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Mercado Libre 墨西哥 Steren 官方店",
+        "url": "https://www.mercadolibre.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas-color-blanco/p/MLM45442969",
+        "market": "墨西哥",
+        "status": "on_sale",
+        "note": "Steren 官方店条目标明 DFR-101NE 与下单选项。"
+      },
+      {
+        "title": "Steren 官方商店",
+        "url": "https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html",
+        "market": "墨西哥",
+        "status": "on_sale",
+        "note": "墨西哥官方商品页显示库存、可加入购物车及门店自提。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.steren.com.mx/media/catalog/product/cache/a68cd95282f629852e6b9e296b7a5618/d/f/dfr-101ne_x1x.jpg",
+      "sourceUrl": "https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html",
+      "credit": "Steren",
+      "note": "Steren DFR-101NE 的型号页面主图。"
+    }
+  },
   "tagline": "墨西哥本地售后渠道有明确型号与本地报价，适合对照匿名跨境机。",
   "officialUrl": "https://www.steren.com.mx/portaretratos-digital-wi-fi-de-10-pulgadas.html",
   "status": "on_sale",

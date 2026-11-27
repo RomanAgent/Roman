@@ -13,6 +13,33 @@
     "priceAmount": 4200,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkPoster Tela 40.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-tela-40-5",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkPoster 官方商店",
+        "url": "https://inkposter.com/products/inkposter-tela-40-5",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌商店商品页已显示可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://inkposter.com/cdn/shop/files/modern-architecture-art-poster-inkposter.png?height=372&v=1779695744&width=372",
+      "sourceUrl": "https://inkposter.com/products/inkposter-tela-40-5",
+      "credit": "InkPoster",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "在 A1 展示面积中维持纸感，可作豪宅或商业空间的陈设，安装难度随尺寸和重量上升。",
   "officialUrl": "https://inkposter.com/products/inkposter-tela-40-5",
   "status": "on_sale",

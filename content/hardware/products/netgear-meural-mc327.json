@@ -13,6 +13,33 @@
     "priceAmount": 699.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "NETGEAR Meural Canvas II MC327 官方商品页",
+        "url": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "NETGEAR 官方商店",
+        "url": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国官网显示该商品当前不可购买，并给出预计到货提示。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.netbridgetech.com.tw/wp-content/uploads/2020/07/Meural-Canvas-II%E9%BB%91.jpg",
+      "sourceUrl": "https://www.netbridgetech.com.tw/canvas-meural/",
+      "credit": "瀚錸科技 NetBridge",
+      "note": "中国台湾发行方在 MC327BL 黑色型号旁列出的产品图片。"
+    }
+  },
   "tagline": "大尺寸加哑光屏提高墙面画作感，购买前需要核实相应尺寸和框色库存。",
   "officialUrl": "https://store.netgear.com/MC327BL-100PAS.html?lang=en_US",
   "status": "needs_check",

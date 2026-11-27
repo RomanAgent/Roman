@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.mysimplysmarthome.com/shop/photoshare-frame/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.mysimplysmarthome.com/wp-content/uploads/2021/09/simply-smart-home_photoshare-frame_black_8-inch_white-matte.jpg>) · [Simply Smart Home](<https://www.mysimplysmarthome.com/shop/photoshare-frame/>)。对应型号的商品图库图片。
+
+- [Simply Smart Home 原版 PhotoShare 官方商品页](<https://www.mysimplysmarthome.com/shop/photoshare-frame/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Simply Smart Home 官方渠道](<https://www.mysimplysmarthome.com/shop/photoshare-frame/>) · 美国 · 待复核。Simply Smart Home 原版系列品牌商城标缺货。
+
 ## 相框规格
 
 - 形态：联网相框

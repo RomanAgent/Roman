@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.radioshack.com/media/catalog/product/i/n/infografi_a_6301722-_1.jpg>) · [RadioShack](<https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p>)。对应型号的商品图库图片。
+
+- [RadioShack 6301722 美国官方商品页](<https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [RadioShack 官方渠道](<https://www.radioshack.com/radioshack-10-1-digital-photo-frame-with-touchscreen-and-wi-fi-hd-1080p/p>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

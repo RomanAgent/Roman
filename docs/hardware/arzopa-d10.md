@@ -20,6 +20,22 @@
 
 - [产品资料 / 购买渠道](<https://www.arzopa.com/products/d10-gold>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.arzopa.com/cdn/shop/files/arzopa-d10-champagne-gold-101-digital-photo-frame-2273940.png?v=1788840555&width=1946>) · [Arzopa](<https://www.arzopa.com/products/d10-gold>)。对应型号的商品图库图片。
+
+- [Arzopa D10 官方商品页](<https://www.arzopa.com/products/d10-gold>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Arzopa 官方渠道](<https://www.arzopa.com/products/d10-gold>) · 美国 · 在售。美国 Arzopa 官方目录列为有库存。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴国际站 · Arzopa D10 香槟金品牌批发](<https://www.alibaba.com/product-detail/Arzopa-D10-Champagne-Gold-10-1_1600940442594.html>)。供应商为 SHENZHEN ARZOPA TECHNOLOGY INCORPORATED COMPANY，商品明确写有 Arzopa D10 香槟金 10.1 英寸。批量采购条件按报价。
+
 ## 相框规格
 
 - 形态：联网相框

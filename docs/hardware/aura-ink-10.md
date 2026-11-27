@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/aura-ink-graphite-10>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE_10/product-image--1-8ad52b0e071420c2cf36abeff80ef21bcfc922f2d20496fb1dd7a5e50dfe492e.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/aura-ink-graphite-10>)。对应商品页产品图。
+
+- [Aura Ink 10 英寸美国官方商品页](<https://auraframes.com/digital-frames/color/aura-ink-graphite-10>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/aura-ink-graphite-10>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：电子纸相框

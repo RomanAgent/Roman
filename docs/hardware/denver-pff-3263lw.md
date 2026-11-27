@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf>)
+- [产品资料 / 购买渠道](<https://denver.eu/frameo/32/denver-pff-3263lw-light-wood-119101080030>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.verkcdn.com/images/26/2_1040929-545x338.jpg>) · [Denver](<https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood>)。Denver PFF-3263LW 的型号页面主图。
+
+- [Denver PFF-3263LW 官方型号页](<https://denver.eu/frameo/32/denver-pff-3263lw-light-wood-119101080030>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Denver PFF-3263LW 官方用户手册](<https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Verkkokauppa.com 芬兰 PFF-3263LW](<https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood>) · 芬兰 · 在售。欧洲品牌资料可核实，所列零售商显示可下单。
 
 ## 相框规格
 

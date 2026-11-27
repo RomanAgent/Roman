@@ -14,8 +14,35 @@
     "priceAmount": 980,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/F18_RCF-1561P-Black.jpg?v=1789568066",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "适合看远一些，16:9 播放 4:3 照片时需留边或裁切。",
-  "officialUrl": "https://elechid.com/collections/digital-photo-frames",
+  "officialUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
   "status": "on_sale",
   "statusEvidence": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
   "regions": [

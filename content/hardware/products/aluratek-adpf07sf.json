@@ -14,6 +14,33 @@
     "priceAmount": 34.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ADPF07SF 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌型号页显示缺货，保留链接用于查看补货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/7inch-Digital-Photo-Frame-with-Automatic-Slideshow_Main-min.jpg?v=1762987107&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
   "tagline": "适合作为几张精选照片的近距离展示，旧批次与店铺的像素标注适合按实机型号核对。",
   "officialUrl": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch",
   "status": "needs_check",

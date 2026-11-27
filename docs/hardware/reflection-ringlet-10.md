@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.reflectionframe.com/products/reflection-frame-white>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://thedigitalpictureframe.com/_astro/inline-reflection-frame-10-inch-black.CW1i_f9a_Z1o2zgk.webp>) · [The Digital Picture Frame](<https://thedigitalpictureframe.com/my-review-of-the-new-10-inch-reflection-frame-in-black-and-walnut/>)。评测作者实拍 10 英寸 Ringlet 黑色铝框。
+
+- [Reflection Frame Ringlet 10″ 官方商品页](<https://www.reflectionframe.com/products/reflection-frame-white>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Reflection Frame 官方商店](<https://www.reflectionframe.com/products/reflection-frame-white>) · 美国 · 在售。品牌美国站显示有货并支持下单。
+
 ## 相框规格
 
 - 形态：电子纸相框

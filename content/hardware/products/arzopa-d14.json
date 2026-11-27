@@ -14,6 +14,33 @@
     "priceAmount": 119.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Arzopa D14 官方商品页",
+        "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d14-14-digital-photo-frame-9953211.jpg?v=1788840555&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "售价低于 D14 Pro，适合要更大照片面积、也会播放 16:9 视频的家庭。",
   "officialUrl": "https://www.arzopa.com/products/arzopa-wifi-14-fhd-ips-touch-screen-digital-picture-frame",
   "status": "on_sale",

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.walmart.com/ip/5386446235>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/AEEZO-15-6-Inch-Large-Digital-Photo-Frame-Full-HD-IPS-Touchscreen-32GB-Storage-WiFi-Photo-Frame-Share-Photos-Videos-via-Aimor-App-Perfect-Gift-Mother_6d18d7ed-c079-4759-9e84-5aa1d4c1f2fd.67be3844f587d9d8d09e8c0f5a92e68a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/5386446235>)。对应型号的商品图库图片。
+
+- [AEEZO 品牌官网](<https://aeezo.com/>) · 品牌主页。品牌网站。此配置的同型号官方商品页待核。
+
+- [Walmart 美国 AEEZO 15.6 英寸商品页](<https://www.walmart.com/ip/5386446235>) · 美国 · 在售。Walmart 美国品牌相框分类有销售入口，库存随收货地址变化。
+
 ## 相框规格
 
 - 形态：联网相框

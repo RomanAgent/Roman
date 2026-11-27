@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://mall.eco4lifehome.com/cdn/shop/files/8caae086-4edb-4435-aa94-6c661d6a83e7.png?v=1790729172&width=1000>) · [Huessen](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control>)。对应型号的商品图库图片。
+
+- [Huessen 13.3 英寸电子纸美国商品页](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Huessen 官方渠道](<https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：电子纸相框

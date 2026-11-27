@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://photospring.com/products/photospring-10-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://m.media-amazon.com/images/I/816uplXZHkL._AC_SL1500_.jpg>) · [PhotoSpring](<https://photospring.com/products/photospring-10-frame>)。对应型号的商品图库图片。
+
+- [PhotoSpring Classic 10″ 美国官方商品页](<https://photospring.com/products/photospring-10-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [PhotoSpring 官方渠道](<https://photospring.com/products/photospring-10-frame>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

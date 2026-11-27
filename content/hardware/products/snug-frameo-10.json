@@ -13,6 +13,39 @@
     "priceAmount": 1899,
     "currency": "ZAR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Snug 10″ WiFi Digital Photo Frame（16 GB）",
+        "url": "https://www.takealot.com/snug-10-wifi-digital-photo-frame-with-frameo-16gb/PLID97217837",
+        "market": "南非",
+        "status": "on_sale",
+        "note": "南非 Takealot 抓取显示零售价和销售挂牌。"
+      },
+      {
+        "title": "Shop and Ship 南非 Snug 10.1 Frameo",
+        "url": "https://www.shopandship.co.za/products/snug-10-wifi-digital-photo-frame-with-frameo",
+        "market": "南非",
+        "status": "needs_check",
+        "note": "同款 16GB Frameo 相框的零售页及图片，库存按渠道刷新。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴 10.1 英寸 Frameo 定制相框",
+        "url": "https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html",
+        "note": "供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。"
+      }
+    ],
+    "image": {
+      "url": "https://www.shopandship.co.za/cdn/shop/files/5_625x625.jpg?v=1740480085",
+      "sourceUrl": "https://www.shopandship.co.za/products/snug-10-wifi-digital-photo-frame-with-frameo",
+      "credit": "Shop and Ship",
+      "note": "16GB Frameo 机型的实物包装图，正面展示相框。"
+    }
+  },
   "tagline": "提供另一款南非本地挂牌产品，主要可比因素是机身、保修及促销。",
   "officialUrl": "https://www.takealot.com/snug-10-wifi-digital-photo-frame-with-frameo-16gb/PLID97217837",
   "status": "on_sale",

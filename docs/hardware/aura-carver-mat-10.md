@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/carver-mat>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/CARVER_MAT/product-image--1-6ca5558154e7621a97451bfab9ea1f8aff94acf32968ae55e8d1226e5f106733.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/carver-mat>)。对应商品页产品图。
+
+- [Aura Carver Mat 10″ 美国官方商品页](<https://auraframes.com/digital-frames/color/carver-mat>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/carver-mat>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

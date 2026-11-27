@@ -14,6 +14,39 @@
     "priceAmount": 89.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Arzopa D10 官方商品页",
+        "url": "https://www.arzopa.com/products/d10-gold",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/d10-gold",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · Arzopa D10 香槟金品牌批发",
+        "url": "https://www.alibaba.com/product-detail/Arzopa-D10-Champagne-Gold-10-1_1600940442594.html",
+        "note": "供应商为 SHENZHEN ARZOPA TECHNOLOGY INCORPORATED COMPANY，商品明确写有 Arzopa D10 香槟金 10.1 英寸。批量采购条件按报价。"
+      }
+    ],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d10-champagne-gold-101-digital-photo-frame-2273940.png?v=1788840555&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/d10-gold",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "入门小屏适合床头，较低像素密度在近距离观看时更容易察觉。",
   "officialUrl": "https://www.arzopa.com/products/d10-gold",
   "status": "on_sale",

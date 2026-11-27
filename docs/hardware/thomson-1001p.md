@@ -18,7 +18,25 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/brand/65272c9d1fa33f7d8f9.html>)
+- [产品资料 / 购买渠道](<https://item.jd.com/100151385686.html>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img30.360buyimg.com/n7/jfs/t1/426158/32/11530/114873/69f1bc49Fc83bc107/008332032042a941.jpg>) · [京东商品卡](<https://www.jd.com/jiage/1316ae99ff90d764a20a.html>)。京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。
+
+- [THOMSON 品牌相框官网](<https://tv.mythomson.com/collections/photo-frames>) · 品牌主页。THOMSON 的海外相框品牌栏目。中国大陆 1001p 的产品与定制选项以京东单品为准。
+
+- [京东对应商品（100151385686）](<https://item.jd.com/100151385686.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
+- [京东目录](<https://www.jd.com/brand/65272c9d1fa33f7d8f9.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [深圳秋雨电子 Alibaba 相框供货线索](<https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226>)。京东 1001p 商品卡接受定制标志。供货页展示可定制相框，未公开 1001p 的同款报价、零件或固件关系。
 
 ## 相框规格
 

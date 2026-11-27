@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "主流 16 GB 平台的一个边框形态选择，横向比较应关注到手价。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1024BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024bmk3-black-id4738",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Orbiter G 波黑 PFF-1024BMK3",
+        "url": "https://www.orbiter-g.com/proizvod/digitalni-okvir-za-slike-hd-ips-10-1-zaslon-16gb-frameo-denver-2/",
+        "market": "波黑",
+        "status": "on_sale",
+        "note": "零售页列出完整型号及在售入口，具体配送按收件地址核对。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14497%2FPFF-1024BMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024bmk3-black-id4738",
+      "credit": "Denver",
+      "note": "Denver PFF-1024BMK3 的型号页面主图。"
+    }
+  },
   "tagline": "主流 16 GB 平台的一个边框形态选择，横向比较应关注到手价。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024bmk3-black-id4738",
   "status": "needs_check",

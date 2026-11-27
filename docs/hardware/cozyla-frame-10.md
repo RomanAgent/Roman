@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.cozyla.com/cdn/shop/files/Cozyla_digital_photo_frame_cb8b1d8d-c8a5-4439-babc-9e367b8a1fdd.webp?v=1793325893&width=1720>) · [Cozyla](<https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame>)。对应型号的商品图库图片。
+
+- [Cozyla Frame 10 美国官方商品页](<https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Cozyla 官方渠道](<https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

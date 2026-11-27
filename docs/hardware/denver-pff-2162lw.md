@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>)
+- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707>)。Denver PFF-2162LW 的型号页面主图。
+
+- [Denver PFF-2162LW 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 丹麦 PFF-2162LW](<https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-2162LW-Light-Wood/3224611>) · 丹麦 · 在售。丹麦零售页面标注现货，具体库存和配送以结账为准。
 
 ## 相框规格
 
@@ -88,6 +98,6 @@
 
 ## 来源
 
-1. [Denver PFF-2162LW 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>) — 核对产品型号、显示、外观及 Frameo 分享规格。 · [来源图片](<https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=1280>)
+1. [Denver PFF-2162LW 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707>) — 官方型号资料，可核对照片或技术规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/denver-pff-2162lw)

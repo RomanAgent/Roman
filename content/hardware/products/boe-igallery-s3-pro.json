@@ -11,6 +11,25 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "大幅、4K、防眩光适合墙面近观艺术图，安装应按电视量级处理。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [],
+    "oem": [],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/31bf1621-ec8d-468c-8d28-18072038b0e7.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
   "tagline": "大幅、4K、防眩光适合墙面近观艺术图，安装应按电视量级处理。",
   "officialUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
   "status": "needs_check",

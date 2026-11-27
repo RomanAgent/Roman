@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-epaper-wifi-digital-art-frame-main-min.jpg?v=1784675766&width=720>) · [Aluratek](<https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek AEINK13F 型号页](<https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/13-3-epaper-wifi-digital-photo-frame>) · 美国 · 在售。品牌站列出商品与购买入口，配送和库存以结算为准。
+
 ## 相框规格
 
 - 形态：电子纸相框

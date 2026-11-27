@@ -14,6 +14,33 @@
     "priceAmount": 84.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Proscan 品牌官网",
+        "url": "https://www.proscan-brand.com/en-US/index.html",
+        "scope": "brand",
+        "note": "PEDPF1400 的型号说明书列为 Proscan 品牌网站。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart 美国 Proscan Elite 商品页",
+        "url": "https://www.walmart.com/ip/7772400285",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Proscan-Elite-14-1-Wi-Fi-Digital-Picture-Frame-Send-Photos-Videos-Instantly-via-the-Free-Frameo-App-PEDPF1400-Black_2d9c46f5-ca06-497d-a759-fa8c7343015a.c8b7f4b6c9f38a78a08b8ec02e952bff.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/7772400285",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "比常见 10.1 英寸扩大显示面积，仍维持 1280 × 800，适合以客厅远看为主。",
   "officialUrl": "https://www.walmart.com/ip/7772400285",
   "status": "on_sale",

@@ -11,6 +11,33 @@
     "subscription": "PhotoShare Frame 基础 App 免费。",
     "insight": "宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home PhotoShare Gallery 10.1″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/gallery_midnight-black_silo-front_02-scaled-100x100.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "宽白卡纸减少屏幕外观的电子感，适合悬挂或和纸质照片一起布置。",
   "officialUrl": "https://www.mysimplysmarthome.com/shop/gallery-frame/",
   "status": "needs_check",

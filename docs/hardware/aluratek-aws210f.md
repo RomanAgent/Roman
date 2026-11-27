@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/10.1-inch-WiFi-Digital-Photo-Frame-with-Touchscreen-IPS-LCD-Display-and-16GB-Built-in-Memory-Main-min.jpg?v=1782855365&width=2000>) · [Aluratek](<https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory>)。对应商品页产品图。
+
+- [Aluratek AWS210F 美国官方商品页](<https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/10-1-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory>) · 美国 · 在售。Aluratek 美国官方商品页标注现货并显示加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

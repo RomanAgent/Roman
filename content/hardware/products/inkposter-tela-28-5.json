@@ -13,6 +13,33 @@
     "priceAmount": 2199,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkPoster Tela 28.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-tela-28-5",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkPoster 官方商店",
+        "url": "https://inkposter.com/products/inkposter-tela-28-5",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌商店商品可入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://inkposter.com/cdn/shop/files/inkposter-tela-28-5.png?height=372&v=1779365139&width=372",
+      "sourceUrl": "https://inkposter.com/products/inkposter-tela-28-5",
+      "credit": "InkPoster",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "比 31.5 英寸 Affresco 画面窄但像素密度更高，适合竖幅作品。",
   "officialUrl": "https://inkposter.com/products/inkposter-tela-28-5",
   "status": "on_sale",

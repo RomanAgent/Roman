@@ -14,6 +14,40 @@
     "priceAmount": 19800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "浅沼商会 Cabin 官方商城",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城公开商品与订购入口。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/m0000000591/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://asanuma1871.itembox.cloud/product/026/000000002688/000000002688-01.jpg?size=l&w=ODAw&t=20250818091900",
+      "sourceUrl": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+      "credit": "Cabin 浅沼商会官网",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "可把照片从手机远程发给异地家人，16 GB 可用容量是与 V2 的区别之一。",
   "officialUrl": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
   "status": "on_sale",

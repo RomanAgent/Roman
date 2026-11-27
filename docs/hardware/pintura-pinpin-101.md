@@ -18,7 +18,19 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html>)
+- [产品资料 / 购买渠道](<https://item.jd.com/10160899533072.html>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img30.360buyimg.com/n7/jfs/t1/287626/12/13562/80080/68468554F4605e9f0/564262f9a042791f.jpg>) · [京东商品卡](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc>)。京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。
+
+- [Pintura 品牌运营方奥斯汀官网](<https://www.austinelec.com/>) · 品牌主页。品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。
+
+- [京东对应商品（10160899533072）](<https://item.jd.com/10160899533072.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
+- [京东目录](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

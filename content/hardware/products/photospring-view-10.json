@@ -13,6 +13,33 @@
     "priceAmount": 139,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "PhotoSpring View Battery Powered 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-view-10-digital-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://photospring.com/cdn/shop/files/PS-WB-168-2a.jpg?v=1762895398",
+      "sourceUrl": "https://photospring.com/products/photospring-view-10-digital-frame",
+      "credit": "PhotoSpring",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "可从桌面拿到沙发近距离浏览，四小时续航适合临时移动。",
   "officialUrl": "https://photospring.com/products/photospring-view-10-digital-frame",
   "status": "on_sale",

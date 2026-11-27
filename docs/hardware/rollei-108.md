@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.rollei.de/cdn/shop/files/30522_Smart_Frame_WiFi_108_Wooden_White_01_Kalenderansicht.png?v=1776422234&width=2000>) · [Rollei](<https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522>)。Rollei 108 的型号页面主图。
+
+- [Rollei Smart Frame WiFi 108 官网](<https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Rollei 官方商店](<https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522>) · 德国 · 待复核。德国官网集合页标为售罄，单品页抓取结果曾显示仅剩一件，实时库存待核。
+
 ## 相框规格
 
 - 形态：联网相框

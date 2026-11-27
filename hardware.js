@@ -3,6 +3,7 @@
 window.HardwareApp = (() => {
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const url = value => { try {const u = new URL(value);return u.protocol==='https:' ? esc(u.href) : '#';}catch{return '#';} };
+  const externalLink = (href, label) => `<a href="${url(href)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
   const main = document.querySelector('main');
   const saleLabels={retail:'个人零售',preorder:'消费预订', 'consumer-fitting':'个人适配 / 验配',rental:'硬件租赁 / 订阅','assisted-program':'资格申请 · 资助发放',reservation:'付费预约 · 非正式订单'};
   const statusLabels = {on_sale:'在售',preorder:'预售 / 延期交付',needs_check:'待复核',discontinued:'停售',assisted_program:'资格申请 · 资助发放',reservation:'付费预约 · 非正式订单'};
@@ -21,7 +22,10 @@ window.HardwareApp = (() => {
   const categoryName = id => data.categories.find(c=>c.id===id)?.name || id;
   const productImage = p => p.images?.find(im=>im.kind==='product');
   function thumbnail(p, className='hw-product-thumbnail') {
-    const im=productImage(p);return im?`<img class="${className}" src="${mediaSrc(im.path)}" alt="${esc(im.alt)}" loading="lazy" decoding="async" width="120" height="120">`:'';
+    const im=productImage(p), photo=p.frameLinks?.image;
+    const src=im?mediaSrc(im.path):photo?url(photo.url):'';
+    const alt=im?.alt||`${p.name} 产品外观`;
+    return src?`<img class="${className}" src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async" width="120" height="120"${im?'':' referrerpolicy="no-referrer" data-frame-image'}>`:'';
   }
   function mediaCaption(im) {
     if(im.kind==='ai-exploded') return `<span class="hw-media-label hw-media-ai">AI 生成 · 非实物拆机</span><p>${esc(im.caption)}。内部布局及元件形状属于概念推断，不用于确认 BOM、精确尺寸或维修步骤。</p><a href="${esc(im.promptPath)}" target="_blank" rel="noopener noreferrer">查看生成提示词 ↗</a><a href="${mediaSrc(im.path)}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a>`;
@@ -29,8 +33,8 @@ window.HardwareApp = (() => {
   }
   function imageGallery(p) {
     if(!p.images?.length) {
-      const source=p.sources?.find(entry=>entry.imageUrl);
-      return source?`<figure class="hw-frame-photo"><img src="${url(source.imageUrl)}" alt="${esc(p.name)} 产品外观" decoding="async" referrerpolicy="no-referrer"><figcaption><a href="${url(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)} ↗</a></figcaption></figure>`:'';
+      const photo=p.frameLinks?.image;
+      return photo?`<figure class="hw-frame-photo" id="hw-visuals"><img src="${url(photo.url)}" alt="${esc(p.name)} 产品外观" decoding="async" referrerpolicy="no-referrer" data-frame-image><figcaption><span>${esc(photo.note)}</span>${externalLink(photo.sourceUrl,photo.credit)}${externalLink(photo.url,'打开原图')}</figcaption></figure>`:'';
     }
     const first=Math.max(0,p.images.findIndex(im=>im.kind==='product')),im=p.images[first];
     return `<section class="hw-gallery" id="hw-visuals" aria-label="${esc(p.name)} 产品图库"><div class="hw-gallery-main"><button class="hw-gallery-zoom" data-hw-open-image="${p.id}" data-image-index="${first}" aria-label="放大当前图片"><img id="hw-gallery-image" src="${mediaSrc(im.path)}" alt="${esc(im.alt)}" decoding="async"><span>点击放大 ↗</span></button><div class="hw-gallery-caption" id="hw-gallery-caption">${mediaCaption(im)}</div></div><div class="hw-gallery-selector"><div class="hw-gallery-heading"><span>VISUAL DOSSIER</span><h2>产品视觉档案</h2><p>${p.images.length} 张图片 · 来源与推断分开看</p></div><div class="hw-gallery-thumbs" aria-label="选择图片">${p.images.map((img,i)=>`<button type="button" class="hw-gallery-thumb" data-hw-select-image="${p.id}" data-image-index="${i}" aria-pressed="${i===first}"><img src="${mediaSrc(img.path)}" alt="" loading="lazy" decoding="async"><span><b>${imageLabels[img.kind]}</b><small>${img.kind==='ai-exploded'?'AI 生成辅助理解':esc(img.credit)}</small></span></button>`).join('')}</div><p class="hw-gallery-note">产品图按来源呈现，开发中渲染或页面截图以图注为准。AI 图仅用于解释概念功能与结构。</p>${p.mediaNotes?.length?`<details class="hw-media-notes"><summary>图片核查说明</summary>${p.mediaNotes.map(n=>`<p>${esc(n)}</p>`).join('')}</details>`:''}</div></section>`;
@@ -124,7 +128,11 @@ window.HardwareApp = (() => {
     main.innerHTML=`<div class="page hw-page">${intro('先看问题，再看产品。','按独立需求与使用场景整理，<br>比较不同实现的差异，寻找被忽略的用户任务。')}${tabs('scenes')}<aside class="sc-boundary"><h2>${groups.length} 个可订购产品场景</h2><p>${groups.reduce((sum,g)=>sum+g.available,0)} 款可订购产品，按任务分组比较实现差异。</p><p>${esc(data.discovery?.scope||'场景分组正在整理。')}</p><p>公司或产品自称创新，不等于已经验证需求。以下保留替代方案、技术与交付边界，不提供伪精确的创新分数。</p>${data.products.some(p=>p.status==='reservation')?'<a class="sc-doc-link" href="#hardware/status/reservation">查看付费预约项目（不计可订购） →</a>':''}</aside><label class="sc-scene-search" for="hw-scene-search">寻找场景、产品或具体差异<input type="search" id="hw-scene-search" placeholder="例如：纸面查词、宠物饮水、无屏语音、家庭能源"></label><div class="sc-scene-grid">${groups.map(g=>{const ps=g.productIds.map(id=>data.products.find(p=>p.id===id)).filter(isAvailable);return `<section class="sc-scene" data-scene-text="${esc([g.name,...ps.flatMap(p=>[p.name,p.deepDive.innovationProfile.difference])].join(' ').toLowerCase())}"><div class="sc-scene-heading"><span class="eyebrow">INDEPENDENT NEED</span><span>${ps.length} 种实现</span></div><h2>${esc(g.name)}</h2>${ps.slice(0,1).map(p=>`<div class="sc-scene-feature">${thumbnail(p)}<div><h3><a href="#hardware/product/${p.id}/analysis">${esc(p.name)} ↗</a></h3><p>${esc(p.deepDive.innovationProfile.difference.slice(0,180))}${p.deepDive.innovationProfile.difference.length>180?'…':''}</p><a href="#hardware/product/${p.id}/analysis">阅读完整差异与八维分析 →</a></div></div>`).join('')}${ps.length>1?`<details><summary>比较本场景的其他 ${ps.length-1} 种实现</summary>${ps.slice(1).map(p=>`<article><h3><a href="#hardware/product/${p.id}/analysis">${esc(p.name)} ↗</a></h3><p>${esc(p.deepDive.innovationProfile.difference)}</p></article>`).join('')}</details>`:''}</section>`;}).join('')}</div><p id="hw-scene-empty" hidden>没有匹配场景，试着换一个任务关键词。</p></div>`;
   }
   function marketNote(isToys,isFrames,isInnovation,collection) {
-    if(isFrames) return `<div class="hw-research-note"><div><p>${esc(data.frameScope)}</p><details class="hw-toy-scope"><summary>查看收录范围与价格口径</summary><p>${esc(data.frameCoverage)}</p></details><p><a href="#hardware/smart-frames/insights">阅读市场分析 ↗</a></p></div></div>`;
+    if(isFrames) {
+      const coverage=data.frameEvidence;
+      const text=coverage?`产品图 ${coverage.photos} 款 · 品牌官网 ${coverage.brandSites} 款 · 零售渠道 ${coverage.retailChannels} 款 · 公版线索 ${coverage.oemLeads} 款`:'';
+      return `<div class="hw-research-note"><div><p>${esc(data.frameScope)}</p>${text?`<p class="hw-frame-coverage">${text}</p>`:''}<details class="hw-toy-scope"><summary>查看收录范围与价格口径</summary><p>${esc(data.frameCoverage)}</p></details><p><a href="#hardware/smart-frames/insights">阅读市场分析 ↗</a></p></div></div>`;
+    }
     if(isToys) return `<div class="hw-research-note"><span>收录口径</span><div><p>核查全球在售与正式预售的AI玩具。颜色、同硬件角色与套装合并；各产品列出国内购买、联网和服务条件。</p><details class="hw-toy-scope"><summary>查看收录范围与筛选记录</summary><p>${esc(data.toyScope)} ${esc(data.toyCoverage)} <a href="https://github.com/RomanAgent/Roman/blob/main/docs/ai-toy-screening.md" target="_blank" rel="noopener noreferrer">未纳入与待核线索 ↗</a></p></details></div></div><div class="hw-toy-kind">${selectFilter('toyKind','玩具玩法',[['all','全部玩法'],...Object.entries(data.toyKinds)])}<p>儿童与成人产品并列研究；适用年龄、订阅、联网、资料保留和家长控制按各产品说明核对。</p></div>`;
     const featured=['smart-frames','ai-toys','accessibility','astronomy','mobility','spatial','kitchen','pet-care','health-home'];
     return `<div class="hw-research-note"><span>${isInnovation?'专题说明':'阅读说明'}</span><p>${isInnovation?'按独立需求与实现差异筛选。“细分专业”反映研究判断。':'面向个人、家庭与创作者的消费硬件，包含智能相框专题。'}<a href="#hardware/methodology">查看研究边界 ↗</a></p></div><div class="hw-explore"><span>探索细分场景</span>${featured.filter(id=>collection.some(p=>p.category===id)).map(id=>`<button data-hw-category="${id}" aria-pressed="${state.category===id}">${esc(categoryName(id))} ↗</button>`).join('')}</div>`;
@@ -193,6 +201,8 @@ window.HardwareApp = (() => {
   function productRow(p,isFrames) {
     const href=`#hardware/product/${p.id}`;
     const photo=thumbnail(p);
+    const official=p.frameLinks?.official[0],channel=p.frameLinks?.channels[0];
+    const links=isFrames&&(official||channel)?`<div class="hw-frame-row-links">${official?externalLink(official.url,official.scope==='model'?'型号官网':'品牌主页'):''}${channel?externalLink(channel.url,'零售渠道'):''}</div>`:'';
     return `<article class="hw-product-row">
       <div class="hw-product-main${photo?'':' hw-no-thumbnail'}">
         ${photo?`<a class="hw-product-thumb-link" href="${href}" aria-label="查看 ${esc(p.name)} 产品图">${photo}</a>`:''}
@@ -201,6 +211,7 @@ window.HardwareApp = (() => {
           <h2><a href="${href}">${esc(p.name)} <span aria-hidden="true">↗</span></a></h2>
           <p>${esc(isFrames?p.frame.screen:p.tagline)}${isFrames?`<br>${esc(p.frame.design)}`:''}</p>
           <div class="hw-row-tags">${isFrames?`<span>${esc(p.frame.sharing)}</span>`:`${pill(aiLabels[p.ai.type])}<span>${esc(chinaLabels[p.china.availability])}</span>`}</div>
+          ${links}
         </div>
       </div>
       <div class="hw-product-sale">${pill(statusLabels[p.status],isAvailable(p))}<strong>${esc(p.price.text)}</strong><span>${esc(p.regions.join(' / '))}</span>${['consumer-fitting','rental','assisted-program'].includes(p.saleMode)?`<small class="hw-fitting">${esc(saleLabels[p.saleMode])}</small>`:''}</div>
@@ -248,16 +259,27 @@ window.HardwareApp = (() => {
     const facts=[['形态',data.frameKinds[f.kind]],...(f.model?[['型号',f.model]]:[]),['屏幕',f.screen],['外观与摆放',f.design],['导入与分享',f.sharing],['服务与订阅',f.subscription]];
     return `<section class="hw-frame-specs"><h2>相框规格</h2><dl>${facts.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl></section>`;
   }
+  function frameChannels(links) {
+    const {checkedAt, official, channels, oem}=links;
+    const list=(items,summary)=>`<ul>${items.map(item=>`<li>${externalLink(item.url,item.title)}${summary(item)}<p>${esc(item.note)}</p></li>`).join('')}</ul>`;
+    return `<section class="hw-frame-channels" id="hw-channels" aria-labelledby="hw-channels-title">
+      <h2 id="hw-channels-title">官网与销售渠道</h2><p>核查 ${esc(checkedAt)}</p>
+      <div class="hw-frame-channel-grid"><div><h3>品牌官网</h3>${official.length?list(official,item=>`<small>${item.scope==='model'?'厂商型号资料':'品牌主页'}</small>`):'<p>品牌官网待核查。</p>'}</div>
+      <div><h3>消费销售</h3>${channels.length?list(channels,item=>`<small>${esc(item.market)} · ${esc(statusLabels[item.status])}</small>`):'<p>销售渠道待核查。</p>'}</div></div>
+      ${oem.length?`<div class="hw-frame-oem"><h3>公版采购线索</h3><p>这些商品可用于比较和询样，供货关系待核实。</p>${list(oem,()=> '')}</div>`:''}
+    </section>`;
+  }
   function renderProduct(id) {
     const p=data.products.find(p=>p.id===id);
     if(!p){const archived=data.excludedProducts?.find(x=>x.id===id);main.innerHTML=archived?`<div class="page hw-empty"><h1>${esc(archived.name)} 已移入专业档案</h1><p>${esc(archived.reason)}</p><a href="https://github.com/RomanAgent/Roman/blob/main/docs/hardware/${archived.id}.md" target="_blank" rel="noopener noreferrer">查阅历史研究 ↗</a><p><a href="#hardware">返回消费目录 →</a></p></div>`:'<div class="page hw-empty"><h1>未找到这款产品</h1><a href="#hardware">返回产品目录 →</a></div>';return;}
     document.title=`${p.name} · 产品研究 · Roman`;
     const returnCollection=p.frame&&state.collection!=='innovation'?'frames':state.collection;
     const returnLink=`← 返回${directoryName(returnCollection)}`;
-    main.innerHTML=`<article class="page hw-page hw-detail"><a class="back-link" href="${directoryRoute(returnCollection)}">${returnLink}</a><div class="hw-detail-heading"><div><div class="eyebrow">${esc(categoryName(p.category))} / ${esc(p.brand)}</div><h1>${esc(p.name)}</h1><p>${esc(p.tagline)}</p></div><div class="hw-detail-actions"><a class="button-primary" href="${url(p.officialUrl)}" target="_blank" rel="noopener noreferrer">${p.frame?'产品资料 / 购买渠道':'官方产品 / 商店'} ↗</a><button class="hw-outline" data-hw-toggle-compare="${p.id}">${compared.has(p.id)?'从对比中移除':'加入产品对比'}</button></div></div><div class="hw-detail-meta">${pill(statusLabels[p.status],isAvailable(p))}${pill(aiLabels[p.ai.type])}<span>核查 ${esc(p.checkedAt)} · ${new Set([...p.sources,...(p.deepDive?.sources||[])].map(s=>s.url)).size} 条来源</span><a href="docs/hardware/${p.id}.md" target="_blank">Markdown 阅读版 ↗</a></div>${imageGallery(p)}${frameSpecifications(p)}<div class="hw-fact-grid"><section><h2>销售与交付 <small>${esc(saleLabels[p.saleMode]||'公开信息')}</small></h2><strong>${esc(p.price.text)}</strong><p>${esc(p.price.note)}</p><p>${esc(p.statusEvidence)}</p><span>${esc(p.regions.join(' / '))}</span></section><section><h2>中国大陆购买 <small>地区核查</small></h2><strong>${esc(chinaLabels[p.china.availability])}</strong><p>${esc(p.china.note)}</p></section><section><h2>AI 实际做什么 <small>厂商披露</small></h2><p>${esc(p.ai.description)}</p><p class="hw-dependency">${esc(p.ai.dependency)}</p></section></div><nav class="hw-detail-nav" aria-label="本页目录"><a href="#hardware/product/${p.id}/analysis">8 维产品分析 ↓</a>${p.deepDive?.supplierLinks?.length?`<a href="#hardware/product/${p.id}/supply">对应供应链公司 ↓</a>`:''}<a href="#hardware/product/${p.id}/structure">${p.images?.some(im=>im.kind==='ai-exploded')?'AI 爆炸与结构示意':'功能分层'} ↓</a><a href="#hardware/product/${p.id}/sources">资料来源 ↓</a></nav><section class="hw-niche"><span class="eyebrow">IS IT A NICHE?</span><h2>${esc(nicheLabels[p.niche.level])}<small>研究判断，非市场份额统计</small></h2><p>${esc(p.niche.reason)}</p></section><section id="hw-analysis" class="hw-analysis-section"><div class="hw-section-header"><span>PRODUCT ANALYSIS / 08</span><h2>逐项拆开看。</h2><p>以下为公开资料基础上的案头分析；不代表实测、访谈或已验证的商业结果。</p></div>${deepAnalysis(p)}</section>${window.SupplyChainApp.productLinks(p)}<section id="hw-structure" class="hw-structure-section"><div class="hw-section-header"><span>FUNCTIONAL ARCHITECTURE</span><h2>从外观，看到可能的组成。</h2><p>概念功能分层示意，非真实拆机或物理爆炸图；不表示实际元件位置、层数、尺寸或 BOM。</p></div>${explodedFigure(p)}</section><section id="hw-sources" class="hw-sources"><div class="hw-section-header"><span>EVIDENCE & LIMITS</span><h2>资料来源与判断边界</h2></div><p class="hw-source-note">厂商资料用于确认产品声明与销售入口，不等于独立性能验证。具体代工厂、完整 BOM、销量与用户留存，未披露的部分不作事实断言。</p><ol>${p.sources.map(s=>`<li><a href="${url(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a><span>${s.kind==='official-store'?'官方商店':s.kind==='official-spec'?'官方产品 / 技术资料':s.kind==='product-source'?'产品资料 / 渠道':'第三方资料'}</span><p>${esc(s.note || s.supports.join(' / '))}${s.imageUrl?` <a href="${url(s.imageUrl)}" target="_blank" rel="noopener noreferrer">来源图片 ↗</a>`:''}</p></li>`).join('')}</ol></section><div class="hw-detail-end"><a href="${directoryRoute(returnCollection)}">${returnLink}</a><a href="#hardware/compare">查看产品对比（<span data-compare-count>${compared.size}</span>）→</a></div></article>`;
+    const primaryLink=p.frameLinks?`<a class="button-primary" href="#hardware/product/${p.id}/channels">查看官网与销售渠道 ↓</a>`:`<a class="button-primary" href="${url(p.officialUrl)}" target="_blank" rel="noopener noreferrer">官方产品 / 商店 ↗</a>`;
+    main.innerHTML=`<article class="page hw-page hw-detail"><a class="back-link" href="${directoryRoute(returnCollection)}">${returnLink}</a><div class="hw-detail-heading"><div><div class="eyebrow">${esc(categoryName(p.category))} / ${esc(p.brand)}</div><h1>${esc(p.name)}</h1><p>${esc(p.tagline)}</p></div><div class="hw-detail-actions">${primaryLink}<button class="hw-outline" data-hw-toggle-compare="${p.id}">${compared.has(p.id)?'从对比中移除':'加入产品对比'}</button></div></div><div class="hw-detail-meta">${pill(statusLabels[p.status],isAvailable(p))}${pill(aiLabels[p.ai.type])}<span>核查 ${esc(p.checkedAt)} · ${new Set([...p.sources,...(p.deepDive?.sources||[])].map(s=>s.url)).size} 条来源</span><a href="docs/hardware/${p.id}.md" target="_blank">Markdown 阅读版 ↗</a></div>${imageGallery(p)}${p.frameLinks?frameChannels(p.frameLinks):''}${frameSpecifications(p)}<div class="hw-fact-grid"><section><h2>销售与交付 <small>${esc(saleLabels[p.saleMode]||'公开信息')}</small></h2><strong>${esc(p.price.text)}</strong><p>${esc(p.price.note)}</p><p>${esc(p.statusEvidence)}</p><span>${esc(p.regions.join(' / '))}</span></section><section><h2>中国大陆购买 <small>地区核查</small></h2><strong>${esc(chinaLabels[p.china.availability])}</strong><p>${esc(p.china.note)}</p></section><section><h2>AI 实际做什么 <small>厂商披露</small></h2><p>${esc(p.ai.description)}</p><p class="hw-dependency">${esc(p.ai.dependency)}</p></section></div><nav class="hw-detail-nav" aria-label="本页目录"><a href="#hardware/product/${p.id}/analysis">8 维产品分析 ↓</a>${p.deepDive?.supplierLinks?.length?`<a href="#hardware/product/${p.id}/supply">对应供应链公司 ↓</a>`:''}<a href="#hardware/product/${p.id}/structure">${p.images?.some(im=>im.kind==='ai-exploded')?'AI 爆炸与结构示意':'功能分层'} ↓</a><a href="#hardware/product/${p.id}/sources">资料来源 ↓</a></nav><section class="hw-niche"><span class="eyebrow">IS IT A NICHE?</span><h2>${esc(nicheLabels[p.niche.level])}<small>研究判断，非市场份额统计</small></h2><p>${esc(p.niche.reason)}</p></section><section id="hw-analysis" class="hw-analysis-section"><div class="hw-section-header"><span>PRODUCT ANALYSIS / 08</span><h2>逐项拆开看。</h2><p>以下为公开资料基础上的案头分析；不代表实测、访谈或已验证的商业结果。</p></div>${deepAnalysis(p)}</section>${window.SupplyChainApp.productLinks(p)}<section id="hw-structure" class="hw-structure-section"><div class="hw-section-header"><span>FUNCTIONAL ARCHITECTURE</span><h2>从外观，看到可能的组成。</h2><p>概念功能分层示意，非真实拆机或物理爆炸图；不表示实际元件位置、层数、尺寸或 BOM。</p></div>${explodedFigure(p)}</section><section id="hw-sources" class="hw-sources"><div class="hw-section-header"><span>EVIDENCE & LIMITS</span><h2>资料来源与判断边界</h2></div><p class="hw-source-note">厂商资料用于确认产品声明与销售入口，不等于独立性能验证。具体代工厂、完整 BOM、销量与用户留存，未披露的部分不作事实断言。</p><ol>${p.sources.map(s=>`<li><a href="${url(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a><span>${s.kind==='official-store'?'官方商店':s.kind==='official-spec'?'官方产品 / 技术资料':s.kind==='product-source'?'产品资料 / 渠道':'第三方资料'}</span><p>${esc(s.note || s.supports.join(' / '))}${s.imageUrl?` <a href="${url(s.imageUrl)}" target="_blank" rel="noopener noreferrer">来源图片 ↗</a>`:''}</p></li>`).join('')}</ol></section><div class="hw-detail-end"><a href="${directoryRoute(returnCollection)}">${returnLink}</a><a href="#hardware/compare">查看产品对比（<span data-compare-count>${compared.size}</span>）→</a></div></article>`;
     const anchor=location.hash.split('/')[3];
     if(anchor?.startsWith('dimension-')) document.getElementById(`hw-${anchor}`)?.scrollIntoView({behavior:'instant'});
-    if(['analysis','structure','sources','visuals','supply'].includes(anchor)) document.getElementById(`hw-${anchor}`)?.scrollIntoView({behavior:'instant'});
+    if(['analysis','structure','sources','visuals','supply','channels'].includes(anchor)) document.getElementById(`hw-${anchor}`)?.scrollIntoView({behavior:'instant'});
   }
   function renderCompare() {
     const selected=data.products.filter(p=>compared.has(p.id));
@@ -313,6 +335,15 @@ window.HardwareApp = (() => {
     if(wanted)compared.add(id);else compared.delete(id);
     return true;
   }
+  main.addEventListener('error',event=>{
+    const img=event.target;
+    if(!img.matches?.('[data-frame-image]')) return;
+    const thumb=img.closest('.hw-product-thumb-link');
+    if(thumb){
+      thumb.parentElement.classList.add('hw-no-thumbnail');
+      thumb.remove();
+    }else img.hidden=true;
+  },true);
   main.addEventListener('input',event=>{if(event.target.id==='hw-scene-search'){const q=event.target.value.trim().toLowerCase();let count=0;document.querySelectorAll('[data-scene-text]').forEach(el=>{el.hidden=!el.dataset.sceneText.includes(q);if(!el.hidden)count++;});document.getElementById('hw-scene-empty').hidden=count>0;}if(event.target.id==='hw-search'){state.search=event.target.value;state.page=1;renderList();}});
   main.addEventListener('change',event=>{
     const target=event.target;

@@ -13,6 +13,32 @@
     "priceAmount": 99.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Walmart 美国 NUSICAN 商品页",
+        "url": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Walmart 美国线上商品页有报价和配送入口，实际库存按地址。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 15.6 英寸 64GB Frameo 同规格供货",
+        "url": "https://www.alibaba.com/product-detail/15-6-Inch-WiFi-Frameo-Digital_1601089002772.html",
+        "note": "挂售资料列 15.6 英寸 FHD IPS、64GB 与 Frameo。该商品是询价线索，尚无 NUSICAN 同厂证据。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Frameo-digital-Photo-Frame_bdcd5d79-4ec6-460d-b796-53f381303990.a228f98f42061338c253468dc49c57d0.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+      "sourceUrl": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "内置 64GB 能多存一部分视频，USB 和 SD 便于在断网地点维护媒体。",
   "officialUrl": "https://business.walmart.com/ip/Frameo-digital-Photo-Frame/20284224859",
   "status": "on_sale",

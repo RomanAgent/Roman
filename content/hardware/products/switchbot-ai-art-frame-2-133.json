@@ -14,6 +14,33 @@
     "priceAmount": 69800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+        "market": "日本",
+        "status": "preorder",
+        "note": "品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_13.3_1x_b82b7d60-e6e1-41fc-94fb-233f7e0a8e82.png?v=1793946559",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "使用电池挂在玄关可避免拖线。天气生成画等功能依赖付费服务。",
   "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
   "status": "preorder",

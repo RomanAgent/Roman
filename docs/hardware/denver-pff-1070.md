@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14480%2FPFF-1070B-30+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725>)。Denver PFF-1070B 的型号页面主图。
+
+- [Denver PFF-1070B 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 丹麦 PFF-1070B](<https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-1070B-Black/3303642>) · 丹麦 · 在售。丹麦零售页面标注现货，具体库存和配送以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

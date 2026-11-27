@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/7/denver-pff-725b-black-id4856>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14427%2FPFF-725B+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/7/denver-pff-725b-black-id4856>)。Denver PFF-725B 的型号页面主图。
+
+- [Denver PFF-725B 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/7/denver-pff-725b-black-id4856>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 丹麦 PFF-725B](<https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-725B-Black/3249145>) · 丹麦 · 在售。丹麦零售页面标注现货，具体库存和配送以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

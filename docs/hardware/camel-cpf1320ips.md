@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.coupang.com/vp/products/8225057929>)
+- [产品资料 / 购买渠道](<https://global.gmarket.co.kr/item?goodsCode=3151071592>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://gdimg.gmarket.co.kr/3979168269/still/80?ver=1775462871>) · [Gmarket Camel 品牌店](<https://global.gmarket.co.kr/item?goodsCode=3151071592>)。品牌店 CPF1320IPS 选项的缩略图。
+
+- [Camel 韩国品牌商城](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 品牌主页。韩国品牌商城。具体型号见商品页。
+
+- [Gmarket Camel 13.2 英寸选项](<https://global.gmarket.co.kr/item?goodsCode=3151071592>) · 韩国 · 待复核。品牌店商品选择列表明确列 CPF1320IPS，具体选项现货待核。
+
+- [Coupang 韩国渠道](<https://www.coupang.com/vp/products/8225057929>) · 韩国 · 待复核。韩国公开零售或品牌页面列该产品，当前库存未核实。
+
+- [Danawa 韩国渠道](<https://prod.danawa.com/info/?pcode=64298315>) · 韩国 · 待复核。韩国公开零售或品牌页面列该产品，当前库存未核实。
 
 ## 相框规格
 

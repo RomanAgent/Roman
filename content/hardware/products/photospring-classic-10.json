@@ -13,6 +13,33 @@
     "priceAmount": 109,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "PhotoSpring Classic 10″ 美国官方商品页",
+        "url": "https://photospring.com/products/photospring-10-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PhotoSpring 官方渠道",
+        "url": "https://photospring.com/products/photospring-10-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/816uplXZHkL._AC_SL1500_.jpg",
+      "sourceUrl": "https://photospring.com/products/photospring-10-frame",
+      "credit": "PhotoSpring",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "照片和较长的家庭视频可以放在同一台设备，物理介质适合补传旧照片。",
   "officialUrl": "https://photospring.com/products/photospring-10-frame",
   "status": "on_sale",

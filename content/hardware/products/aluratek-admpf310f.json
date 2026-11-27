@@ -14,8 +14,42 @@
     "priceAmount": 79.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ADMPF310F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+        "market": "美国",
+        "status": "preorder",
+        "note": "页面接受特殊订单并标预计等待时间。"
+      },
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌型号页显示缺货，保留链接用于查看补货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-digital-photo-frame-4gb-main-min.jpg?v=1756331298&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
   "tagline": "多媒体和内存适合固定内容播放。分辨率、文件兼容性与延期交付值得一起核查。",
-  "officialUrl": "https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html",
+  "officialUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch",
   "status": "preorder",
   "statusEvidence": "B&H 美国可加购，标为 Special Order，预计 2 至 4 周。",
   "regions": [

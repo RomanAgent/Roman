@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://us.myfirst.tech/products/myfirst-frame-clario>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://us.myfirst.tech/cdn/shop/files/imgi_19_cd5a55c7-6ac1-4d30-8023-f3744283e3fa.png?v=1774346137&width=1946>) · [myFirst](<https://us.myfirst.tech/products/myfirst-frame-clario>)。对应型号的商品图库图片。
+
+- [myFirst Frame Clario 美国官方商品页](<https://us.myfirst.tech/products/myfirst-frame-clario>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [myFirst 官方渠道](<https://us.myfirst.tech/products/myfirst-frame-clario>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：带相框模式的智能屏

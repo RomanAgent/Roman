@@ -14,6 +14,33 @@
     "priceAmount": 6580,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009177436/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/177/436/100000001009177436_10201_001.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009177436/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
   "tagline": "日本渠道中 7 英寸离线选项适合桌面或柜边简易陈列。",
   "officialUrl": "https://www.yodobashi.com/product/100000001009177436/",
   "status": "on_sale",

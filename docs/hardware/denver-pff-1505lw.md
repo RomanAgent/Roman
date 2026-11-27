@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14532%2FPFF-1505LW-90+%281%29.png&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704>)。Denver PFF-1505LW 的型号页面主图。
+
+- [Denver PFF-1505LW 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Informatique 荷兰 PFF-1505LW](<https://www.informatique.nl/281056/denver-frameo-pff-1505lw-39-6cm-15-6.html>) · 荷兰 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
+
 ## 相框规格
 
 - 形态：联网相框

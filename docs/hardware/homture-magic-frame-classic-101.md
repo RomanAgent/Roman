@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://homture.com/products/classic-magic-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img-va.myshopline.com/image/store/1757578740244/-2-1.jpg?h=2000&q=80&w=2000>) · [Homture](<https://homture.com/products/classic-magic-frame>)。对应商品页产品图。
+
+- [Homture Magic Frame Classic 美国商品页](<https://homture.com/products/classic-magic-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Homture 官方渠道](<https://homture.com/products/classic-magic-frame>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

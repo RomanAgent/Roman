@@ -14,6 +14,39 @@
     "priceAmount": 5199,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Lifelong 10.1″ Wi-Fi Digital Photo Frame",
+        "url": "https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Lifelong 官方商店",
+        "url": "https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app",
+        "market": "印度",
+        "status": "needs_check",
+        "note": "印度官网显示售罄，仍列出促销标价和完整型号。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴 10.1 英寸 Frameo 定制相框",
+        "url": "https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html",
+        "note": "供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。"
+      }
+    ],
+    "image": {
+      "url": "https://www.lifelongindiaonline.com/cdn/shop/files/1_a8cc9dcc-5231-43fe-91dd-1f0c929680e9.jpg?v=1758539429&width=940",
+      "sourceUrl": "https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app",
+      "credit": "Lifelong",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "印度本地品牌的 32 GB 价位样本，官网当前缺货。",
   "officialUrl": "https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app",
   "status": "needs_check",

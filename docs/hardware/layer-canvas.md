@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://layer.com/faq>)
+- [产品资料 / 购买渠道](<https://layer.com/canvas>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://layer-website-assets.b-cdn.net/cosmos-preorder/layer-canvas-consumer-bg/video_poster.jpg>) · [Layer](<https://layer.com/canvas>)。客户端型号的官方墙面布置图。
+
+- [Layer Canvas 官方型号资料](<https://layer.com/canvas>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Layer 官方预约说明](<https://layer.com/faq>) · 美国 · 付费预约 · 非正式订单。官方 FAQ 提供可退预约金入口及交付条件。
 
 ## 相框规格
 

@@ -14,6 +14,33 @@
     "priceAmount": 179,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "BRAUN Photo Technik DigiFrame 1518 WiFi 官网",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "BRAUN Photo Technik 官方商店",
+        "url": "https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://braun-germany.de/3216-large_default/braun-digiframe-1518-wifi.jpg",
+      "sourceUrl": "https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html",
+      "credit": "BRAUN Photo Technik",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "屏幕升级至 15.6 英寸，8 GB 储存仍适合以相片轮播为主。",
   "officialUrl": "https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html",
   "status": "on_sale",

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.nixplay.com/cdn/shop/files/01_Box_frame__W10K_Black_Silver.png?v=1776130788&width=1600>) · [Nixplay](<https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch>)。对应商品页产品图。
+
+- [Nixplay Modern 10.1″ 官方商品页](<https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Walmart · Nixplay W10K 白色款](<https://www.walmart.com/ip/977797159>) · 美国 · 在售。商品页列 W10K 白色及加购；由 Nixplay 销售、Walmart 履约。
+
 ## 相框规格
 
 - 形态：联网相框

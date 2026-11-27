@@ -13,6 +13,33 @@
     "priceAmount": 249,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Walden 15″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/WALDEN_INK_MAT/product-image--1-00abb7e0480f9ede62cf6be5bbbb5991e881ebab6719b42d7bec5742d403fd24.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/walden-ink-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "比 Aspen 更适合隔着客厅观看或壁挂，同分辨率意味着近看像素密度较低。",
   "officialUrl": "https://auraframes.com/digital-frames/color/walden-ink-mat",
   "status": "on_sale",

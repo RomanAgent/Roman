@@ -13,6 +13,33 @@
     "priceAmount": 169,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Amivo AI 相框官方下单页",
+        "url": "https://amivoframe.com/products/amivo-smart-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amivo 官方渠道",
+        "url": "https://amivoframe.com/products/amivo-smart-digital-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://amivoframe.com/cdn/shop/files/200KB_72c9e5da-c775-4eaa-a74f-d6eb3e686fc3.jpg?v=1794219755&width=1445",
+      "sourceUrl": "https://amivoframe.com/products/amivo-smart-digital-frame",
+      "credit": "Amivo",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "把远程相册延伸成家庭语音交流，物理开关让接收方能自行停用 AI。",
   "officialUrl": "https://amivoframe.com/products/amivo-smart-digital-frame",
   "status": "on_sale",

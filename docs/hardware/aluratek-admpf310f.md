@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html>)
+- [产品资料 / 购买渠道](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-10-digital-photo-frame-4gb-main-min.jpg?v=1756331298&width=720>) · [Aluratek](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek ADMPF310F 型号页](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [B&H 美国商品页](<https://www.bhphotovideo.com/c/product/1042064-REG/aluratek_admpf310f_10_1_digital_photo_frame_4gb.html>) · 美国 · 预售 / 接受延期订单。页面接受特殊订单并标预计等待时间。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-10-inch>) · 美国 · 待复核。品牌型号页显示缺货，保留链接用于查看补货。
 
 ## 相框规格
 

@@ -11,6 +11,33 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "相册自动同步比逐张通过分享码发送更适合由家庭主账号维护。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "NETGEAR Meural WiFi Photo Frame MC315GDW 官方商品页",
+        "url": "https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "NETGEAR 官方商店",
+        "url": "https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/",
+        "market": "英国",
+        "status": "needs_check",
+        "note": "NETGEAR 英国官网保留型号和规格，当前购买渠道需核实。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://assets.netgear.com/transform/5aa8f4cd-8833-4315-9d34-3df1ca42e9dd/photoframe-hero-image",
+      "sourceUrl": "https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/",
+      "credit": "NETGEAR",
+      "note": "NETGEAR Meural WiFi Photo Frame MC315GDW 的型号页面主图。"
+    }
+  },
   "tagline": "相册自动同步比逐张通过分享码发送更适合由家庭主账号维护。",
   "officialUrl": "https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/",
   "status": "needs_check",

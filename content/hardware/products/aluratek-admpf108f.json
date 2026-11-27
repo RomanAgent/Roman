@@ -14,8 +14,42 @@
     "priceAmount": 55.13,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ADMPF108F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "Walmart 美国商品页",
+        "url": "https://www.walmart.com/ip/14151284",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "同一 ADMPF108F 型号的消费零售页，邮编库存按结算。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-4gb-main-min.jpg?v=1755818129&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
   "tagline": "同为 8 英寸，选择它的理由是需要本地多媒体；若只轮播图片，可比较更便宜的基础型号。",
-  "officialUrl": "https://www.square-technology.com/Products/all?fc3=30030121",
+  "officialUrl": "https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch",
   "status": "on_sale",
   "statusEvidence": "美国 Square Technology 型号列表显示 4 台库存。",
   "regions": [

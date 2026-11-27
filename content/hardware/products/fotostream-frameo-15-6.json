@@ -5,18 +5,46 @@
   "category": "smart-frames",
   "frame": {
     "kind": "wifi",
+    "model": "HNTECH04N",
     "screen": "15.6 英寸显示",
     "design": "随附可切换外框",
     "sharing": "Frameo 经 Wi-Fi 收图及视频",
     "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
     "insight": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
-    "priceAmount": 229.95,
+    "priceAmount": 248,
     "currency": "AUD"
+  },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "FotoStream 15.6″ Wi-Fi 三边框版",
+        "url": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "url": "https://www.harveynorman.com.au/fotostream-15-6-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html",
+        "title": "Harvey Norman 澳大利亚商品页",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "商品页和品牌页面型号均为 HNTECH04N，零售页给出 32 GB 规格及加购。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://fotostream.com.au/cdn/shop/files/HNTECH01N_FOTOSTREAM_7_INCH_DIGITAL_PHOTO_FRAME_1800x1800pxFRONT_VIEW_ALL_FRAMES2_8999f2d2-58d8-432d-acee-40cf5feb64e5.png?v=1779432844&width=416",
+      "sourceUrl": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
+      "credit": "FotoStream",
+      "note": "从相应型号主图图库核对。"
+    }
   },
   "tagline": "为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。",
   "officialUrl": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
-  "status": "needs_check",
-  "statusEvidence": "澳洲品牌目录显示售罄，所列为该产品标价。",
+  "status": "on_sale",
+  "statusEvidence": "澳大利亚 Harvey Norman 对应型号 HNTECH04N 可加购，配送与库存按邮编。品牌直售页显示售罄。",
   "regions": [
     "澳大利亚"
   ],
@@ -25,8 +53,8 @@
     "note": "已核查所列市场，中国大陆购买和服务条件待确认。"
   },
   "price": {
-    "text": "AUD 229.95",
-    "note": "所列市场商品页标价，促销和库存会变动。"
+    "text": "AUD 248",
+    "note": "澳大利亚 Harvey Norman 页面核查快照，促销与库存以结算为准。"
   },
   "ai": {
     "type": "undisclosed",
@@ -35,6 +63,7 @@
   },
   "highlights": [
     "联网相框",
+    "HNTECH04N",
     "15.6 英寸显示",
     "随附可切换外框"
   ],
@@ -45,7 +74,7 @@
     "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
     "technology": "显示规格为15.6 英寸显示 内容路径为Frameo 经 Wi-Fi 收图及视频",
     "aesthetics": "外观与摆放。随附可切换外框 展示效果可沿所列屏幕规格对照实际观看位置。",
-    "risks": "本型号销售证据显示，澳洲品牌目录显示售罄，所列为该产品标价。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "risks": "本型号销售证据显示，澳大利亚 Harvey Norman 对应型号 HNTECH04N 可加购，配送与库存按邮编。品牌直售页显示售罄。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
     "opportunity": "差异化判断。为家庭公共空间扩大尺寸，澳洲官网仍列产品但购买需看渠道。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
   },
   "niche": {
@@ -71,12 +100,21 @@
   ],
   "sources": [
     {
+      "title": "Harvey Norman 澳大利亚商品页",
+      "url": "https://www.harveynorman.com.au/fotostream-15-6-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html",
+      "note": "商品页和品牌页面型号均为 HNTECH04N，零售页给出 32 GB 规格及加购。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
       "title": "FotoStream 15.6″ Wi-Fi 三边框版",
       "url": "https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949",
       "note": "核对当地挂牌、型号及已公开的规格。",
       "kind": "product-source",
       "supports": [
-        "status",
         "technology"
       ]
     }

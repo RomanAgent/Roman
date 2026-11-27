@@ -10,15 +10,25 @@
 
 ## 销售与购买
 
-- 状态：待复核。Walmart 美国目录可检索并显示价格，当前交付库存待确认。
+- 状态：在售。Aluratek 美国官方型号页面显示现货与加购，交付以结算为准。
 
 - 地区：美国
 
-- 价格：USD 44.99。Walmart 美国列表价格。
+- 价格：USD 49.99。美国品牌型号页定价，促销与配送以结算为准。
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz>)
+- [产品资料 / 购买渠道](<https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-distressed-wood-automatic-slideshow-main-min.jpg?v=1755713205&width=720>) · [Aluratek](<https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek ADPFD08F 型号页](<https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch>) · 美国 · 在售。品牌站列出商品与购买入口，配送和库存以结算为准。
 
 ## 相框规格
 
@@ -70,7 +80,7 @@
 
 ## 关键风险
 
-本型号销售证据显示，Walmart 美国目录可检索并显示价格，当前交付库存待确认。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。
+本型号销售证据显示，Aluratek 美国官方型号页面显示现货与加购，交付以结算为准。 使用上可优先核验以下事项。核对存储卡文件系统、手机导出格式、文件数量限制和断电后播放能否恢复。
 
 ## 机会与验证
 
@@ -88,8 +98,10 @@
 
 ## 来源
 
-1. [Walmart Aluratek 目录](<https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz>) — 核对型号和美区挂牌价。
+1. [Aluratek 美国官方店](<https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch>) — 品牌站列出商品与购买入口，配送和库存以结算为准。
 
-2. [Aluratek ADPFD08F 规格书](<https://files.bbystatic.com/b7p9FVUZQeAK273xizmMoA%3D%3D/777a08b4-1605-4f86-9b47-4687f3524048.pdf>) — 核对面板、背部按键和导入。
+2. [Walmart Aluratek 目录](<https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz>) — 核对型号和美区挂牌价。
+
+3. [Aluratek ADPFD08F 规格书](<https://files.bbystatic.com/b7p9FVUZQeAK273xizmMoA%3D%3D/777a08b4-1605-4f86-9b47-4687f3524048.pdf>) — 核对面板、背部按键和导入。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/aluratek-adpfd08f)

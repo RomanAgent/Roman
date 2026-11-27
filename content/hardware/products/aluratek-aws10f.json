@@ -14,6 +14,33 @@
     "priceAmount": 74.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek AWS10F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751476543&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "全尺寸 SD 和 USB 双入口适合把旧数码相机照片直接带到相框，买前可核对面板批次。",
   "officialUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
   "status": "on_sale",

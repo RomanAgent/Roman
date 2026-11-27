@@ -14,6 +14,33 @@
     "priceAmount": 79.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1000 Wi-Fi ONE 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/4443-large_default/copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "同品牌 10 英寸 Wi-Fi 入门款，适合接受半容量以降低购置价格的用户。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/photo-frames/306-copy-of-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265548675.html",
   "status": "on_sale",

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://us.tcl.com/cdn/shop/files/20261016-130234.jpg?v=1792129308&width=1500>) · [TCL](<https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version>)。从相应型号主图图库核对。
+
+- [TCL A300L Designer Series Picture Frame TV（2026） 官方](<https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [TCL 官方商店](<https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version>) · 美国 · 在售。TCL 美国品牌店显示可加入购物车。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

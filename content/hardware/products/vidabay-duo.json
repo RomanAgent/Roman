@@ -13,8 +13,48 @@
     "priceAmount": 52.24,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "VidaBay Duo 官方型号页",
+        "url": "https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      },
+      {
+        "title": "VidaBay Duo 官方商品页",
+        "url": "https://vidabay.net/shop/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "VidaBay 官方商店",
+        "url": "https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/",
+        "market": "美国",
+        "status": "preorder",
+        "note": "官方页面接受预订，页面预计 2026-12-06 发货。"
+      },
+      {
+        "title": "VidaBay 官方商店",
+        "url": "https://vidabay.net/shop/",
+        "market": "美国",
+        "status": "preorder",
+        "note": "官方页面接受预订，页面预计 2026-12-06 发货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://vidabay.net/wp-content/uploads/2026/10/double-screen-red-1-2.webp",
+      "sourceUrl": "https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/",
+      "credit": "VidaBay",
+      "note": "VidaBay Duo 的型号页面主图。"
+    }
+  },
   "tagline": "双面设计适合手持轮换，省去再次贴手机就能切换两张照片。",
-  "officialUrl": "https://vidabay.net/shop/",
+  "officialUrl": "https://vidabay.net/product/vidabay-duo-dual-sided-e-ink-display-red-blue/",
   "status": "preorder",
   "statusEvidence": "官方页面接受预订，页面预计 2026-12-06 发货。",
   "regions": [

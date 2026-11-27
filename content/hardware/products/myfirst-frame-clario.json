@@ -13,6 +13,33 @@
     "priceAmount": 79.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "myFirst Frame Clario 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-clario",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://us.myfirst.tech/cdn/shop/files/imgi_19_cd5a55c7-6ac1-4d30-8023-f3744283e3fa.png?v=1774346137&width=1946",
+      "sourceUrl": "https://us.myfirst.tech/products/myfirst-frame-clario",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "照片播放与亲子通话集中在一台设备，联系名单可由家长管理。",
   "officialUrl": "https://us.myfirst.tech/products/myfirst-frame-clario",
   "status": "on_sale",

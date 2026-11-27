@@ -13,6 +13,33 @@
     "priceAmount": 112,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Cozyla Frame 10 美国官方商品页",
+        "url": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Cozyla 官方渠道",
+        "url": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.cozyla.com/cdn/shop/files/Cozyla_digital_photo_frame_cb8b1d8d-c8a5-4439-babc-9e367b8a1fdd.webp?v=1793325893&width=1720",
+      "sourceUrl": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
+      "credit": "Cozyla",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "既支持上传较长视频，也能预先配置收件人的 Wi-Fi，适合远程礼赠。",
   "officialUrl": "https://www.cozyla.com/products/wifi-digital-picture-frame-unlimited-storage-digital-photo-frame-video-frame",
   "status": "on_sale",

@@ -14,6 +14,33 @@
     "priceAmount": 152,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Nixplay Modern 10.1″ 官方商品页",
+        "url": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart · Nixplay W10K 白色款",
+        "url": "https://www.walmart.com/ip/977797159",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "商品页列 W10K 白色及加购；由 Nixplay 销售、Walmart 履约。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.nixplay.com/cdn/shop/files/01_Box_frame__W10K_Black_Silver.png?v=1776130788&width=1600",
+      "sourceUrl": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
+      "credit": "Nixplay",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "屏幕与 W10P 同尺寸同分辨率，主要区别是边框和内衬风格。",
   "officialUrl": "https://www.nixplay.com/products/nixplay-smart-photo-frame-10-1-inch-touch",
   "status": "on_sale",

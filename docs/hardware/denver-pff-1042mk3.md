@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736>)
+- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14484%2FPFF-1042LWMK3+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727>)。Denver PFF-1042LWMK3 的型号页面主图。
+
+- [Denver PFF-1042LWMK3 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Harald Nyborg 丹麦 PFF-1042LWMK3](<https://www.harald-nyborg.dk/denver-fotoramme-frameo-101-egetrae>) · 丹麦 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
 
 ## 相框规格
 
@@ -88,6 +98,6 @@
 
 ## 来源
 
-1. [Denver PFF-1042LWMK3 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736>) — 核对产品型号、显示、外观及 Frameo 分享规格。
+1. [Denver PFF-1042LWMK3 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727>) — 官方型号资料，可核对照片或技术规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/denver-pff-1042mk3)

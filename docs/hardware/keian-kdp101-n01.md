@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.keian.co.jp/archives/pro_cate/digital-photo-flame>)
+- [产品资料 / 购买渠道](<https://www.keian.co.jp/archives/products/kdp10-1-n01>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.keian.co.jp/img/2024/07/KDP10.1-N01-WH_1.jpg>) · [恵安官网](<https://www.keian.co.jp/archives/products/kdp10-1-n01>)。官网对应型号外观，代表性配色。
+
+- [恵安官方型号页](<https://www.keian.co.jp/archives/products/kdp10-1-n01>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [恵安官方数码相框目录](<https://www.keian.co.jp/archives/pro_cate/digital-photo-flame>) · 品牌主页。品牌型号总表。
+
+- [Yodobashi 日本商品页](<https://www.yodobashi.com/category/19055/38096/218144/ranking/>) · 日本 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

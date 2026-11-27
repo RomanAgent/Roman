@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "黑框 15.6 英寸入门规格，存储扩展对使用视频轮播更有价值。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1515B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Proshop 丹麦 PFF-1515B",
+        "url": "https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-1515B-Black/3252551",
+        "market": "丹麦",
+        "status": "on_sale",
+        "note": "丹麦零售页面标注现货，具体库存和配送以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14520%2FDENVER+PFF-1515B+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115",
+      "credit": "Denver",
+      "note": "Denver PFF-1515B 的型号页面主图。"
+    }
+  },
   "tagline": "黑框 15.6 英寸入门规格，存储扩展对使用视频轮播更有价值。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1515b-black-id5115",
   "status": "needs_check",

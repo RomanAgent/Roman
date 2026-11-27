@@ -14,8 +14,42 @@
     "priceAmount": 110420,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店商品页列 CPF1010IPS，可加购物车，限韩国配送。"
+      },
+      {
+        "title": "SSG 韩国商品页",
+        "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000596483037",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3151071592/still/600?ver=1782795067",
+      "sourceUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同品牌离线 PF 系列基础上增加 Wi-Fi 与触屏，适合远程维护家庭内容。",
-  "officialUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000596483037",
+  "officialUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
   "status": "needs_check",
   "statusEvidence": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
   "regions": [

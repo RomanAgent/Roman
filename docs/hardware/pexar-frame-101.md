@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://pexar.com/products/10-1-digital-picture-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://pexar.com/cdn/shop/files/10.1.jpg?v=1762485004&width=1600>) · [Pexar](<https://pexar.com/products/10-1-digital-picture-frame>)。对应型号的商品图库图片。
+
+- [Pexar Frame 10.1″ 官方商品页](<https://pexar.com/products/10-1-digital-picture-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Pexar 官方渠道](<https://pexar.com/products/10-1-digital-picture-frame>) · 美国 · 待复核。Pexar 美国商品目录列价，但未在型号商品页确认直购库存。
+
 ## 相框规格
 
 - 形态：联网相框

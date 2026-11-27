@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.agfaphoto-gtc.com/389-large_default/digital-photo-frame-agfaphoto-realiview-apf700-7-inch.jpg>) · [AgfaPhoto](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html>)。从相应型号主图图库核对。
+
+- [AgfaPhoto Realiview APF700 官网](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [AgfaPhoto 官方商店](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html>) · 法国 · 在售。品牌官方欧洲商品页列有一键购买。
+
 ## 相框规格
 
 - 形态：离线数码相框

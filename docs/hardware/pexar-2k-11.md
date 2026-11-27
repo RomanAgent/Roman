@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://pexar.com/products/11-inch-digital-picture-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Featured_Products_11_Black_2_2x_7bc10d04-ce8c-43fc-a5c7-2ce585f8c8e0.webp?v=1772617425>) · [Pexar](<https://pexar.com/products/11-inch-digital-picture-frame>)。对应商品页产品图。
+
+- [Pexar 2K 11″ 官方商品页](<https://pexar.com/products/11-inch-digital-picture-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Pexar 官方渠道](<https://pexar.com/products/11-inch-digital-picture-frame>) · 美国 · 在售。Pexar 美国官方商品目录列价及购买入口。
+
 ## 相框规格
 
 - 形态：联网相框

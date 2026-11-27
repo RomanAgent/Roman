@@ -14,6 +14,33 @@
     "priceAmount": 49.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Sonicgrace SDPF10S 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Sonicgrace 官方渠道",
+        "url": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/10s_01.jpg?v=1786013587&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
+      "credit": "Sonicgrace",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "给主要保留 SD 卡老照片的家庭，可避开手机配对与网络账户。",
   "officialUrl": "https://mall.eco4lifehome.com/products/sonicgrace-10-1-digital-photo-frame-with-remote-control-16-9-lcd-screen-photo-only-slide-show-support-sd-card-usb-slot-built-in-calendar-and-clock-wall-mountable",
   "status": "on_sale",

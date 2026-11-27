@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.flashtrade.net/uploads/pdf2/20240913-cabin.pdf>)
+- [产品资料 / 购买渠道](<https://www.asanumashoukai.co.jp/c/cabin/4906238828699>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image.yodobashi.com/product/100/000/001/008/735/015/100000001008735015_10201.jpg>) · [Yodobashi 日本商品页](<https://www.yodobashi.com/product/100000001008735015/>)。日本单品页面以对应型号展示外观；部分型号有多种配色。
+
+- [Cabin 日本官方产品页](<https://www.asanumashoukai.co.jp/c/cabin/4906238828699>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Cabin 官方品牌页](<https://www.asanumashoukai.co.jp/c/cabin>) · 品牌主页。品牌归属见浅沼商会；型号购置查日本零售单品。
+
+- [浅沼商会 Cabin 官方商城](<https://www.asanumashoukai.co.jp/c/cabin/4906238828699>) · 日本 · 在售。日本品牌商城公开商品与订购入口。
+
+- [Yodobashi 日本商品页](<https://www.yodobashi.com/product/100000001008735015/>) · 日本 · 在售。日本品牌商城或零售目录有购买渠道。库存依地区及颜色。
 
 ## 相框规格
 

@@ -2401,8 +2401,8 @@
       "美国"
     ],
     "kind": "wifi",
-    "status": "on_sale",
-    "statusNote": "Walmart 美国 AEEZO 列表提供购买入口，部分区域可能不同。",
+    "status": "needs_check",
+    "statusNote": "Walmart 对应白色 16GB Frameo 型号商品页显示缺货，保留型号渠道。",
     "price": {
       "amount": 43.69,
       "currency": "USD",
@@ -2414,6 +2414,11 @@
     "subscription": "Frameo 基础免费，可选 Plus。",
     "insight": "比 32GB AiMOR 版机内空间少，但能复用家人现有 Frameo 连接和操作习惯。",
     "sources": [
+      {
+        "title": "Walmart AEEZO 10.1 英寸 Frameo 白款",
+        "url": "https://www.walmart.com/ip/5383891229",
+        "note": "美国商品页显示白色 16GB 款缺货；销售商为 KAPOLAND TRADING，Walmart 配送。"
+      },
       {
         "title": "Walmart 美国 AEEZO 相框列表",
         "url": "https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie",

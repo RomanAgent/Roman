@@ -14,6 +14,33 @@
     "priceAmount": 153,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 107 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-107-30520",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-107-30520",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30520_Smart_Frame_WiFi_107_01_Kalenderansicht_68ef9074-ce79-458d-b1cd-18f4371cabfb.png?v=1776422508&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smart-frame-wifi-107-30520",
+      "credit": "Rollei",
+      "note": "Rollei 107 的型号页面主图。"
+    }
+  },
   "tagline": "规格落在主流 10 英寸档，价格需要结合边框做工与渠道促销比较。",
   "officialUrl": "https://www.rollei.de/products/smart-frame-wifi-107-30520",
   "status": "on_sale",

@@ -10,7 +10,7 @@
 
 ## 销售与购买
 
-- 状态：在售。品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。
+- 状态：待复核。Muse Frame 官网 10 英寸黑木和白木变体均显示不可购，补货时间待确认。
 
 - 地区：美国、跨境直邮
 
@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.museframe.io/products/muse-frame>)
+- [产品资料 / 购买渠道](<https://www.museframe.io/products/muse-frame?variant=50754316370084>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/0611/4256/5028/files/10__Black_-_5.jpg?v=1773010471&width=720>) · [Muse Frame](<https://www.museframe.io/products/muse-frame?variant=50754316370084>)。10 英寸黑色木框对应官方变体图。
+
+- [Muse Frame 2 对应尺寸页面](<https://www.museframe.io/products/muse-frame?variant=50754316370084>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Muse Frame 官方商城](<https://www.museframe.io/products/muse-frame?variant=50754316370084>) · 美国 · 待复核。官网两种饰面都标为不可购，补货时间待确认。
 
 ## 相框规格
 
@@ -70,7 +80,7 @@
 
 ## 关键风险
 
-本型号销售证据显示，品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。
+本型号销售证据显示，Muse Frame 官网 10 英寸黑木和白木变体均显示不可购，补货时间待确认。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。
 
 ## 机会与验证
 
@@ -88,8 +98,10 @@
 
 ## 来源
 
-1. [Muse Frame 2 官方购买页](<https://www.museframe.io/products/muse-frame>) — 尺寸报价、购买选项及个人内容功能。
+1. [Muse Frame 官方商城](<https://www.museframe.io/products/muse-frame?variant=50754316370084>) — 官网两种饰面都标为不可购，补货时间待确认。
 
-2. [Muse Frame 官方尺寸规格](<https://www.museframe.io/pages/size-chart>) — 常规尺寸的分辨率、接口及艺术内容差异。
+2. [Muse Frame 2 官方购买页](<https://www.museframe.io/products/muse-frame>) — 尺寸报价、购买选项及个人内容功能。
+
+3. [Muse Frame 官方尺寸规格](<https://www.museframe.io/pages/size-chart>) — 常规尺寸的分辨率、接口及艺术内容差异。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/muse-frame-2-10)

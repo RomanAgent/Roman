@@ -14,6 +14,33 @@
     "priceAmount": 69.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1000 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/1031-large_default/digital-photo-frame-agfaphoto-realiview-apf1000-10-inch.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "保留日历与显示功能，可以按本地离线用途与 ONE 版比价。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html",
   "status": "on_sale",

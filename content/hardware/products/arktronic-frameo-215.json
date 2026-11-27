@@ -13,8 +13,34 @@
     "priceAmount": 219.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Walmart 美国 · Arktronic 21.5 英寸黑色",
+        "url": "https://www.walmart.com/ip/18443569665",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页对应同型号规格，库存按收货地。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 21.5 英寸 32GB Frameo 同规格供货",
+        "url": "https://www.alibaba.com/product-introduction/21-5-Inch-WiFi-Cloud-Picture_1601248588805.html",
+        "note": "供应商品列 21.5 英寸 1920×1080、IPS 触控、32GB、Frameo。外壳、固件及代工关系需要供应商核对。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/Arktronic-FRAMEO-21-5-inch-Digital-Photo-Frame-1920-x-1080-Touchscreen-32GB-Black_198b4081-d7d8-4f48-ba95-1346a8e5feee.dbf2e4c7370492a36aff1cc4b2d56b7f.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/18443569665",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "客厅或走廊远看很醒目，1920 × 1080 在 21.5 英寸上近看像素密度低于常规 10 英寸高分屏。",
-  "officialUrl": "https://business.walmart.com/ip/18443569665",
+  "officialUrl": "https://www.walmart.com/ip/18443569665",
   "status": "on_sale",
   "statusEvidence": "Walmart 美国线上商品页有报价和配送入口，实际库存按地址。",
   "regions": [

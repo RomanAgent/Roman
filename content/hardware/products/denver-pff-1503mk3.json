@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "同为 15.6 英寸，保留双 USB 和存储卡入口，便于混合使用旧相册。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1503BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1503bmk3-black-id4700",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Photopoint 爱沙尼亚 PFF-1503BMK3",
+        "url": "https://www.photopoint.ee/en/digital-photo-frames/8421635-denver-digital-photo-frame-156-pff-1503bmk3-black",
+        "market": "爱沙尼亚",
+        "status": "on_sale",
+        "note": "同店分类明确标注完整型号与现货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14527%2FDENVER+PFF-1503BMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1503bmk3-black-id4700",
+      "credit": "Denver",
+      "note": "Denver PFF-1503BMK3 的型号页面主图。"
+    }
+  },
   "tagline": "同为 15.6 英寸，保留双 USB 和存储卡入口，便于混合使用旧相册。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1503bmk3-black-id4700",
   "status": "needs_check",

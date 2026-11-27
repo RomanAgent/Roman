@@ -11,6 +11,33 @@
     "subscription": "PhotoShare Frame 基础 App 免费。",
     "insight": "LED 灯条可作为收到新照片时的视觉提示和装饰，适用于个人桌面。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home MyLuma LED PhotoShare 7″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/myluma/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/myluma/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌店列为促销机型，商品页提供购买入口；公开文本未展示金额。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/01_myluma_white-lightning_silo-front-scaled.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/myluma/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "LED 灯条可作为收到新照片时的视觉提示和装饰，适用于个人桌面。",
   "officialUrl": "https://www.mysimplysmarthome.com/shop/myluma/",
   "status": "on_sale",

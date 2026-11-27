@@ -12,8 +12,35 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "中性色调与常见木纹区分，面板指标与该品牌其他主流 10.1 英寸型号接近。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1026B 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "avXperten PFF-1026B",
+        "url": "https://www.avxperten.com/denver-frameo-pff-1026b-digital-photo-frame-101-touch-screen-wifi-.asp",
+        "market": "欧洲",
+        "status": "on_sale",
+        "note": "英文欧元店列出黑色 PFF-1026B 与现货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+      "credit": "Denver",
+      "note": "Denver PFF-1026B 的型号页面主图。"
+    }
+  },
   "tagline": "中性色调与常见木纹区分，面板指标与该品牌其他主流 10.1 英寸型号接近。",
-  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742",
+  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
   "status": "needs_check",
   "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
   "regions": [
@@ -72,11 +99,10 @@
   ],
   "sources": [
     {
-      "title": "Denver PFF-1026B 官网",
-      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742",
-      "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+      "title": "Denver PFF-1026B 官方型号页",
+      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+      "note": "官方型号资料，可核对照片或技术规格。",
       "kind": "product-source",
-      "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=1280",
       "supports": [
         "status",
         "technology"

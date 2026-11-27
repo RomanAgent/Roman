@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
     "insight": "英国助老设备品牌提供的家庭影像款，适合观察获取图片、反应表情等照护场景。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Geemarc VISO PHOTO 10",
+        "url": "https://geemarc.com/uk/product/viso-photo-10/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Geemarc 当地零售商页面",
+        "url": "https://www.conrad.com/en/p/geemarc-visophoto10-blk-vde-digital-photo-frame-25-7-cm-10-1-inch-32-gb-black-3857834.html",
+        "market": "欧洲",
+        "status": "needs_check",
+        "note": "英国品牌官网仍列规格，当前零售库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://geemarc.com/uk/wp-content/uploads/sites/2/2025/09/VISO-PHOTO-10_1-scaled.jpg",
+      "sourceUrl": "https://geemarc.com/uk/product/viso-photo-10/",
+      "credit": "Geemarc",
+      "note": "Geemarc VISOPHOTO10 的型号页面主图。"
+    }
+  },
   "tagline": "英国助老设备品牌提供的家庭影像款，适合观察获取图片、反应表情等照护场景。",
   "officialUrl": "https://geemarc.com/uk/product/viso-photo-10/",
   "status": "needs_check",

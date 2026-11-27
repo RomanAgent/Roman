@@ -74,12 +74,25 @@ for(const row of mediaRows){
 const mediaOrder={product:0,reference:1,'official-structure':1,'ai-exploded':2};
 for(const p of products){const m=mediaMap.get(p.id);p.images=(m?.images||[]).sort((a,b)=>mediaOrder[a.kind]-mediaOrder[b.kind]);p.mediaNotes=m?.notes||[];}
 metadata.mediaCoverage={products:products.filter(p=>p.images.some(i=>i.kind==='product')).length,references:products.filter(p=>p.images.some(i=>['reference','official-structure'].includes(i.kind))).length,aiExploded:products.filter(p=>p.images.some(i=>i.kind==='ai-exploded')).length,totalImages:products.reduce((n,p)=>n+p.images.length,0)};
+const frameRows = products.filter(p=>p.frame);
+metadata.frameEvidence = {
+  products: frameRows.length,
+  photos: frameRows.filter(p=>p.frameLinks.image||p.images.some(i=>i.kind==='product')).length,
+  modelSites: frameRows.filter(p=>p.frameLinks.official.some(link=>link.scope==='model')).length,
+  brandSites: frameRows.filter(p=>p.frameLinks.official.length).length,
+  retailChannels: frameRows.filter(p=>p.frameLinks.channels.length).length,
+  oemLeads: frameRows.filter(p=>p.frameLinks.oem.length).length,
+};
 metadata.excludedProducts=excludedProducts.map(p=>({id:p.id,name:p.name,reason:p.scopeNote||'非个人/家庭消费用途，保留在专业设备档案。'}));
 products.sort((a,b)=>metadata.categories.findIndex(c=>c.id===a.category)-metadata.categories.findIndex(c=>c.id===b.category)||a.brand.localeCompare(b.brand));
 await writeFile(new URL('catalog.json',dir),JSON.stringify({...metadata,products},null,2)+'\n');
 await mkdir(new URL('products/',dir),{recursive:true});
 await Promise.all(products.map(p=>writeFile(new URL(`products/${p.id}.json`,dir),JSON.stringify(p,null,2)+'\n')));
-const listingProducts=products.map(p=>({id:p.id,name:p.name,brand:p.brand,category:p.category,...(p.toyKind?{toyKind:p.toyKind}:{}),...(p.frame?{frame:p.frame}:{}),tagline:p.tagline,status:p.status,saleMode:p.saleMode,checkedAt:p.checkedAt,regions:p.regions,price:{text:p.price.text},china:{availability:p.china.availability},ai:{type:p.ai.type,description:p.ai.description},highlights:p.highlights,niche:{level:p.niche.level},images:p.images.filter(i=>i.kind==='product').map(i=>({kind:i.kind,path:i.path,alt:i.alt})),...(p.deepDive?{deepDive:{innovationProfile:p.deepDive.innovationProfile}}:{})}));
+function frameListing(p) {
+ const {official, channels, image, oem} = p.frameLinks;
+ return {frame:p.frame, frameLinks:{official:official.slice(0,1), channels:channels.slice(0,1), ...(image?{image}:{}), hasOem:oem.length>0}};
+}
+const listingProducts=products.map(p=>({id:p.id,name:p.name,brand:p.brand,category:p.category,...(p.toyKind?{toyKind:p.toyKind}:{}),...(p.frame?frameListing(p):{}),tagline:p.tagline,status:p.status,saleMode:p.saleMode,checkedAt:p.checkedAt,regions:p.regions,price:{text:p.price.text},china:{availability:p.china.availability},ai:{type:p.ai.type,description:p.ai.description},highlights:p.highlights,niche:{level:p.niche.level},images:p.images.filter(i=>i.kind==='product').map(i=>({kind:i.kind,path:i.path,alt:i.alt})),...(p.deepDive?{deepDive:{innovationProfile:p.deepDive.innovationProfile}}:{})}));
 await writeFile(new URL('index.json',dir),JSON.stringify({...metadata,products:listingProducts})+'\n');
 const labels={on_sale:'在售',preorder:'预售 / 接受延期订单',needs_check:'待复核',discontinued:'停售',reservation:'付费预约 · 非正式订单',assisted_program:'资格申请 · 资助发放'};
 const md = s=>String(s).replace(/[|]/g,' / ').replace(/</g,'&lt;');
@@ -102,7 +115,14 @@ function mediaMarkdown(p){
 }
 function frameMarkdown(p){
  const f=p.frame;
- return ['## 相框规格',`- 形态：${metadata.frameKinds[f.kind]}`,...(f.model?[`- 型号：${md(f.model)}`]:[]),`- 屏幕：${md(f.screen)}`,`- 外观与摆放：${md(f.design)}`,`- 导入与分享：${md(f.sharing)}`,`- 服务和订阅：${md(f.subscription)}`];
+ const {checkedAt, image, official, channels, oem}=p.frameLinks;
+ const link = (entry, detail='') => `- [${md(entry.title)}](<${entry.url}>)${detail}。${md(entry.note)}`;
+ return ['## 官网与销售渠道',`资料核查 ${checkedAt}。`,
+  ...(image?[`- [产品图](<${image.url}>) · [${md(image.credit)}](<${image.sourceUrl}>)。${md(image.note)}`]:p.images.some(i=>i.kind==='product')?[]:['- 型号对应图片待核查。']),
+  ...(official.length?official.map(entry=>link(entry,` · ${entry.scope==='model'?'厂商型号资料':'品牌主页'}`)):['- 品牌官网待核查。']),
+  ...(channels.length?channels.map(entry=>link(entry,` · ${md(entry.market)} · ${labels[entry.status]}`)):['- 销售渠道待核查。']),
+  ...(oem.length?['### 公版采购线索','下列商品可用于比较和询样，供货关系待核实。',...oem.map(entry=>link(entry))]:[]),
+  '## 相框规格',`- 形态：${metadata.frameKinds[f.kind]}`,...(f.model?[`- 型号：${md(f.model)}`]:[]),`- 屏幕：${md(f.screen)}`,`- 外观与摆放：${md(f.design)}`,`- 导入与分享：${md(f.sharing)}`,`- 服务和订阅：${md(f.subscription)}`];
 }
 for (const p of products) {
  const text=[`# ${md(p.name)}`,`**${p.brand}** · ${metadata.categories.find(c=>c.id===p.category).name} · 核查 ${p.checkedAt}`,p.tagline,`消费渠道：${({retail:'个人零售',preorder:'消费预订','consumer-fitting':'个人适配 / 验配',rental:'硬件租赁 / 订阅','assisted-program':'资格申请 · 资助发放',reservation:'付费预约 · 非正式订单'})[p.saleMode]||'以官方渠道为准'}。`,...mediaMarkdown(p),`> ${metadata.analysisNote}`,`## 销售与购买`,`- 状态：${labels[p.status]}。${p.statusEvidence}`,`- 地区：${p.regions.join('、')}`,`- 价格：${p.price.text}。${p.price.note}`,`- 中国大陆：${p.china.note}`,`- [${p.frame?'产品资料 / 购买渠道':'官方产品 / 商店'}](<${p.officialUrl}>)`,...(p.frame?frameMarkdown(p):[]),`## AI 的实际作用`,p.ai.description,`服务与联网依赖：${p.ai.dependency}`,`## 是否冷门`,`${p.niche.level === 'crowded'?'竞争密集':p.niche.level==='emerging'?'新兴竞争':'细分专业'}（研究判断）：${p.niche.reason}`,...Object.entries(dimensions).flatMap(([key,label])=>[`## ${label}`,...deepMarkdown(p,key)]),...suppliersMarkdown(p),`## 功能分层示意`,`这是功能关系，不是实物拆机、真实空间结构或已核实 BOM。`,...p.architecture.map((a,i)=>`${i+1}. **${a.name}**：${a.detail}（${a.evidence==='official'?'官方披露':a.evidence==='source'?'产品资料':'分析推断'}）`),`## 来源`,...p.sources.map((s,i)=>`${i+1}. [${s.title}](<${s.url}>) — ${s.note || s.supports.join('、')}${s.imageUrl?` · [来源图片](<${s.imageUrl}>)`:''}`),`[返回目录](../${p.frame?'smart-frames.md':'hardware-market.md'}) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/${p.id})`].join('\n\n');
@@ -114,7 +134,6 @@ const index=[`# ${metadata.title}`,`核查日期：${metadata.checkedAt} · 收�
  return [`## ${c.name}`, ['| 产品 | 销售状态 | 已查地区 | 价格参考 |', '| --- | --- | --- | --- |',...group.map(p=>`| [${md(p.name)}](hardware/${p.id}.md) | ${labels[p.status]} | ${md(p.regions.join('、'))} | ${md(p.price.text)} |`)].join('\n')];
 }),'## 尚待扩展的范围',...metadata.coverageBacklog.map(b=>`- **${b.category}**：${b.note}`),'[研究方法](hardware-methodology.md) · [项目首页](../README.md)'].join('\n\n');
 await writeFile(new URL('docs/hardware-market.md',root),index+'\n');
-const frameRows = products.filter(p => p.frame);
 const frameCount = status => frameRows.filter(p => p.status === status).length;
 const formatFrameAmount = price => new Intl.NumberFormat('en-US', {maximumFractionDigits:2}).format(price);
 const orderableFrameRows = frameRows.filter(p=>['on_sale','preorder'].includes(p.status));
@@ -134,6 +153,7 @@ const frameList = [
  `另有 ${frameCount('needs_check')} 款待复核和 ${frameCount('reservation')} 款预约观察。`,
  metadata.frameScope,
  metadata.frameCoverage,
+ `资料覆盖。${metadata.frameEvidence.photos} 款有对应产品图，${metadata.frameEvidence.brandSites} 款有品牌官方入口（其中 ${metadata.frameEvidence.modelSites} 款有型号级资料），${metadata.frameEvidence.retailChannels} 款有零售商品或渠道入口，${metadata.frameEvidence.oemLeads} 款有公版采购线索。商品入口可包含缺货及待复核页面。`,
  '[打开网页目录](https://romanagent.github.io/Roman/#hardware/smart-frames) · [市场横向分析](smart-frame-market-insights.md)',
  '## 原币参考价格',
  `本表汇总 ${pricedFrames.length} 款有公开价格的可订购档案。数字为本轮样本区间，含符合所注条件的促销与延期订单价。`,
@@ -142,9 +162,16 @@ const frameList = [
    const rows = frameRows.filter(p=>p.frame.kind===kind);
    if (!rows.length) return [];
    return [`## ${label}`, [
-     '| 品牌与型号 | 已查市场 | 状态 | 原币参考价 | 屏幕 | 外观及摆放 | 导入与分享 | 依据 |',
+     '| 品牌与型号 | 已查市场 | 状态 | 原币参考价 | 屏幕 | 外观及摆放 | 导入与分享 | 产品图、官网和销售渠道 |',
      '| --- | --- | --- | --- | --- | --- | --- | --- |',
-     ...rows.map(p=>`| [${md(p.name.toLowerCase().startsWith(p.brand.toLowerCase())?p.name:`${p.brand} ${p.name}`)}](hardware/${p.id}.md) | ${md(p.regions.join('、'))} | ${labels[p.status]} | ${md(p.price.text)} | ${md(p.frame.screen)} | ${md(p.frame.design)} | ${md(p.frame.sharing)} | [产品资料](<${p.officialUrl}>) |`),
+     ...rows.map(p=>{
+       const {image,official,channels,oem}=p.frameLinks;
+       const local=p.images.find(i=>i.kind==='product');
+       const entries=[image?`[产品图](<${image.url}>)`:local?`[产品图](../${local.path})`:null,
+         official[0]?`[${official[0].scope==='model'?'型号官网':'品牌主页'}](<${official[0].url}>)`:null,
+         channels[0]?`[零售](<${channels[0].url}>)`:null,oem[0]?`[公版线索](<${oem[0].url}>)`:null];
+       return `| [${md(p.name.toLowerCase().startsWith(p.brand.toLowerCase())?p.name:`${p.brand} ${p.name}`)}](hardware/${p.id}.md) | ${md(p.regions.join('、'))} | ${labels[p.status]} | ${md(p.price.text)} | ${md(p.frame.screen)} | ${md(p.frame.design)} | ${md(p.frame.sharing)} | ${entries.filter(Boolean).join(' · ')||'待核查'} |`;
+     }),
    ].join('\n')];
  }),
  '[返回智能硬件目录](hardware-market.md)',

@@ -14,8 +14,35 @@
     "priceAmount": 1289,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RWF-141-2.jpg?v=1789568065",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "比 10.1 英寸宽阔，比 15.6 英寸节省摆放空间。",
-  "officialUrl": "https://elechid.com/collections/digital-photo-frames",
+  "officialUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
   "status": "on_sale",
   "statusEvidence": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
   "regions": [

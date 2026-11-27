@@ -13,8 +13,48 @@
     "priceAmount": 469,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkJoy Muse 对应尺寸官方页",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 官方商城尺寸变体",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌商品数据列此尺寸可加购；交付地区和周期以结账为准。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/3133_2335d197-1d9f-42b0-baec-84c35d2f397f.png?v=1783069235",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+      "credit": "InkJoy 官方型号变体",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "适合静态家庭照和艺术图，像素密度低于 10 英寸版。",
-  "officialUrl": "https://www.inkjoyframe.com/products/inkjoy-muse",
+  "officialUrl": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
   "status": "needs_check",
   "statusEvidence": "品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。",
   "regions": [

@@ -10,7 +10,7 @@
 
 ## 销售与购买
 
-- 状态：在售。Walmart 美国 AEEZO 列表提供购买入口，部分区域可能不同。
+- 状态：待复核。Walmart 对应白色 16GB Frameo 型号商品页显示缺货，保留型号渠道。
 
 - 地区：美国
 
@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie>)
+- [产品资料 / 购买渠道](<https://www.walmart.com/ip/5383891229>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/AEEZO-10-1-Inch-WiFi-Digital-Picture-Frame-IPS-Touch-Screen-Smart-Cloud-Photo-Frame-16GB-Storage-Auto-Rotate-Easy-Setup-Share-Photos-Videos-via-Frame_fc1394f8-533f-4473-b501-0c0908c21d1d.a87f715198efa07e3ba6a315802da807.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/5383891229>)。对应型号的商品图库图片。
+
+- [AEEZO 品牌官网](<https://aeezo.com/>) · 品牌主页。品牌网站。此配置的同型号官方商品页待核。
+
+- [Walmart AEEZO 10.1 英寸 Frameo 白款](<https://www.walmart.com/ip/5383891229>) · 美国 · 待复核。美国商品页显示白色 16GB 款缺货；销售商为 KAPOLAND TRADING，Walmart 配送。
 
 ## 相框规格
 
@@ -68,7 +78,7 @@
 
 ## 关键风险
 
-本型号销售证据显示，Walmart 美国 AEEZO 列表提供购买入口，部分区域可能不同。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。
+本型号销售证据显示，Walmart 对应白色 16GB Frameo 型号商品页显示缺货，保留型号渠道。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。
 
 ## 机会与验证
 
@@ -86,6 +96,8 @@
 
 ## 来源
 
-1. [Walmart 美国 AEEZO 相框列表](<https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie>) — 零售报价及区分 AiMOR 与 Frameo 的规格。
+1. [Walmart AEEZO 10.1 英寸 Frameo 白款](<https://www.walmart.com/ip/5383891229>) — 美国商品页显示白色 16GB 款缺货；销售商为 KAPOLAND TRADING，Walmart 配送。
+
+2. [Walmart 美国 AEEZO 相框列表](<https://www.walmart.com/browse/photo-center/digital-photo-frames/aeezo/5426_164092/YnJhbmQ6QUVFWk8ie>) — 零售报价及区分 AiMOR 与 Frameo 的规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/aeezo-frameo-101)

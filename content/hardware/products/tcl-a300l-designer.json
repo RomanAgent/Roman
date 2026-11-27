@@ -14,6 +14,33 @@
     "priceAmount": 799.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "TCL A300L Designer Series Picture Frame TV（2026） 官方",
+        "url": "https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "TCL 官方商店",
+        "url": "https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "TCL 美国品牌店显示可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://us.tcl.com/cdn/shop/files/20261016-130234.jpg?v=1792129308&width=1500",
+      "sourceUrl": "https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version",
+      "credit": "TCL",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "为电视级相框提供较低价格的对标点，系列配置和实际促销按尺寸核对。",
   "officialUrl": "https://us.tcl.com/products/designer-series-picture-frame-tv-qled-4k-google-smart-tv-2026-version",
   "status": "on_sale",

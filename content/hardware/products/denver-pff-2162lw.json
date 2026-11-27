@@ -12,8 +12,35 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "浅木版本更容易融入家具场景，适合和同系列黑框比陈设效果。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-2162LW 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Proshop 丹麦 PFF-2162LW",
+        "url": "https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-2162LW-Light-Wood/3224611",
+        "market": "丹麦",
+        "status": "on_sale",
+        "note": "丹麦零售页面标注现货，具体库存和配送以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707",
+      "credit": "Denver",
+      "note": "Denver PFF-2162LW 的型号页面主图。"
+    }
+  },
   "tagline": "浅木版本更容易融入家具场景，适合和同系列黑框比陈设效果。",
-  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
+  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707",
   "status": "needs_check",
   "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
   "regions": [
@@ -72,11 +99,10 @@
   ],
   "sources": [
     {
-      "title": "Denver PFF-2162LW 官网",
-      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885",
-      "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+      "title": "Denver PFF-2162LW 官方型号页",
+      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lw-lightwood-id4707",
+      "note": "官方型号资料，可核对照片或技术规格。",
       "kind": "product-source",
-      "imageUrl": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14541%2FDENVER+PFF-2162LW+%281%29.png&width=1280",
       "supports": [
         "status",
         "technology"

@@ -13,6 +13,33 @@
     "priceAmount": 124,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价，配送按结账站区。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-4-wood.webp?v=41711385219114012671785514181",
+      "sourceUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+      "credit": "KoKonna 品牌直销页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "体积适合床头或办公桌，适合一张照片或小组件。",
   "officialUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
   "status": "on_sale",

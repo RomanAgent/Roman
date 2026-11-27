@@ -14,6 +14,33 @@
     "priceAmount": 269,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/1_15f0b110-403c-4e03-a826-163ea47ccc04.jpg?v=1785239827",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "彩墨画面尺寸接近常见画框，静态长时间显示适合家装场景。",
   "officialUrl": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
   "status": "on_sale",

@@ -12,6 +12,25 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "大幅幕面和木框面向客厅使用，和前代对照时需按完整 SKU 核对接口。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-2162LWMK2 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-18247%2FDENVER+PFF-2162LWMK2+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752",
+      "credit": "Denver",
+      "note": "Denver PFF-2162LWMK2 的型号页面主图。"
+    }
+  },
   "tagline": "大幅幕面和木框面向客厅使用，和前代对照时需按完整 SKU 核对接口。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752",
   "status": "needs_check",

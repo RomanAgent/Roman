@@ -14,6 +14,39 @@
     "priceAmount": 4500,
     "currency": "TWD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=199",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=199",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/08/27/454cc44c8eb72be18018627ec08e6f0e.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=199",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "远传和本地媒体并存，便于按使用人群选择传图方式。",
   "officialUrl": "https://www.kodak.tw/product/product&product_id=199",
   "status": "on_sale",

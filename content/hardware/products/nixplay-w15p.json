@@ -14,6 +14,40 @@
     "priceAmount": 329.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Nixplay Big Classic 15.6″ 官方商品页",
+        "url": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Best Buy · Nixplay W15P 15.6 英寸",
+        "url": "https://www.bestbuy.com/product/nixplay-15-6-inch-digital-picture-frame-big-touch-screen-display-securely-share-photos-videos-via-email-or-app/CLXJPJ7CTZ/sku/12596361",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "零售产品页核对 W15P 型号，库存按购买地址。"
+      },
+      {
+        "title": "Walmart · Nixplay 商品目录",
+        "url": "https://www.walmart.com/browse/photo-center/digital-photo-frames/nixplay/5426/YnJhbmQ6Tml4cGxheQieie",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Nixplay 分类页列出同系列 15.6 英寸黑框款，需核对具体页面和收货地。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.nixplay.com/cdn/shop/files/01_Box_frame_W15P_ee4a8487-234d-4ed3-8df2-531982f0bea2.png?v=1767604271&width=1600",
+      "sourceUrl": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
+      "credit": "Nixplay",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "宽屏显示视频和横向合照更占优势；较窄的竖向照片需留边或裁切。",
   "officialUrl": "https://www.nixplay.com/products/15-hd-widescreen-touch-screen-wi-fi-digital-frame",
   "status": "on_sale",

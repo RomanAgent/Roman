@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://m.media-amazon.com/images/I/71DBB6tnurL._AC_SY300_SX300_QL70_ML2_.jpg>) · [Amazon](<https://www.amazon.com/dp/B0CDWWS127>)。2024 款 Echo Show 21 黑色产品图。
+
+- [Amazon 官方上市资料](<https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv>) · 厂商型号资料。2024 款 Echo Show 21 的厂商资料。
+
+- [Amazon 美国商品页](<https://www.amazon.com/dp/B0CDWWS127>) · 美国 · 待复核。型号 B0CDWWS127，以具体地址对应的库存为准。
+
+- [Best Buy 美国商品页](<https://www.bestbuy.com/product/amazon-echo-show-21-full-hd-21-smart-display-for-home-organization-with-built-in-fire-tv-and-alexa-black/J39HW6R5LZ>) · 美国 · 待复核。商品页和对应型号已对照，收货地址库存待复核。
+
 ## 相框规格
 
 - 形态：带相框模式的智能屏

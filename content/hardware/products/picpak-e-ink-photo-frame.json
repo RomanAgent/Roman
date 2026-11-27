@@ -13,6 +13,40 @@
     "priceAmount": 568,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "PicPak 官方产品资料",
+        "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Ideal Digital 香港",
+        "url": "https://idealdigitalhk.com/products/picpak-%E8%BF%B7%E4%BD%A0-e-ink-%E6%95%B8%E7%A2%BC%E7%9B%B8%E6%9E%B6-%E9%9B%BB%E5%AD%90%E7%9B%B8%E8%96%84-%E9%A6%99%E6%B8%AF%E8%A1%8C%E8%B2%A8",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。"
+      },
+      {
+        "title": "PicPak 官方产品资料",
+        "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌介绍页含店铺入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.picpak.tech/cdn/shop/files/1_6c4203d3-2fb0-43fe-842f-7fc08a85dad6.jpg?v=1776929450",
+      "sourceUrl": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+      "credit": "PicPak 官方产品资料",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "内置电池和批量存图让它可以独立轮播，四色调色会带来复古观感。",
   "officialUrl": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
   "status": "on_sale",

@@ -13,6 +13,33 @@
     "priceAmount": 2399,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价，配送按结账站区。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-285-alu.webp?v=124023835164136216321785514181",
+      "sourceUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+      "credit": "KoKonna 品牌直销页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同系列价差主要随画幅提高，适合远处欣赏的大幅静态画。",
   "officialUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
   "status": "on_sale",

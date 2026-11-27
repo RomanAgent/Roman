@@ -14,8 +14,48 @@
     "priceAmount": 203150,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Camel 韩国官方型号页",
+        "url": "https://www.camelvip.co.kr/?GS=16&act=shop.goods_view",
+        "scope": "model",
+        "note": "品牌 VIP 商城 PF1530IPS 单品资料，装箱按五件。"
+      },
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket 韩国商品页",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3043625248",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      },
+      {
+        "title": "Eland 韩国零售档案",
+        "url": "https://www.elandmall.co.kr/i/item?itemNo=1910760479",
+        "market": "韩国",
+        "status": "discontinued",
+        "note": "该零售商单品页显示本渠道销售结束。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.camelvip.co.kr/data/file/202012/7b255e1956af55051bb772b048699a20_1608023594_3522.png",
+      "sourceUrl": "https://www.camelvip.co.kr/?GS=16&act=shop.goods_view",
+      "credit": "Camel VIP 官方型号页",
+      "note": "品牌商城 PF1530IPS 展示图。"
+    }
+  },
   "tagline": "在韩国离线产品中可兼做广告播放或小型屏幕，适合固定设备长期显示。",
-  "officialUrl": "https://item.gmarket.co.kr/Item?goodsCode=3043625248",
+  "officialUrl": "https://www.camelvip.co.kr/?GS=16&act=shop.goods_view",
   "status": "on_sale",
   "statusEvidence": "韩国公开零售或品牌经营页面可找到购买入口。",
   "regions": [

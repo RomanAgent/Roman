@@ -2038,8 +2038,8 @@
       "日本"
     ],
     "kind": "wifi",
-    "status": "on_sale",
-    "statusNote": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+    "status": "preorder",
+    "statusNote": "对应日本商品页接受加购并标为订货，实际到货日期由销售渠道确认。",
     "price": {
       "amount": 36800,
       "currency": "JPY",

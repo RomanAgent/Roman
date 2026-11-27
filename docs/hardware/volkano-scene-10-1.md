@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://za.volkano.com/wp-content/uploads/product-images/437275.png>) · [Volkano](<https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/>)。Volkano VK-5150-BK 的型号页面主图。
+
+- [Volkano Scene Series 10.1″](<https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Volkano 官方商店](<https://za.volkano.com/shop/devices/photo-frames/volkano-scene-series-10-1-smart-calendar-and-digital-photo-frame-with-builtin-frameo-software/>) · 南非 · 在售。南非品牌官网显示有货，Takealot 列该型号销售。
+
+- [Volkano 当地零售商页面](<https://www.takealot.com/volkano-scene-series-10-1-smart-wifi-digital-photo-frame-calenda/PLID93057043>) · 南非 · 在售。南非品牌官网显示有货，Takealot 列该型号销售。
+
 ## 相框规格
 
 - 形态：联网相框

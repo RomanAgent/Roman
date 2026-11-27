@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.apolosign.com/cdn/shop/files/10.1NeonPhotoFrame_PI01_02c491c8-ac3f-47d1-8441-51c4b1b98b87.webp?v=1749698072&width=1600>) · [Apolosign](<https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame>)。对应型号的商品图库图片。
+
+- [Apolosign 美国 Neon Light 官方商品页](<https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Apolosign 官方渠道](<https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

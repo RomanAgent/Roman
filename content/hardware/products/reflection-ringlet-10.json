@@ -13,6 +13,33 @@
     "priceAmount": 199,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Reflection Frame Ringlet 10″ 官方商品页",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-white",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Reflection Frame 官方商店",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-white",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌美国站显示有货并支持下单。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://thedigitalpictureframe.com/_astro/inline-reflection-frame-10-inch-black.CW1i_f9a_Z1o2zgk.webp",
+      "sourceUrl": "https://thedigitalpictureframe.com/my-review-of-the-new-10-inch-reflection-frame-in-black-and-walnut/",
+      "credit": "The Digital Picture Frame",
+      "note": "评测作者实拍 10 英寸 Ringlet 黑色铝框。"
+    }
+  },
   "tagline": "无需家庭 Wi-Fi 或云账户，变更照片需要人在相框旁。",
   "officialUrl": "https://www.reflectionframe.com/products/reflection-frame-white",
   "status": "on_sale",

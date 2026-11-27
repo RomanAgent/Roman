@@ -14,6 +14,33 @@
     "priceAmount": 99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/00_498f73e8-9a5b-41e8-84cb-d26e217fe096.jpg?v=1779279355",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同为小画幅，应用、屏幕尺寸和同名 F7 需按 SKU 核对。",
   "officialUrl": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
   "status": "on_sale",

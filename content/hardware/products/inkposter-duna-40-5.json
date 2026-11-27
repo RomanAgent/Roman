@@ -13,6 +13,33 @@
     "priceAmount": 6500,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkPoster Duna 40.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-duna-40-5",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkPoster 官方商店",
+        "url": "https://inkposter.com/products/inkposter-duna-40-5",
+        "market": "美国",
+        "status": "reservation",
+        "note": "美国官网已公布价格并提供邮件提醒，尚需核实可结账。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://inkposter.com/cdn/shop/files/Pininfarina-Duna-Brown6.jpg?height=372&v=1767639358&width=372",
+      "sourceUrl": "https://inkposter.com/products/inkposter-duna-40-5",
+      "credit": "InkPoster",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "与同尺寸 Tela 使用相同分辨率，价格差集中在设计和饰面。",
   "officialUrl": "https://inkposter.com/products/inkposter-duna-40-5",
   "status": "reservation",

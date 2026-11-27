@@ -13,6 +13,27 @@
     "priceAmount": 269.95,
     "currency": "AUD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "FotoStream 澳大利亚官网",
+        "url": "https://fotostream.com.au/",
+        "scope": "brand",
+        "note": "品牌官网，充电版由经销商提供具体销售页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "FotoStream 10.1″ Rechargeable Digital Photo Frame",
+        "url": "https://www.harveynorman.com.au/fotostream-10-1-inch-rechargeable-digital-photo-frame.html",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "澳洲 Harvey Norman 商品页可加购。"
+      }
+    ],
+    "oem": []
+  },
   "tagline": "便携卖点比储存容量更突出，和同品牌插电相框形成不同使用场景。",
   "officialUrl": "https://www.harveynorman.com.au/fotostream-10-1-inch-rechargeable-digital-photo-frame.html",
   "status": "on_sale",

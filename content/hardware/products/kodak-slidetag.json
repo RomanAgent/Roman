@@ -14,8 +14,42 @@
     "priceAmount": 34.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 官方型号页",
+        "url": "https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/",
+        "scope": "model",
+        "note": "柯达品牌官网列出该设备及被许可商 RETO。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "RETO 授权商直售",
+        "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。"
+      },
+      {
+        "title": "RETO 授权商跨境订单",
+        "url": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "页面明列台湾送货地址规则，实际运费与批次按结算。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.kodak.retopro.co/cdn/shop/files/Slidertag_Packaging_Listing-photo_C_2.jpg?v=1795405770&width=720",
+      "sourceUrl": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+      "credit": "RETO / Kodak",
+      "note": "SlideTag 单盒的包装与产品图，外观款式随盲盒而异。"
+    }
+  },
   "tagline": "它把照片从家居搬到随身物件，方形小屏适合简洁人物剪影，复杂背景和多人合照可读性受尺寸限制。",
-  "officialUrl": "https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box",
+  "officialUrl": "https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/",
   "status": "on_sale",
   "statusEvidence": "授权商 RETO 单盒提供加购及美国 Amazon 入口，页面还列出寄往中国台湾的地址规则。",
   "regions": [

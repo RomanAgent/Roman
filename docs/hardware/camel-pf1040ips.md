@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>)
+- [产品资料 / 购买渠道](<https://item.gmarket.co.kr/Item?goodsCode=3042915220>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://gdimg.gmarket.co.kr/3042915220/still/600?ver=1788913876>) · [Gmarket Camel 品牌店](<https://item.gmarket.co.kr/Item?goodsCode=3042915220>)。同型号商品页面中的产品图。
+
+- [Camel 韩国品牌商城](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 品牌主页。韩国品牌商城。具体型号见商品页。
+
+- [Gmarket Camel 韩国品牌店单品](<https://item.gmarket.co.kr/Item?goodsCode=3042915220>) · 韩国 · 在售。品牌店列出准确型号和购买选项，限韩国配送。
+
+- [韩国品牌或零售商品页](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 韩国 · 在售。品牌商城目录，可按型号查看商品及下单提示。
+
+- [11Street 韩国渠道](<https://search.11st.co.kr/MW/search?_=1767916800276&allFilterShowYN=Y&benefits=ACME_DEAL&rising=Y&scrollForce=Y&searchKeyword=%25EB%2594%2594%25EC%25A7%2580%25ED%2584%25B8%25EC%2595%25A1%25EC%259E%2590&tabId=AMAZON>) · 韩国 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

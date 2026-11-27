@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/ASTRA_MOONSTONE/schema-c20ab42af82a0e48b1cb7c4c86a8b9566751b5ec928aac389ff02005469d688e.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US>)。对应型号的商品图库图片。
+
+- [Aura Astra 美国官方商品页](<https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/astra-moonstone?country_set=US>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

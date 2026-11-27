@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://myskylight.com/products/the-skylight-frame-15/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/1353/3805/files/Frame-15-PDP-1.jpg?v=1702920185>) · [Skylight](<https://myskylight.com/products/the-skylight-frame-15/>)。对应型号的商品图库图片。
+
+- [Skylight Frame 15″ 美国官方商品页](<https://myskylight.com/products/the-skylight-frame-15/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Skylight 官方渠道](<https://myskylight.com/products/the-skylight-frame-15/>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

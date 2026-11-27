@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/>)
+- [产品资料 / 购买渠道](<https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img.us.news.samsung.com/us/wp-content/uploads/2026/04/01151104/LS03HW_Lifestyle_02_pj_1600x1200.jpg>) · [Samsung](<https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/>)。Samsung LS03HW 的型号页面主图。
+
+- [Samsung LS03HW 官方型号页](<https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Samsung The Frame Pro（2026） 官方](<https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Samsung 官方商店](<https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true>) · 美国 · 在售。Samsung 美国官方公告公布现售系列和各尺寸定价。
 
 ## 相框规格
 

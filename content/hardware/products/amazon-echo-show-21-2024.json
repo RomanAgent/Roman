@@ -14,6 +14,40 @@
     "priceAmount": 399.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Amazon 官方上市资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
+        "scope": "model",
+        "note": "2024 款 Echo Show 21 的厂商资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0CDWWS127",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "型号 B0CDWWS127，以具体地址对应的库存为准。"
+      },
+      {
+        "title": "Best Buy 美国商品页",
+        "url": "https://www.bestbuy.com/product/amazon-echo-show-21-full-hd-21-smart-display-for-home-organization-with-built-in-fire-tv-and-alexa-black/J39HW6R5LZ",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "商品页和对应型号已对照，收货地址库存待复核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71DBB6tnurL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "sourceUrl": "https://www.amazon.com/dp/B0CDWWS127",
+      "credit": "Amazon",
+      "note": "2024 款 Echo Show 21 黑色产品图。"
+    }
+  },
   "tagline": "适合已有家庭中控或娱乐需求的使用者；照片体验取决于闲置时是否持续停留在照片模式。",
   "officialUrl": "https://www.aboutamazon.com/news/devices/echo-show-21-amazon-smart-tv",
   "status": "needs_check",

@@ -14,6 +14,33 @@
     "priceAmount": 649,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "MorningBlues Gallery T2 MBSSP01 官方商品页",
+        "url": "https://www.morningblues.com/products/morningblues-t2",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "MorningBlues 官方商店",
+        "url": "https://www.morningblues.com/products/morningblues-t2",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌商城美元促销价，当前显示可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.morningblues.com/cdn/shop/files/BF_2026_t2.png?v=1792399648&width=1254",
+      "sourceUrl": "https://www.morningblues.com/products/morningblues-t2",
+      "credit": "MorningBlues",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "兼作相框和贴墙的音乐播放器，重量和体积要求常驻安装。",
   "officialUrl": "https://www.morningblues.com/products/morningblues-t2",
   "status": "on_sale",

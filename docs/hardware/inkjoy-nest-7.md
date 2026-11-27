@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.inkjoyframe.com/products/inkjoy-nest-7>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.inkjoyframe.com/cdn/shop/files/15151515.jpg?v=1786331397>) · [InkJoy 品牌商城单品](<https://www.inkjoyframe.com/products/inkjoy-nest-7>)。同型号商品页面中的产品图。
+
+- [InkJoy 品牌商城单品](<https://www.inkjoyframe.com/products/inkjoy-nest-7>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [InkJoy 品牌商城单品](<https://www.inkjoyframe.com/products/inkjoy-nest-7>) · 跨境官网 · 待复核。品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。
+
 ## 相框规格
 
 - 形态：电子纸相框

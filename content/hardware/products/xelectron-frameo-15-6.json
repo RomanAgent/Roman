@@ -13,6 +13,33 @@
     "priceAmount": 11990,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "XElectron 15.6″ Large Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "XElectron 官方商店",
+        "url": "https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+        "market": "印度",
+        "status": "on_sale",
+        "note": "印度官网显示可加购，并列本地配送安排。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.xelectron.com/api/media/products/2026-11-12/c63e9248-d2f8-4742-a8a4-9fd9fb3ff518-5147xtmgell._sl1254_.png",
+      "sourceUrl": "https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
+      "credit": "XElectron",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "是印度本地 15.6 英寸触屏款对标样本，兼有本地接口和无线上传。",
   "officialUrl": "https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app",
   "status": "on_sale",

@@ -13,6 +13,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar Starlight 15.6″ 官方商品页",
+        "url": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/15.6.png?v=1774431471",
+      "sourceUrl": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "墙面照明与画面分开，适合强调悬挂装饰效果的家庭。",
   "officialUrl": "https://pexar.com/products/15-6-pexar-starlight-digital-picture-frame",
   "status": "on_sale",

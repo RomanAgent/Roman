@@ -10,19 +10,31 @@
 
 ## 销售与购买
 
-- 状态：待复核。澳洲品牌目录显示售罄，所列为该产品标价。
+- 状态：在售。澳大利亚 Harvey Norman 对应型号 HNTECH04N 可加购，配送与库存按邮编。品牌直售页显示售罄。
 
 - 地区：澳大利亚
 
-- 价格：AUD 229.95。所列市场商品页标价，促销和库存会变动。
+- 价格：AUD 248。澳大利亚 Harvey Norman 页面核查快照，促销与库存以结算为准。
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
 - [产品资料 / 购买渠道](<https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://fotostream.com.au/cdn/shop/files/HNTECH01N_FOTOSTREAM_7_INCH_DIGITAL_PHOTO_FRAME_1800x1800pxFRONT_VIEW_ALL_FRAMES2_8999f2d2-58d8-432d-acee-40cf5feb64e5.png?v=1779432844&width=416>) · [FotoStream](<https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949>)。从相应型号主图图库核对。
+
+- [FotoStream 15.6″ Wi-Fi 三边框版](<https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Harvey Norman 澳大利亚商品页](<https://www.harveynorman.com.au/fotostream-15-6-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html>) · 澳大利亚 · 在售。商品页和品牌页面型号均为 HNTECH04N，零售页给出 32 GB 规格及加购。
+
 ## 相框规格
 
 - 形态：联网相框
+
+- 型号：HNTECH04N
 
 - 屏幕：15.6 英寸显示
 
@@ -68,7 +80,7 @@
 
 ## 关键风险
 
-本型号销售证据显示，澳洲品牌目录显示售罄，所列为该产品标价。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。
+本型号销售证据显示，澳大利亚 Harvey Norman 对应型号 HNTECH04N 可加购，配送与库存按邮编。品牌直售页显示售罄。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。
 
 ## 机会与验证
 
@@ -86,6 +98,8 @@
 
 ## 来源
 
-1. [FotoStream 15.6″ Wi-Fi 三边框版](<https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949>) — 核对当地挂牌、型号及已公开的规格。
+1. [Harvey Norman 澳大利亚商品页](<https://www.harveynorman.com.au/fotostream-15-6-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html>) — 商品页和品牌页面型号均为 HNTECH04N，零售页给出 32 GB 规格及加购。
+
+2. [FotoStream 15.6″ Wi-Fi 三边框版](<https://fotostream.com.au/products/15-6-wi-fi-digital-photo-display-with-3-switchable-frames?variant=51318248177949>) — 核对当地挂牌、型号及已公开的规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/fotostream-frameo-15-6)

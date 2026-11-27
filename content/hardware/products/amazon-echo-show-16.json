@@ -4,7 +4,7 @@
   "brand": "Amazon",
   "category": "home-assistant",
   "tagline": "以生成式交互卡片组织家庭日程和控制",
-  "officialUrl": "https://www.amazon.com/dp/B0G37245M5",
+  "officialUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
   "status": "preorder",
   "statusEvidence": "美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。",
   "regions": [
@@ -107,6 +107,33 @@
     "insight": "适合已经有墙装中控需求的家庭，应在真实室内光线下比较两种面板和长期开启的效果。",
     "priceAmount": 499.99,
     "currency": "USD"
+  },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Amazon 型号发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0G37245M5",
+        "market": "美国",
+        "status": "preorder",
+        "note": "美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/092f6c4/2147483647/strip/true/crop/1600x800+0+68/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F7f%2F79%2Ff56c293c42fe9d939af99112925a%2Fechoshow16-inline-amazonnews-ck101526.png",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+      "credit": "Amazon",
+      "note": "官方场景图，所示为 2026 款 Echo Show 16。"
+    }
   },
   "deepDive": {
     "checkedAt": "2026-11-04",

@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://kokonna.art/products/kokonna-ai-e-ink-frame-7>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-73-alu.webp?v=143817501445216752171785514181>) · [KoKonna 官方规格页](<https://kokonna.art/zh-hans/pages/eink-frame-spec>)。品牌规格表的 7.3 英寸铝合金框产品图。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-7>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-7>) · 澳大利亚 · 在售。品牌直销入口。品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。
+
+- [京东目录](<https://www.jd.com/hprm/99876132c3435962fc3e.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：电子纸相框

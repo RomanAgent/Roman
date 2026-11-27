@@ -14,6 +14,33 @@
     "priceAmount": 177,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 105 官网",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-105",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-105",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30274_Smart-Frame-WiFi-105_Braun_Produktfoto_00_Kalenderansicht.png?v=1776422888&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-105",
+      "credit": "Rollei",
+      "note": "Rollei 105 的型号页面主图。"
+    }
+  },
   "tagline": "在约 10 英寸体积中提高分辨率，近距离看人物与文字更有优势。",
   "officialUrl": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-105",
   "status": "on_sale",

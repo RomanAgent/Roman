@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1082-id4745>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14507%2FPFF-1082+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1082-id4745>)。Denver PFF-1082 的型号页面主图。
+
+- [Denver PFF-1082 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1082-id4745>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Proshop 德国 PFF-1082](<https://www.proshop.de/Digitale-Bilderrahmen/DENVER-FRAMEO-PFF-1082/3418257>) · 德国 · 在售。零售页列出完整型号及在售入口，具体配送按收件地址核对。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://amivoframe.com/products/amivo-smart-digital-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://amivoframe.com/cdn/shop/files/200KB_72c9e5da-c775-4eaa-a74f-d6eb3e686fc3.jpg?v=1794219755&width=1445>) · [Amivo](<https://amivoframe.com/products/amivo-smart-digital-frame>)。对应型号的商品图库图片。
+
+- [Amivo AI 相框官方下单页](<https://amivoframe.com/products/amivo-smart-digital-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Amivo 官方渠道](<https://amivoframe.com/products/amivo-smart-digital-frame>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

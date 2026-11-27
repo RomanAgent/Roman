@@ -14,6 +14,33 @@
     "priceAmount": 149.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar Frame 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/10-1-digital-picture-frame",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Pexar 美国商品目录列价，但未在型号商品页确认直购库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://pexar.com/cdn/shop/files/10.1.jpg?v=1762485004&width=1600",
+      "sourceUrl": "https://pexar.com/products/10-1-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "经典外形搭配本地介质入口，便于把临时断网的相框继续当作普通电子相框。",
   "officialUrl": "https://pexar.com/products/10-1-digital-picture-frame",
   "status": "needs_check",

@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.inkjoyframe.com/products/inkjoy-muse>)
+- [产品资料 / 购买渠道](<https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.inkjoyframe.com/cdn/shop/files/103_d6e0da5d-0a55-4af2-a637-e6094f1ab931.png?v=1783916136>) · [InkJoy 官方型号变体](<https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867>)。同型号商品页面中的产品图。
+
+- [InkJoy Muse 对应尺寸官方页](<https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [InkJoy 品牌商城单品](<https://www.inkjoyframe.com/products/inkjoy-muse>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [InkJoy 官方商城尺寸变体](<https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867>) · 跨境官网 · 在售。品牌商品数据列此尺寸可加购；交付地区和周期以结账为准。
+
+- [InkJoy 品牌商城单品](<https://www.inkjoyframe.com/products/inkjoy-muse>) · 跨境官网 · 待复核。品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。
 
 ## 相框规格
 

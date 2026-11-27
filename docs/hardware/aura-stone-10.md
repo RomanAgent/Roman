@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/stone-boulder>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/STONE_BOULDER/product-image--1-2452714e06bc2ac0aee3730ad2d9f21792fc54a345e6dd84ace84b7ffa31f602.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/stone-boulder>)。对应商品页产品图。
+
+- [Aura Stone 10″ 美国官方商品页](<https://auraframes.com/digital-frames/color/stone-boulder>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/stone-boulder>) · 美国 · 在售。美国 Aura 官网标注已补货、库存仅剩少量。
+
 ## 相框规格
 
 - 形态：联网相框

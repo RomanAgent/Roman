@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C>)
+- [产品资料 / 购买渠道](<https://www.lotteon.com/p/product/LO2787932228>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image3.compuzone.co.kr/img/product_img/2026/0707/1363218/1363218_600.jpg>) · [Compuzone 韩国](<https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1363218>)。同型号商品页面中的产品图。
+
+- [Camel 韩国品牌商城](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 品牌主页。韩国品牌商城。具体型号见商品页。
+
+- [Lotte ON 韩国单品](<https://www.lotteon.com/p/product/LO2787932228>) · 韩国 · 在售。地区零售页有直接购买入口，按结账地址为准。
+
+- [Compuzone 韩国单品](<https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1363218>) · 韩国 · 待复核。零售页列出准确型号，实时库存以商品结算页为准。
+
+- [Coupang 韩国渠道](<https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C>) · 韩国 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

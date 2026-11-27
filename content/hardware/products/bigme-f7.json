@@ -14,6 +14,33 @@
     "priceAmount": 89,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/01-_-2_56454e26-2101-4ff8-a5ba-96633b5be0fb.png?v=1756816495",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "入门彩墨相框能提供纸质观感，尺寸适合桌面短距离看。",
   "officialUrl": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
   "status": "on_sale",

@@ -14,6 +14,33 @@
     "priceAmount": 119.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1000WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/122-4781-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265543779.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/122-4781-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265543779.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/952-small_default/connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/122-4781-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265543779.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "和 16 GB ONE 的差异集中在存储及选框。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/122-4781-connected-digital-photo-frame-agfaphoto-realiview-apf1000wifi-10-inches-3760265543779.html",
   "status": "on_sale",

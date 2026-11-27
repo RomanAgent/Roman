@@ -4,7 +4,7 @@
   "brand": "Amazon",
   "category": "smart-frames",
   "tagline": "用语义检索和自动选片把家庭照片带回桌面",
-  "officialUrl": "https://www.amazon.com/dp/B0H3CPKKVN",
+  "officialUrl": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
   "status": "on_sale",
   "statusEvidence": "Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。",
   "regions": [
@@ -108,6 +108,33 @@
     "insight": "语义查找给大相册带来优势，持续价值取决于照片库覆盖和家庭对自动选片的控制。",
     "priceAmount": 199.99,
     "currency": "USD"
+  },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Amazon 型号发布资料",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Amazon 美国商品页",
+        "url": "https://www.amazon.com/dp/B0H3CPKKVN",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg",
+      "sourceUrl": "https://www.amazon.com/dp/B0H3CPKKVN",
+      "credit": "Amazon",
+      "note": "黑色版官方商品图。"
+    }
   },
   "deepDive": {
     "checkedAt": "2026-11-04",

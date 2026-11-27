@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/carver-gravel>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/CARVER_GRAVEL/product-image--1-57c477c999ae6a4cb64a0f24c6e7184da557d2e3e71d792f75e87bebc56bf3ac.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/carver-gravel>)。对应商品页产品图。
+
+- [Aura Carver 10″ 美国官方商品页](<https://auraframes.com/digital-frames/color/carver-gravel>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/carver-gravel>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

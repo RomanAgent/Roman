@@ -18,7 +18,19 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html>)
+- [产品资料 / 购买渠道](<https://www.maigoo.com/ajaxstream/gotopage/?block=product&id=3515685>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image.maigoo.com/upload/images/20260228/08401549476_600x600.jpg_200_200.jpg>) · [买购页面收录的 PIN·TURA 商品图](<https://www.maigoo.com/news/750354.html>)。该页面同一商品卡标明 Pinpin 16 英寸套装。
+
+- [Pintura 品牌运营方奥斯汀官网](<https://www.austinelec.com/>) · 品牌主页。品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。
+
+- [京东旗舰店商品跳转](<https://www.maigoo.com/ajaxstream/gotopage/?block=product&id=3515685>) · 中国大陆 · 待复核。型号商品卡提供商家跳转，库存与结算待核；链接经商品索引页跳转。
+
+- [京东目录](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

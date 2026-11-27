@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-285-alu.webp?v=124023835164136216321785514181>) · [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery>)。同型号商品页面中的产品图。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [KoKonna 品牌直销页](<https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery>) · 澳大利亚 · 在售。品牌直销入口。品牌直销页显示加入购物车和美元标价，配送按结账站区。
+
 ## 相框规格
 
 - 形态：电子纸相框

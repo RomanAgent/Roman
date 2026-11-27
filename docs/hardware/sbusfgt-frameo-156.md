@@ -20,6 +20,22 @@
 
 - [产品资料 / 购买渠道](<https://www.walmart.com/ip/17082807825>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/SBUSFGT-Frameo-15-6-Inch-Digital-Photo-Frame-WiFi-Enabled-with-32GB-Storage-HD-IPS-Touch-Screen-for-Family-Gift-Home-Decoration_c350f5f9-0a02-4b2e-acf4-71064e526754.255866f47bb80b13fa669dec4fde937a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/17082807825>)。对应型号的商品图库图片。
+
+- 品牌官网待核查。
+
+- [Walmart 美国 SBUSFGT 商品页](<https://www.walmart.com/ip/17082807825>) · 美国 · 待复核。Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴国际站 · 15.6 英寸 32GB Frameo 同规格供货](<https://germany.alibaba.com/product-detail/32GB-Large-Size-Digital-Photo-Frame_1601894108198.html>)。同样标注 15.6 英寸 1920×1080、32GB、Frameo，平台型号为 SJD-156F-LABS。尚无两者代工关系证据。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95>)
+- [产品资料 / 购买渠道](<https://item.gmarket.co.kr/Item?goodsCode=4785198110>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://gdimg.gmarket.co.kr/4785198110/still/600?ver=1781852143>) · [Gmarket 韩国商品页](<https://item.gmarket.co.kr/Item?goodsCode=4785198110>)。商品资料明确列出 YM-DF1501 型号和 15.6 英寸规格。
+
+- 品牌官网待核查。
+
+- [Gmarket 韩国单品](<https://item.gmarket.co.kr/Item?goodsCode=4785198110>) · 韩国 · 在售。型号、售价和购买入口明确，按结算确认发货及库存。
+
+- [Coupang 韩国单品](<https://www.coupang.com/vp/products/8830359516?itemId=25729999439&vendorItemId=95612831802>) · 韩国 · 待复核。Coupang 搜索卡列出商品号和型号；直达页访问受限，实时库存待核。
+
+- [Coupang 韩国渠道](<https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95>) · 韩国 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

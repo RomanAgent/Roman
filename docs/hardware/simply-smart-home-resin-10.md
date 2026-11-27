@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.mysimplysmarthome.com/wp-content/uploads/2023/11/10in-cloud-white_silo-front_01-scaled.jpg>) · [Simply Smart Home](<https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/>)。对应型号的商品图库图片。
+
+- [Simply Smart Home PhotoShare Resin 10″ 官方商品页](<https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Simply Smart Home 官方渠道](<https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/>) · 美国 · 待复核。品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.arzopa.com/products/d14-pro>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.arzopa.com/cdn/shop/files/arzopa-d14-pro-14-2k-digital-photo-frame-3436964.webp?v=1788849967&width=1946>) · [Arzopa](<https://www.arzopa.com/products/d14-pro>)。对应型号的商品图库图片。
+
+- [Arzopa D14 Pro 官方商品页](<https://www.arzopa.com/products/d14-pro>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Arzopa 官方渠道](<https://www.arzopa.com/products/d14-pro>) · 美国 · 在售。美国 Arzopa 官方目录列为有库存。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -13,6 +13,33 @@
     "priceAmount": 63.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "RCA 美国品牌官网",
+        "url": "https://global.rca.com/us_en",
+        "scope": "brand",
+        "note": "品牌入口，同款相框的官方型号页待核。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart 美国 RCA Uhale 商品页",
+        "url": "https://www.walmart.com/ip/17528705141",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/RCA-10-1-WiFi-Digital-Photo-Frame_5792e141-2d8c-4b0d-8254-cd17eba54049.34b6ae9185f3a9151f13a77968ae55d8.jpeg?odnBg=FFFFFF&odnHeight=576&odnWidth=576",
+      "sourceUrl": "https://www.walmart.com/ip/17528705141",
+      "credit": "Walmart",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "使用 Uhale，适合和同生态其他相框配对，家庭多人使用前可先核对现有 App。",
   "officialUrl": "https://www.walmart.com/ip/17528705141",
   "status": "on_sale",

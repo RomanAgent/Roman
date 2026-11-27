@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742>)
+- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>)。Denver PFF-1026B 的型号页面主图。
+
+- [Denver PFF-1026B 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [avXperten PFF-1026B](<https://www.avxperten.com/denver-frameo-pff-1026b-digital-photo-frame-101-touch-screen-wifi-.asp>) · 欧洲 · 在售。英文欧元店列出黑色 PFF-1026B 与现货。
 
 ## 相框规格
 
@@ -88,6 +98,6 @@
 
 ## 来源
 
-1. [Denver PFF-1026B 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023p-pink-id4742>) — 核对产品型号、显示、外观及 Frameo 分享规格。 · [来源图片](<https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14459%2FPFF-1026B+%281%29.jpg&width=1280>)
+1. [Denver PFF-1026B 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1026b-black-id4885>) — 官方型号资料，可核对照片或技术规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/denver-pff-1026)

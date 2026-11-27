@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.opeco.com.br/manuais/MN632.PDF>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://m.media-amazon.com/images/I/51FOycGSSnL.jpg>) · [Minolta](<https://www.kengaral.com.br/shop/p/B08KFPQSLB/porta-retratos-digital-inteligente-minolta-smart-wi-fi-lcd-10-touch-screen-8gb-mn632-preto>)。Minolta MN632 的型号页面主图。
+
+- [Opeco 巴西发行方 MN632 说明书](<https://www.opeco.com.br/manuais/MN632.PDF>) · 厂商型号资料。巴西市场产品说明书注明 MN632。
+
+- [Minolta 当地零售商页面](<https://www.kengaral.com.br/shop/p/B08KFPQSLB/porta-retratos-digital-inteligente-minolta-smart-wi-fi-lcd-10-touch-screen-8gb-mn632-preto>) · 巴西 · 待复核。巴西经销方仍保留说明书及零售信息，当前库存待核。
+
 ## 相框规格
 
 - 形态：联网相框

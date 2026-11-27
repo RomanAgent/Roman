@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview>)
+- [产品资料 / 购买渠道](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-automatic-slideshow-main-min.jpg?v=1755887101&width=720>) · [Aluratek](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek ADPF08SF 型号页](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch>) · 美国 · 在售。品牌站列出商品与购买入口，配送和库存以结算为准。
+
+- [B&H 美国商品页](<https://www.bhphotovideo.com/c/product/734352-REG/Aluratek_ADPF08SF_ADPF08SF_8_Inch_Digital_Photo.html/overview>) · 美国 · 在售。零售页明确列出该制造商型号。
 
 ## 相框规格
 

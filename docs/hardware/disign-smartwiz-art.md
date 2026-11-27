@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.disign-store.com/en/smartwiz-art/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.mirainokurashi.net/wp-content/uploads/2025/09/smartwiz_art1-1024x683.jpg>) · [みらいの暮らし](<https://www.mirainokurashi.net/smartwiz_art_android/>)。品牌商城的 SA073-ES3-B1 7.3 英寸测评图。
+
+- [DISIGN SmartWiz+ art 官方产品](<https://www.disign-store.com/en/smartwiz-art/>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [みらいの暮らし 日本品牌指定商城](<https://www.mirainokurashi.net/product/smartwiz-art/>) · 日本 · 在售。品牌指定商城可选择 7.3 英寸并加购，配送范围以结账为准。
+
 ## 相框规格
 
 - 形态：电子纸相框

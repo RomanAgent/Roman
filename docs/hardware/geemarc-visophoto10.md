@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://geemarc.com/uk/product/viso-photo-10/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://geemarc.com/uk/wp-content/uploads/sites/2/2025/09/VISO-PHOTO-10_1-scaled.jpg>) · [Geemarc](<https://geemarc.com/uk/product/viso-photo-10/>)。Geemarc VISOPHOTO10 的型号页面主图。
+
+- [Geemarc VISO PHOTO 10](<https://geemarc.com/uk/product/viso-photo-10/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Geemarc 当地零售商页面](<https://www.conrad.com/en/p/geemarc-visophoto10-blk-vde-digital-photo-frame-25-7-cm-10-1-inch-32-gb-black-3857834.html>) · 欧洲 · 待复核。英国品牌官网仍列规格，当前零售库存待核。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -14,6 +14,33 @@
     "priceAmount": 219.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF1560WIFI 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/707-medium_default/connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "适合家庭公共区域，16:9 更适合视频，4:3 相片需留边或裁切。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html",
   "status": "on_sale",

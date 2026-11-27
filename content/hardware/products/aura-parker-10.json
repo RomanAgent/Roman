@@ -13,6 +13,33 @@
     "priceAmount": 199,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Parker 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/PARKER_REEDED_SLATE/product-image--1-8afdcc3db6595f4292c0d5461caddb7085a6b23dc12da4ad39a8934ba4e29371.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "比同尺寸横摆的 Carver 更适合展示整张竖向人像。",
   "officialUrl": "https://auraframes.com/digital-frames/color/parker-reeded-slate",
   "status": "on_sale",

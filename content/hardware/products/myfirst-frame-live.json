@@ -13,6 +13,33 @@
     "priceAmount": 89.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "myFirst Frame Live 美国官方商品页",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-live",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "myFirst 官方渠道",
+        "url": "https://us.myfirst.tech/products/myfirst-frame-live",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商品页含 Sold out 和加购文案，须按变体和收货地确认库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://shop.myfirst.tech/cdn/shop/files/FrameLive_01.jpg?v=1731468922&width=533",
+      "sourceUrl": "https://shop.myfirst.tech/collections/digital-photo-frame",
+      "credit": "myFirst",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "适合已使用 myFirst 相机或儿童手表的家庭，在常规相框外增加安静时段与自动唤醒。",
   "officialUrl": "https://us.myfirst.tech/products/myfirst-frame-live",
   "status": "on_sale",

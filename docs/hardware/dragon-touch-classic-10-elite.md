@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://dragontouch.com/products/classic-10-elite-digital-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://dragontouch.com/cdn/shop/files/1_aedb73c1-50c5-4d02-96f9-a954bd39584f.png?v=1777519434&width=1785>) · [Dragon Touch](<https://dragontouch.com/products/classic-10-elite-digital-photo-frame>)。对应商品页产品图。
+
+- [Dragon Touch Classic 10 Elite 10″ 美国官方商品页](<https://dragontouch.com/products/classic-10-elite-digital-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Dragon Touch 官方渠道](<https://dragontouch.com/products/classic-10-elite-digital-photo-frame>) · 美国 · 在售。Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。
+
 ## 相框规格
 
 - 形态：联网相框

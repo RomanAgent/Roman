@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.nixplay.com/cdn/shop/files/01_Box_frame_W10PM_a75452da-2b15-42f2-96a8-cc00c83953ff.png?v=1775545645&width=1600>) · [Nixplay](<https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame>)。对应商品页产品图。
+
+- [Nixplay Classic 10.1″ 官方商品页](<https://www.nixplay.com/products/nixplay-10-inch-touch-screen-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Walmart · Nixplay W10P 黑色款](<https://www.walmart.com/ip/1342178596>) · 美国 · 在售。商品页列 W10P，由 Nixplay 销售、Walmart 履约。
+
 ## 相框规格
 
 - 形态：联网相框

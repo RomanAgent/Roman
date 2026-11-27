@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "玻璃正面更接近传统相框，摆放时应注意窗边反光。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1037WMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kärkkäinen 芬兰 PFF-1037WMK3",
+        "url": "https://www.karkkainen.com/verkkokauppa/denver-frameo-10-1-wifi-valokuvakehys-valkoinen",
+        "market": "芬兰",
+        "status": "on_sale",
+        "note": "白色 WMK3，零售页显示 20 件以上库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14485%2FPFF-1037WMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728",
+      "credit": "Denver",
+      "note": "Denver PFF-1037WMK3 的型号页面主图。"
+    }
+  },
   "tagline": "玻璃正面更接近传统相框，摆放时应注意窗边反光。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1037wmk3-white-id4728",
   "status": "needs_check",

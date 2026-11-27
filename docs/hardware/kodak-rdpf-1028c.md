@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames>)
+- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://elechid.com/cdn/shop/files/PDPF-1028C-001.jpg?v=1789568039>) · [Elechid 香港行货单品](<https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi>)。同型号商品页面中的产品图。
+
+- [Kodak 台湾地区官网](<https://www.kodak.tw/>) · 品牌主页。品牌台湾地区官网。香港行货型号以当地渠道为准。
+
+- [Elechid 香港行货](<https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi>) · 中国香港 · 在售。香港行货零售商列标价和购买入口，实际交付按地区与库存。
 
 ## 相框规格
 

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-9-inch-touchscreen-wifi-digital-photo-frame-motion-sensor-16gb-main-min.jpg?v=1751330046&width=2000>) · [Aluratek](<https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch>)。对应商品页产品图。
+
+- [Aluratek AWS09F 美国官方商品页](<https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/wifi-touchscreen-digital-photo-frame-with-motion-sensor-and-16gb-built-in-memory-9-inch>) · 美国 · 在售。Aluratek 美国官方商品页标注现货并显示加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

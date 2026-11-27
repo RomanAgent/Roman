@@ -13,6 +13,33 @@
     "priceAmount": 139,
     "currency": "AUD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kogan 澳洲 15.6 英寸 棕框（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-brown-kogan/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kogan 官方商店",
+        "url": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-brown-kogan/",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "Kogan 澳洲自营页面显示可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://assets.kogan.com/files/product/2025/KADPF156DWA/KADPF156DWA_1N.jpg?auto=webp&bg-color=fff&canvas=1200%2C800&dpr=1&enable=upscale&fit=bounds&height=800&quality=90&width=1200",
+      "sourceUrl": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-brown-kogan/",
+      "credit": "Kogan",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "同店促销曾出现更大内存版本价格更低的情况，价格结构需要按当期单品核对。",
   "officialUrl": "https://www.kogan.com/au/buy/kogan-156-wi-fi-digital-photo-frame-with-frameo-app-brown-kogan/",
   "status": "on_sale",

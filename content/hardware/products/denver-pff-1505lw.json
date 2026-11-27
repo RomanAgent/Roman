@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "32 GB 木框版兼顾装饰外观与多种旧介质导入。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1505LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Informatique 荷兰 PFF-1505LW",
+        "url": "https://www.informatique.nl/281056/denver-frameo-pff-1505lw-39-6cm-15-6.html",
+        "market": "荷兰",
+        "status": "needs_check",
+        "note": "对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14532%2FPFF-1505LW-90+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704",
+      "credit": "Denver",
+      "note": "Denver PFF-1505LW 的型号页面主图。"
+    }
+  },
   "tagline": "32 GB 木框版兼顾装饰外观与多种旧介质导入。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1505lw-light-wood-id4704",
   "status": "needs_check",

@@ -16,8 +16,14 @@ const frameIndex = read('docs/smart-frames.md');
 const webIndex = JSON.parse(read('content/hardware/index.json'));
 for (const p of frames) {
  assert(frameIndex.includes(`(hardware/${p.id}.md)`),`${p.id} 相框阅读版缺失`);
- assert.deepEqual(webIndex.products.find(row=>row.id===p.id)?.frame,p.frame,`${p.id} 网页相框资料尚未同步`);
+ const listing=webIndex.products.find(row=>row.id===p.id);
+ assert.deepEqual(listing?.frame,p.frame,`${p.id} 网页相框资料尚未同步`);
+ assert.deepEqual(listing?.frameLinks.image,p.frameLinks.image,`${p.id} 网页相框图片尚未同步`);
+ assert.deepEqual(listing?.frameLinks.official,p.frameLinks.official.slice(0,1),`${p.id} 网页品牌官网尚未同步`);
+ assert.deepEqual(listing?.frameLinks.channels,p.frameLinks.channels.slice(0,1),`${p.id} 网页销售渠道尚未同步`);
+ assert.equal(listing?.frameLinks.hasOem,p.frameLinks.oem.length>0,`${p.id} 网页采购线索尚未同步`);
 }
+assert.deepEqual(webIndex.frameEvidence,catalog.frameEvidence,'相框资料覆盖统计尚未同步');
 for(const file of ['hardware.js','hardware.css','docs/hardware-methodology.md','docs/smart-frame-market-insights.md'])assert(existsSync(new URL(file,root)));
 assert(catalog.products.every(p=>p.sources.some(s=>s.supports.includes('status'))),'销售状态缺来源');
 assert(new Set(catalog.products.map(p=>p.id)).size===catalog.products.length,'产品ID重复');

@@ -13,6 +13,33 @@
     "priceAmount": 129,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Stone 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/stone-boulder",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/stone-boulder",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Aura 官网标注已补货、库存仅剩少量。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/STONE_BOULDER/product-image--1-2452714e06bc2ac0aee3730ad2d9f21792fc54a345e6dd84ace84b7ffa31f602.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/stone-boulder",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "与 Carver 同规格，单独收录限量外框设计；补货为少量，价格按商品页快照。",
   "officialUrl": "https://auraframes.com/digital-frames/color/stone-boulder",
   "status": "on_sale",

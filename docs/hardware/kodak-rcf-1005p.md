@@ -18,7 +18,19 @@
 
 - 中国大陆：香港零售商可下单。京东目录可见 1005P，地址库存待查。
 
-- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames>)
+- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://elechid.com/cdn/shop/files/RCF-1005P-001.jpg?v=1789568069>) · [Elechid 香港行货单品](<https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame>)。同型号商品页面中的产品图。
+
+- [Kodak 台湾地区官网](<https://www.kodak.tw/>) · 品牌主页。品牌台湾地区官网。香港行货型号以当地渠道为准。
+
+- [Elechid 香港行货](<https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame>) · 中国香港 · 在售。香港零售商可下单。京东目录可见 1005P，地址库存待查。
+
+- [Elechid 香港行货](<https://elechid.com/collections/digital-photo-frames>) · 中国香港 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

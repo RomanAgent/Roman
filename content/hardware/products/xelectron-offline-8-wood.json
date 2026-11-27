@@ -13,6 +13,33 @@
     "priceAmount": 3999,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "XElectron 8″ IPS LED Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "XElectron 官方商店",
+        "url": "https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden",
+        "market": "印度",
+        "status": "on_sale",
+        "note": "印度官网目录显示价格且可购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.xelectron.com/api/media/products/2026-09-01/4c9930ce-a154-4866-ae80-be054d2d86e6-8-inch-dpf-b-01-768x768.jpg",
+      "sourceUrl": "https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden",
+      "credit": "XElectron",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "填补 7 英寸紧凑黑框和更大联网相框之间的木饰面价位。",
   "officialUrl": "https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden",
   "status": "on_sale",

@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Dragon Touch Classic 15 15.6″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/20251112-005508.png?v=1777519555&width=2000",
+      "sourceUrl": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "在入门价位提供 15.6 英寸全高清面板和遥控，适合家庭公共区域。",
   "officialUrl": "https://dragontouch.com/products/15-6-wifi-touch-screen-digital-picture-frame",
   "status": "on_sale",

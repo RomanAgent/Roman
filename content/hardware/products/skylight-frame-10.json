@@ -13,8 +13,35 @@
     "priceAmount": 139.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Skylight Frame 10″ 美国官方商品页",
+        "url": "https://myskylight.com/products/the-skylight-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Skylight 官方渠道",
+        "url": "https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1353/3805/files/00_Close-Up_10_Black_Frame.jpg?v=1765486753&width=800",
+      "sourceUrl": "https://myskylight.com/products/the-skylight-frame",
+      "credit": "Skylight",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "家人可用邮件发照片，送礼时也可以先预载，收件人设置步骤较少。",
-  "officialUrl": "https://us.manage.myskylight.com/collections/all-frames/products/the-skylight-frame",
+  "officialUrl": "https://myskylight.com/products/the-skylight-frame",
   "status": "on_sale",
   "statusEvidence": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。",
   "regions": [

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/10-inch-Distressed-wood-wifi-digital-Photo-Frame-with-touchscreen-IPS-16GB-built-in-Main-min_5f642070-f2bb-4113-a91d-bab57f6810ce.jpg?v=1764724423&width=2000>) · [Aluratek](<https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch>)。对应商品页产品图。
+
+- [Aluratek ASHDPF10F 美国官方商品页](<https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch>) · 美国 · 待复核。Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。
+
 ## 相框规格
 
 - 形态：联网相框

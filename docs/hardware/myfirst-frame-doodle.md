@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://us.myfirst.tech/products/myfirst-frame-doodle>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://us.myfirst.tech/cdn/shop/files/framedoodle3.jpg?v=1713915454&width=1946>) · [myFirst](<https://us.myfirst.tech/products/myfirst-frame-doodle>)。对应型号的商品图库图片。
+
+- [myFirst Frame Doodle 美国官方商品页](<https://us.myfirst.tech/products/myfirst-frame-doodle>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [myFirst 官方渠道](<https://us.myfirst.tech/products/myfirst-frame-doodle>) · 美国 · 待复核。品牌商品页含 Sold out 和加购文案，须按变体和收货地确认库存。
+
 ## 相框规格
 
 - 形态：联网相框

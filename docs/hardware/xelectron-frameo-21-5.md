@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.xelectron.com/api/media/products/2026-09-28/b93ccb0d-2690-4f4f-a66a-d2e165ac01c8-71dvyh4uyol._sl1500_.jpg>) · [XElectron](<https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>)。从相应型号主图图库核对。
+
+- [XElectron 21.5″ Large Digital Photo Frame](<https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [XElectron 官方商店](<https://www.xelectron.com/product/xelectron-215-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>) · 印度 · 待复核。印度官网列有商品和规格，目录标为缺货。
+
 ## 相框规格
 
 - 形态：联网相框

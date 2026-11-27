@@ -13,8 +13,35 @@
     "priceAmount": 288.74,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home Brookstone PhotoShare 系列页",
+        "url": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
+        "scope": "model",
+        "note": "PhotoShare 发布方商品页，规格表列出 10.1 和 14 英寸两种机型。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Office Depot 美国 Brookstone 14 英寸零售商品页",
+        "url": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Office Depot 有零售报价，公开快照未确认当前在线库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://media.officedepot.com/images/f_auto%2Cq_auto%2Ce_sharpen%2Ch_450/products/8924099/8924099_o51_et_7862629/8924099",
+      "sourceUrl": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+      "credit": "Office Depot",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "相比 10.1 英寸机型更适合客厅远看；墙挂和存储卡能兼顾长期轮播。",
-  "officialUrl": "https://www.officedepot.com/a/products/8924099/Brookstone-PhotoShare-Friends-and-Family-Smart/",
+  "officialUrl": "https://www.mysimplysmarthome.com/shop/brookstone-photoshare-frame/",
   "status": "needs_check",
   "statusEvidence": "Office Depot 有零售报价，公开快照未确认当前在线库存。",
   "regions": [

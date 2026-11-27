@@ -13,6 +13,33 @@
     "priceAmount": 449,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Ink 13 英寸美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/AURA_INK_GRAPHITE/product-image--1-23351070a67b46b79ddba86c2b58abedae2015ae2a128bd9127e47b43b5b8250.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "尺寸和薄度适合做无电源线的墙面布置；照片轮换频率低于常规 LCD 相框。",
   "officialUrl": "https://auraframes.com/digital-frames/color/aura-ink-graphite",
   "status": "on_sale",

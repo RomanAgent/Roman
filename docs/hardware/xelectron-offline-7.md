@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.xelectron.com/api/media/products/2026-09-12/27ea7884-adee-4d15-9668-c47e731dcb1e-61u4b07bzol._sl1200_-1.jpg>) · [XElectron](<https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view>)。从相应型号主图图库核对。
+
+- [XElectron 7″ Digital Photo Frame with HD Display](<https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [XElectron 官方商店](<https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view>) · 印度 · 在售。印度官网显示可加购。
+
 ## 相框规格
 
 - 形态：离线数码相框

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://tchgdns.de/wp-content/uploads/reflection-frame-digitaler-bilderrahmen-e-paper-e-ink-testbericht_ptgbqa8ki3.jpg>) · [Techgedöns / Marcel](<https://tchgdns.de/reflection-frame-digitaler-bilderrahmen-e-paper-e-ink-testbericht/>)。评测作者实拍 Skipper 13.3 英寸固装卡纸款，图为同型号实木橡木饰面。
+
+- [Reflection Frame Skipper 13.3″ 官方商品页](<https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Reflection Frame 官方商店](<https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision>) · 美国 · 在售。美国官网黑色改版商品显示有货。
+
 ## 相框规格
 
 - 形态：电子纸相框

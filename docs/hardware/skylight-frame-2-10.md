@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://us.manage.myskylight.com/products/skylight-frame-2-cover-black>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://us.manage.myskylight.com/cdn/shop/files/frame2-cover-black-01_600x800.jpg?v=1727739299>) · [Skylight](<https://us.manage.myskylight.com/products/skylight-frame-2-cover-black>)。对应商品页产品图。
+
+- [Skylight Frame 2 10″ 美国官方商品页](<https://us.manage.myskylight.com/products/skylight-frame-2-cover-black>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Skylight 官方渠道](<https://us.manage.myskylight.com/products/skylight-frame-2-cover-black>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

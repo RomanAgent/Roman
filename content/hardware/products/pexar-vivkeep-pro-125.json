@@ -13,6 +13,33 @@
     "priceAmount": 249.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar VivKeep Pro 12.5″ 官方商品页",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Pexar_Vivkeep_12.5_4x_dbdab607-9ecc-40a8-9363-e28798082f2d.webp?v=1787635519",
+      "sourceUrl": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "4:3 和 212 PPI 适合保留手机照片原比例，比 11 英寸型号有更大的展示面积。",
   "officialUrl": "https://pexar.com/products/pexar-vivkeep-pro-12-5",
   "status": "on_sale",

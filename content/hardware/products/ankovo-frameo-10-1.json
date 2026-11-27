@@ -12,6 +12,26 @@
     "subscription": "Frameo 基础传图免费，Plus 增值功能可选。",
     "insight": "在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Noon 沙特 ANKOVO 10.1 英寸",
+        "url": "https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/",
+        "market": "沙特阿拉伯",
+        "status": "on_sale",
+        "note": "同一商品编码的零售页快照显示少量库存，结算时核对到货。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴 10.1 英寸 Frameo 定制相框",
+        "url": "https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html",
+        "note": "供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。"
+      }
+    ]
+  },
   "tagline": "在沙特零售平台以标准 32 GB 硬件配置上架，到手价与售后按卖家为准。",
   "officialUrl": "https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/",
   "status": "needs_check",

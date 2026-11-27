@@ -18,7 +18,23 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/brand/65272c9d1fa33f7d8f9.html>)
+- [产品资料 / 购买渠道](<https://www.fpd.net.cn/shop/detail/65>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img30.360buyimg.com/n7/jfs/t1/529285/28/5789/120237/6ab24b47F1e09d80e/008332032007176b.jpg>) · [京东商品卡](<https://www.jd.com/brand/6527ecab2beda64e500.html>)。京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。
+
+- [FPD 中国官网 10.1 英寸相框](<https://www.fpd.net.cn/shop/detail/65>) · 厂商型号资料。官方 10.1 英寸相框页面；32GB 由京东款资料确认。
+
+- [FPD 中国品牌官网](<https://www.fpd.net.cn/company/about>) · 品牌主页。康冠旗下 FPD 品牌官网介绍其 AI 相框产品线。
+
+- [FPD 中国官方商城](<https://www.fpd.net.cn/shop/detail/65>) · 中国大陆 · 在售。官方 10.1 英寸机型单品页显示库存和加入购物车。32GB 以地区 SKU 选项为准。
+
+- [京东对应商品（10219143958909）](<https://item.jd.com/10219143958909.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
+- [京东目录](<https://www.jd.com/brand/65272c9d1fa33f7d8f9.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

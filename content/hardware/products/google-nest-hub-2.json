@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Google Store 型号资料",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Google Store 美国",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Google Store 美国型号页面显示价格和 Buy。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/h8mWnGdUB0lZcq4nfJMDKNQxdylRqToops3iWxorrN4ph9gYdrhMZtL7Q0Y8IAfb37ax=h450",
+      "sourceUrl": "https://support.google.com/googlehome/answer/7072284?hl=en",
+      "credit": "Google Nest 帮助",
+      "note": "厂商帮助中心所示型号外观。"
+    }
+  },
   "tagline": "适合已有 Google Photos 相册的家庭，7 英寸屏偏近距离，照片模式与家庭助手共用界面。",
   "officialUrl": "https://store.google.com/product/nest_hub_2nd_gen?hl=en-US&ucbcb=1",
   "status": "on_sale",

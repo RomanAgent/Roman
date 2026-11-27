@@ -14,8 +14,35 @@
     "priceAmount": 6999,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Layer Canvas 官方型号资料",
+        "url": "https://layer.com/canvas",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Layer 官方预约说明",
+        "url": "https://layer.com/faq",
+        "market": "美国",
+        "status": "reservation",
+        "note": "官方 FAQ 提供可退预约金入口及交付条件。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://layer-website-assets.b-cdn.net/cosmos-preorder/layer-canvas-consumer-bg/video_poster.jpg",
+      "sourceUrl": "https://layer.com/canvas",
+      "credit": "Layer",
+      "note": "客户端型号的官方墙面布置图。"
+    }
+  },
   "tagline": "主张现场实时渲染与策展。高价需要靠持续内容价值、环境适应和装机体验验证。",
-  "officialUrl": "https://layer.com/faq",
+  "officialUrl": "https://layer.com/canvas",
   "status": "reservation",
   "statusEvidence": "美国品牌官网接受可退 USD 99 预约，官网预计 2027 年中交付。",
   "regions": [

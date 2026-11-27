@@ -11,6 +11,32 @@
     "subscription": "Frameo 基础免费，可选 Plus。",
     "insight": "相似屏幕规格下，比 64GB 方案更适合主要播照片的商品定位。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Walmart 美国 SBUSFGT 商品页",
+        "url": "https://www.walmart.com/ip/17082807825",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴国际站 · 15.6 英寸 32GB Frameo 同规格供货",
+        "url": "https://germany.alibaba.com/product-detail/32GB-Large-Size-Digital-Photo-Frame_1601894108198.html",
+        "note": "同样标注 15.6 英寸 1920×1080、32GB、Frameo，平台型号为 SJD-156F-LABS。尚无两者代工关系证据。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/SBUSFGT-Frameo-15-6-Inch-Digital-Photo-Frame-WiFi-Enabled-with-32GB-Storage-HD-IPS-Touch-Screen-for-Family-Gift-Home-Decoration_c350f5f9-0a02-4b2e-acf4-71064e526754.255866f47bb80b13fa669dec4fde937a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/17082807825",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "相似屏幕规格下，比 64GB 方案更适合主要播照片的商品定位。",
   "officialUrl": "https://www.walmart.com/ip/17082807825",
   "status": "needs_check",

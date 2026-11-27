@@ -14,6 +14,33 @@
     "priceAmount": 272.95,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 212 官网",
+        "url": "https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rolleifilm.de/cdn/shop/files/50018_Smart_Frame_WiFi_212_Holzoptik_Eiche_01_Kalender-Ansicht.png?v=1776408536&width=2000",
+      "sourceUrl": "https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212",
+      "credit": "Rollei",
+      "note": "Rollei 212 的型号页面主图。"
+    }
+  },
   "tagline": "适合更远的客厅观看距离，较大面板对安装位置和电源走线更挑剔。",
   "officialUrl": "https://www.rolleifilm.de/collections/digitale-bilderrahmen/products/smarter-bilderrahmen-wifi-frameo-modell-212",
   "status": "on_sale",

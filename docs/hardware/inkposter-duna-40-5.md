@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://inkposter.com/products/inkposter-duna-40-5>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://inkposter.com/cdn/shop/files/Pininfarina-Duna-Brown6.jpg?height=372&v=1767639358&width=372>) · [InkPoster](<https://inkposter.com/products/inkposter-duna-40-5>)。从相应型号主图图库核对。
+
+- [InkPoster Duna 40.5″ 官方商品页](<https://inkposter.com/products/inkposter-duna-40-5>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [InkPoster 官方商店](<https://inkposter.com/products/inkposter-duna-40-5>) · 美国 · 付费预约 · 非正式订单。美国官网已公布价格并提供邮件提醒，尚需核实可结账。
+
 ## 相框规格
 
 - 形态：电子纸相框

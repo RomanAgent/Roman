@@ -13,6 +13,33 @@
     "priceAmount": 129.19,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar 2K 11″ 官方商品页",
+        "url": "https://pexar.com/products/11-inch-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/11-inch-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Featured_Products_11_Black_2_2x_7bc10d04-ce8c-43fc-a5c7-2ce585f8c8e0.webp?v=1772617425",
+      "sourceUrl": "https://pexar.com/products/11-inch-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "和 VivKeep Pro 11 硬件相同，选择主要取决于是否已有使用 Frameo 的其他相框。",
   "officialUrl": "https://pexar.com/products/11-inch-digital-picture-frame",
   "status": "on_sale",

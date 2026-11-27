@@ -11,6 +11,33 @@
     "subscription": "PhotoShare Frame 基础 App 免费。",
     "insight": "与同系列 10.1 和 14 英寸相比更适合床头和窄柜，但官方库存未核验到在售。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home 原版 PhotoShare 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Simply Smart Home 原版系列品牌商城标缺货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2021/09/simply-smart-home_photoshare-frame_black_8-inch_white-matte.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "与同系列 10.1 和 14 英寸相比更适合床头和窄柜，但官方库存未核验到在售。",
   "officialUrl": "https://www.mysimplysmarthome.com/shop/photoshare-frame/",
   "status": "needs_check",

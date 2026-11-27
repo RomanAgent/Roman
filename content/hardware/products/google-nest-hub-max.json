@@ -14,6 +14,33 @@
     "priceAmount": 229,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Google Store 型号资料",
+        "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Google Store 美国",
+        "url": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Google Store 美国规格页面显示 Out of stock，保留型号档案。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/VeewtIjVzJcSDOvg_snG4UHbZ8tK0J8FC0oXfNA6Z9o2jfuXZ8uzHcvc2YlgURsGCA=h450",
+      "sourceUrl": "https://support.google.com/googlehome/answer/7072284?hl=en",
+      "credit": "Google Nest 帮助",
+      "note": "厂商帮助中心所示型号外观。"
+    }
+  },
   "tagline": "已有 Google 相册的家庭可以减少手工传图，购买前应核查新品库存和共享相册权限。",
   "officialUrl": "https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk",
   "status": "needs_check",

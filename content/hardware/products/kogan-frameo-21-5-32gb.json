@@ -13,6 +13,33 @@
     "priceAmount": 239,
     "currency": "AUD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kogan 澳洲 21.5 英寸 Blackened Oak（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-215-wi-fi-digital-photo-frame-with-frameo-app-blackened-oak-kogan/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kogan 官方商店",
+        "url": "https://www.kogan.com/au/buy/kogan-215-wi-fi-digital-photo-frame-with-frameo-app-blackened-oak-kogan/",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "Kogan 澳洲自营页面显示可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://assets.kogan.com/files/product/2026/KADPF215DWA/KADPF215DWA_Hero.jpg?auto=webp&bg-color=fff&canvas=1200%2C800&dpr=1&enable=upscale&fit=bounds&height=800&quality=90&width=1200",
+      "sourceUrl": "https://www.kogan.com/au/buy/kogan-215-wi-fi-digital-photo-frame-with-frameo-app-blackened-oak-kogan/",
+      "credit": "Kogan",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "屏幕扩大同时保留桌放方式，便于从柜面陈设过渡到壁挂。",
   "officialUrl": "https://www.kogan.com/au/buy/kogan-215-wi-fi-digital-photo-frame-with-frameo-app-blackened-oak-kogan/",
   "status": "on_sale",

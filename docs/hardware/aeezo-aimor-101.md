@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aeezo.com/products/10-1-digital-picture-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aeezo.com/cdn/shop/files/71dRBhjR34L._AC_SL1500.jpg?v=1782117022&width=720>) · [AEEZO](<https://aeezo.com/products/10-1-digital-picture-frame>)。对应型号的商品图库图片。
+
+- [AEEZO 10.1 英寸 AiMOR 美国官网](<https://aeezo.com/products/10-1-digital-picture-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [AEEZO 官方渠道](<https://aeezo.com/products/10-1-digital-picture-frame>) · 美国 · 待复核。品牌产品页公开列价，但库存模板同时显示有货、预购和无货，实际可售状态待核验。
+
 ## 相框规格
 
 - 形态：联网相框

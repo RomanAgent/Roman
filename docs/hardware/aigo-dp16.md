@@ -18,7 +18,21 @@
 
 - 中国大陆：有中国大陆型号线索，付款和交付情况待复核。
 
-- [产品资料 / 购买渠道](<https://www.jd.com/jiage/652c82daf3a9bb224b6.html>)
+- [产品资料 / 购买渠道](<https://item.jd.com/10140713156591.html>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://img30.360buyimg.com/n7/jfs/t1/268560/9/28770/106781/67c933b2F3892d036/67bb116a869a1f2f.jpg>) · [京东商品卡](<https://www.jd.com/hprm/99879fc57f24a2f84edf.html?electedExtAttrSet=3751%2C&extAttrValue=expand_name%2C%4076035%3A%3A3751&sort_type=sort_default>)。京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。
+
+- [爱国者数码京东自营旗舰店](<https://mall.jd.com/index-1000480119.html>) · 品牌主页。品牌京东自营旗舰店，独立型号以单品链接为准。
+
+- [京东对应商品（10140713156591）](<https://item.jd.com/10140713156591.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
+- [京东爱国者数码自营旗舰店](<https://mall.jd.com/index-1000480119.html>) · 中国大陆 · 待复核。品牌旗舰店。指定型号库存待询。
+
+- [京东目录](<https://www.jd.com/jiage/652c82daf3a9bb224b6.html>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
 
 ## 相框规格
 

@@ -60,7 +60,32 @@ const profiles = {
   },
 };
 
-function frameProduct(row, existing, metadata) {
+const channelStates = new Set(['on_sale', 'preorder', 'needs_check', 'discontinued', 'reservation']);
+const requiredText = value => typeof value === 'string' && value.trim().length > 0;
+const httpsUrl = value => URL.canParse(value) && new URL(value).protocol === 'https:';
+
+function verifiedLinks(row, sourceRecords, links, checkedAt) {
+  const {official = [], channels = [], oem = [], image} = links || {};
+  for (const entries of [official, channels, oem]) {
+    assert(Array.isArray(entries) && entries.every(({title, url, note}) =>
+      requiredText(title) && httpsUrl(url) && requiredText(note)), `${row.id} 相框渠道资料不完整`);
+  }
+  assert(official.every(link => ['model', 'brand'].includes(link.scope)), `${row.id} 官网类型无效`);
+  assert(channels.every(link => requiredText(link.market) && channelStates.has(link.status)), `${row.id} 零售地区或状态无效`);
+  assert(!image || (httpsUrl(image.url) && httpsUrl(image.sourceUrl) && requiredText(image.credit) && requiredText(image.note)), `${row.id} 缺少产品图出处`);
+
+  const previousImage = sourceRecords.find(source => source.imageUrl);
+  const photo = links ? image : previousImage && {
+    url: previousImage.imageUrl, sourceUrl: previousImage.url, credit: previousImage.title,
+    note: '来自对应型号的产品资料。',
+  };
+  const linkPriority = {on_sale: 0, preorder: 1, reservation: 2, needs_check: 3, discontinued: 4};
+  const orderedChannels = [...channels].sort((a,b) => linkPriority[a.status] - linkPriority[b.status]);
+  const orderedSites = [...official].sort((a,b) => Number(a.scope==='brand') - Number(b.scope==='brand'));
+  return {checkedAt, official: orderedSites, channels: orderedChannels, oem, ...(photo ? {image: photo} : {})};
+}
+
+function frameProduct(row, existing, metadata, links) {
   const {id, brand, name, model, market, kind, status, statusNote, price, screen, design, sharing, subscription, insight, sources} = row;
   const profile = profiles[kind];
   const checkedAt = row.checkedAt || metadata.frameCheckedAt;
@@ -83,6 +108,7 @@ function frameProduct(row, existing, metadata) {
     insight,
     ...(price ? {priceAmount: price.amount, currency: price.currency} : {}),
   };
+  const frameLinks = verifiedLinks(row, sourceRecords, links, metadata.frameEvidenceCheckedAt || checkedAt);
   const chinaAvailable = market.includes('中国大陆') && ['on_sale', 'preorder'].includes(status);
   const ai = row.ai || existing?.ai || {
     type: 'undisclosed', description: '所列资料中的 AI 能力待核实。', dependency: sharing,
@@ -105,8 +131,9 @@ function frameProduct(row, existing, metadata) {
   return {
     ...existing, id, brand, name,
     category: existing && ['smart-display', 'spatial'].includes(kind) ? existing.category : 'smart-frames',
-    frame, tagline: row.tagline || existing?.tagline || insight,
-    officialUrl: sources[0].url, status, statusEvidence: statusNote, regions: market,
+    frame, frameLinks, tagline: row.tagline || existing?.tagline || insight,
+    officialUrl: frameLinks.official.find(link=>link.scope==='model')?.url || frameLinks.channels[0]?.url || sources[0].url,
+    status, statusEvidence: statusNote, regions: market,
     china: existing?.china || {
       availability: chinaAvailable ? 'domestic' : 'unclear',
       note: chinaAvailable ? statusNote : market.includes('中国大陆') ? '有中国大陆型号线索，付款和交付情况待复核。' : '已核查所列市场，中国大陆购买和服务条件待确认。',
@@ -127,15 +154,20 @@ function frameProduct(row, existing, metadata) {
 }
 
 export function addSmartFrames(products, metadata) {
-  const files = readdirSync(inputs).filter(name => /^smart-frames-.+\.json$/.test(name)).sort();
-  const frames = files.flatMap(name => JSON.parse(readFileSync(new URL(name, inputs), 'utf8')));
+  const files = readdirSync(inputs).sort();
+  const readRows = pattern => files.filter(name => pattern.test(name)).flatMap(name => JSON.parse(readFileSync(new URL(name, inputs), 'utf8')));
+  const frames = readRows(/^smart-frames-.+\.json$/);
+  const linkRows = readRows(/^smart-frame-links-.+\.json$/);
+  const linkMap = new Map(linkRows.map(row => [row.id, row]));
+  assert(linkMap.size === linkRows.length, '重复智能相框渠道 ID');
   const base = new Map(products.map(product => [product.id, product]));
   assert(base.size === products.length, '重复硬件产品 ID');
   const ids = new Set();
   for (const row of frames) {
     assert(row.id && !ids.has(row.id), `重复相框产品 ID ${row.id}`);
     ids.add(row.id);
-    base.set(row.id, frameProduct(row, base.get(row.id), metadata));
+    base.set(row.id, frameProduct(row, base.get(row.id), metadata, linkMap.get(row.id)));
   }
+  assert(linkRows.every(row => ids.has(row.id)), '相框渠道资料对应未知型号');
   return [...base.values()];
 }

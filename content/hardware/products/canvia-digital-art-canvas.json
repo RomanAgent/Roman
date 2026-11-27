@@ -14,6 +14,33 @@
     "priceAmount": 521,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Canvia 官方系列与外观选项",
+        "url": "https://canvia.art/pages/digital-art-canvas",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Canvia 美国型号商品页",
+        "url": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://canvia.art/cdn/shop/products/Canvia_s-Amazon-1_600x.jpg?v=1608587846&width=720",
+      "sourceUrl": "https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734",
+      "credit": "Canvia",
+      "note": "对应型号的产品图。"
+    }
+  },
   "tagline": "用光线调节和挂装质感与画框电视竞争，需核对断网播放及长期作品库成本。",
   "officialUrl": "https://canvia.art/pages/digital-art-canvas",
   "status": "needs_check",

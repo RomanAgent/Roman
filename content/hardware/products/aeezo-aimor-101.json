@@ -13,6 +13,33 @@
     "priceAmount": 68.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AEEZO 10.1 英寸 AiMOR 美国官网",
+        "url": "https://aeezo.com/products/10-1-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AEEZO 官方渠道",
+        "url": "https://aeezo.com/products/10-1-digital-picture-frame",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌产品页公开列价，但库存模板同时显示有货、预购和无货，实际可售状态待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aeezo.com/cdn/shop/files/71dRBhjR34L._AC_SL1500.jpg?v=1782117022&width=720",
+      "sourceUrl": "https://aeezo.com/products/10-1-digital-picture-frame",
+      "credit": "AEEZO",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "与同品牌的 Frameo 版 App 不同，购买时可根据亲友已有账户选用。",
   "officialUrl": "https://aeezo.com/products/10-1-digital-picture-frame",
   "status": "needs_check",

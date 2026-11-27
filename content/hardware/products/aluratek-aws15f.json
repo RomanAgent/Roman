@@ -14,6 +14,40 @@
     "priceAmount": 149.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek AWS15F 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      },
+      {
+        "title": "Best Buy 美国 AWS15F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-15-6-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX954F",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国零售商品页，实际履约和库存按收货地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754520696&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "全高清面板比 AWS215F 更适合细节较多的横向组图。",
   "officialUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch",
   "status": "needs_check",

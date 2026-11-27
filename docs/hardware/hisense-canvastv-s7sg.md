@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.hisense.com/us/en/tv/s7-series/media_1c00cb715b2638d638ff9e0213e1fe6d37735eeab.png?width=1200&format=pjpg&optimize=medium>) · [Hisense](<https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg>)。Hisense 55S7SG 的型号页面主图。
+
+- [Hisense S7 CanvasTV（2026） 官方](<https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Hisense 官方商店](<https://www.hisense-usa.com/product-page/televisions-55-class-s7-canvastv-4k-qled-google-tv-55s7sg>) · 美国 · 在售。Hisense 美国列型号，Best Buy 显示可加购。
+
+- [Hisense 在售商品页](<https://www.bestbuy.com/product/hisense-55-class-s7-series-canvassmart-google-tv-4k-qled-smart-google-tv-with-hi-matte-display-and-ultraslim-wall-mount-2026/J3Z9Z42HZ6/sku/6673874>) · 美国 · 在售。Hisense 美国列型号，Best Buy 显示可加购。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

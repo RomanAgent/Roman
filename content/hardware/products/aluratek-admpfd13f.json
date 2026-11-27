@@ -14,8 +14,42 @@
     "priceAmount": 99.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ADMPFD13F 型号页",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1505424-REG/aluratek_admpfd13f_13_3_distressed_wood.html/overview",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页明确列出该制造商型号。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-13-digital-photo-frame-interchangeable-frames-main-min.jpg?v=1755735080&width=720",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
   "tagline": "兼顾较大屏幕和无账号展示，但 16:9 屏幕放偏方照片时需要留白或裁剪。",
-  "officialUrl": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+  "officialUrl": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-interchangeable-frames-13-3-inch",
   "status": "on_sale",
   "statusEvidence": "B&H 美国清单标有 In Stock 和加购。",
   "regions": [

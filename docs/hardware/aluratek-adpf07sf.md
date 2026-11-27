@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/7inch-Digital-Photo-Frame-with-Automatic-Slideshow_Main-min.jpg?v=1762987107&width=720>) · [Aluratek](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek ADPF07SF 型号页](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-7-inch>) · 美国 · 待复核。品牌型号页显示缺货，保留链接用于查看补货。
+
 ## 相框规格
 
 - 形态：离线数码相框

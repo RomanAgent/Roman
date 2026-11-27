@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-10-inch-ips-touchscreen-wifi-digital-photo-frame-motion-sensor-32gb-main-min.jpg?v=1751478827&width=2000>) · [Aluratek](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch>)。对应型号的商品图库图片。
+
+- [Aluratek AWDMPF110F 美国官方商品页](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-8gb-built-in-memory-10-inch>) · 美国 · 在售。Aluratek 美国官方商品页标注现货并显示加入购物车。
+
+- [B&H 美国 · Aluratek AWDMPF110F](<https://www.bhphotovideo.com/c/product/1503513-REG/aluratek_awdmpf110f_10_wifi_digital_photo.html>) · 美国 · 在售。美国经销商列为 In Stock。据品牌和各零售商的公开资料，同型号还有内存不同的批次，下单前应确认容量。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -14,10 +14,37 @@
     "priceAmount": 299.25,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Muse Frame 2 对应尺寸页面",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官网两种饰面都标为不可购，补货时间待确认。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0611/4256/5028/files/10__Black_-_5.jpg?v=1773010471&width=720",
+      "sourceUrl": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+      "credit": "Muse Frame",
+      "note": "10 英寸黑色木框对应官方变体图。"
+    }
+  },
   "tagline": "桌面使用适合近距离轮播，可以重点比较与普通照片框的像素和操作。",
-  "officialUrl": "https://www.museframe.io/products/muse-frame",
-  "status": "on_sale",
-  "statusEvidence": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+  "officialUrl": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+  "status": "needs_check",
+  "statusEvidence": "Muse Frame 官网 10 英寸黑木和白木变体均显示不可购，补货时间待确认。",
   "regions": [
     "美国",
     "跨境直邮"
@@ -48,7 +75,7 @@
     "supplyChain": "按功能推断涉及大尺寸显示、表面处理、外框和挂装系统；带作品库的型号另有版权运营。 本型号实际供应商及 BOM 成本未披露。",
     "technology": "显示规格为10 英寸，品牌尺寸表列 FHD。 内容路径为手机应用发送个人照片与视频，画作服务及接口依型号。",
     "aesthetics": "外观与摆放。小型框体，USB 供电。 展示效果可沿所列屏幕规格对照实际观看位置。",
-    "risks": "本型号销售证据显示，品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
+    "risks": "本型号销售证据显示，Muse Frame 官网 10 英寸黑木和白木变体均显示不可购，补货时间待确认。 使用上可优先核验以下事项。核对挂架与线缆随附情况，比较长时间艺术模式耗电和作品使用条款。",
     "opportunity": "差异化判断。桌面使用适合近距离轮播，可以重点比较与普通照片框的像素和操作。 可用以下方式验证。在计划墙面比较反光、线材暴露、站位视角及图片尺寸校对。"
   },
   "niche": {
@@ -74,12 +101,21 @@
   ],
   "sources": [
     {
+      "title": "Muse Frame 官方商城",
+      "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+      "note": "官网两种饰面都标为不可购，补货时间待确认。",
+      "kind": "product-source",
+      "supports": [
+        "status",
+        "technology"
+      ]
+    },
+    {
       "title": "Muse Frame 2 官方购买页",
       "url": "https://www.museframe.io/products/muse-frame",
       "note": "尺寸报价、购买选项及个人内容功能。",
       "kind": "product-source",
       "supports": [
-        "status",
         "technology"
       ]
     },

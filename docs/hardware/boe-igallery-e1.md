@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.boe.com.cn/resource/91aa6e25-6ebe-4f2c-9c27-cf589a49c5f5.jpg>) · [京东方官网](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1>)。官网型号详情首幅主视觉，展示相框外观。
+
+- [京东方官方画屏产品页](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [京东方官网指向的京东单品](<https://item.jd.com/70110116622.html>) · 中国大陆 · 待复核。京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

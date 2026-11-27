@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1063bmk2-black-id4732>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14490%2FPFF-1063BMK2+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1063bmk2-black-id4732>)。Denver PFF-1063BMK2 的型号页面主图。
+
+- [Denver PFF-1063BMK2 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1063bmk2-black-id4732>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [MediaMarkt 德国 PFF-1063BMK2](<https://www.mediamarkt.de/de/product/_denver-frameo-pff-1063-mkii-254cm-16gb-digitaler-bilderrahmen-25-cm-schwarz-155285125.html>) · 德国 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
+
 ## 相框规格
 
 - 形态：联网相框

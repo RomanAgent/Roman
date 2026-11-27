@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14529%2FPFF-1504B-70+%281%29.png&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702>)。Denver PFF-1504B 的型号页面主图。
+
+- [Denver PFF-1504B 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Netto 德国 PFF-1504B](<https://www.netto-online.de/denver-pff-1504b-wifi-frameo-digitaler-bilderrahmen-15-6-/p-3097518000>) · 德国 · 待复核。对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -42,7 +42,17 @@ Amazon Alexa Photo Frame 官方外观、结构或使用参考 · 来源：[Amazo
 
 - 中国大陆：本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。
 
-- [产品资料 / 购买渠道](<https://www.amazon.com/dp/B0H3CPKKVN>)
+- [产品资料 / 购买渠道](<https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://m.media-amazon.com/images/I/71w-v0rFHyL._SL500_AC_.jpg>) · [Amazon](<https://www.amazon.com/dp/B0H3CPKKVN>)。黑色版官方商品图。
+
+- [Amazon 型号发布资料](<https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Amazon 美国商品页](<https://www.amazon.com/dp/B0H3CPKKVN>) · 美国 · 在售。Amazon 美国有专用商品页，品牌公布可购买。地区库存与配送按结算地址。
 
 ## 相框规格
 

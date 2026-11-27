@@ -12,8 +12,35 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "同尺寸下用木边框和 USB-C 组合形成差异。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1042LWMK3 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Harald Nyborg 丹麦 PFF-1042LWMK3",
+        "url": "https://www.harald-nyborg.dk/denver-fotoramme-frameo-101-egetrae",
+        "market": "丹麦",
+        "status": "needs_check",
+        "note": "对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14484%2FPFF-1042LWMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727",
+      "credit": "Denver",
+      "note": "Denver PFF-1042LWMK3 的型号页面主图。"
+    }
+  },
   "tagline": "同尺寸下用木边框和 USB-C 组合形成差异。",
-  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736",
+  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727",
   "status": "needs_check",
   "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
   "regions": [
@@ -72,9 +99,9 @@
   ],
   "sources": [
     {
-      "title": "Denver PFF-1042LWMK3 官网",
-      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042dwmk3-dark-wood-id4736",
-      "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+      "title": "Denver PFF-1042LWMK3 官方型号页",
+      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1042lwmk3-light-wood-id4727",
+      "note": "官方型号资料，可核对照片或技术规格。",
       "kind": "product-source",
       "supports": [
         "status",

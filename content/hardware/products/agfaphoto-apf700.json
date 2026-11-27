@@ -14,6 +14,33 @@
     "priceAmount": 34.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AgfaPhoto Realiview APF700 官网",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "AgfaPhoto 官方商店",
+        "url": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html",
+        "market": "法国",
+        "status": "on_sale",
+        "note": "品牌官方欧洲商品页列有一键购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.agfaphoto-gtc.com/389-large_default/digital-photo-frame-agfaphoto-realiview-apf700-7-inch.jpg",
+      "sourceUrl": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html",
+      "credit": "AgfaPhoto",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "没有联网分享，适合已有存储卡且只需简单轮播的家庭。",
   "officialUrl": "https://www.agfaphoto-gtc.com/en/digital-photo-frames/25-digital-photo-frame-agfaphoto-realiview-apf700-7-inch-3760265541782.html",
   "status": "on_sale",

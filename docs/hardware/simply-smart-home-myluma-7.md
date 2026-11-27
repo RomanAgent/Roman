@@ -20,6 +20,16 @@ LED 灯条可作为收到新照片时的视觉提示和装饰，适用于个人�
 
 - [产品资料 / 购买渠道](<https://www.mysimplysmarthome.com/shop/myluma/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.mysimplysmarthome.com/wp-content/uploads/2024/12/01_myluma_white-lightning_silo-front-scaled.jpg>) · [Simply Smart Home](<https://www.mysimplysmarthome.com/shop/myluma/>)。对应型号的商品图库图片。
+
+- [Simply Smart Home MyLuma LED PhotoShare 7″ 官方商品页](<https://www.mysimplysmarthome.com/shop/myluma/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Simply Smart Home 官方渠道](<https://www.mysimplysmarthome.com/shop/myluma/>) · 美国 · 在售。品牌店列为促销机型，商品页提供购买入口；公开文本未展示金额。
+
 ## 相框规格
 
 - 形态：联网相框

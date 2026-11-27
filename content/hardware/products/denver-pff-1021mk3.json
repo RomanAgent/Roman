@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "适合与品牌的多款 10.1 英寸产品比较外框和渠道价。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1021WMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "MajorPlan 塞浦路斯 PFF-1021WMK3",
+        "url": "https://majorplan.com.cy/shop/?mp_cat=887",
+        "market": "塞浦路斯",
+        "status": "on_sale",
+        "note": "官网类目逐项列出 PFF-1021WMK3 白色、SKU 31278 与现货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14492%2FPFF-1021WMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734",
+      "credit": "Denver",
+      "note": "Denver PFF-1021WMK3 的型号页面主图。"
+    }
+  },
   "tagline": "适合与品牌的多款 10.1 英寸产品比较外框和渠道价。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734",
   "status": "needs_check",

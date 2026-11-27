@@ -20,6 +20,20 @@
 
 - [产品资料 / 购买渠道](<https://m.lenovo.com.cn/wiki/product-1052570.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://p1.lefile.cn/product/adminweb/2026/01/28/XMLUCUuVVyZYc5fEXC8DIg13R-3411.w520.jpg>) · [联想商城](<https://s.lenovo.com.cn/search/?cat=3406&innerKey=&key=&page=3&recommendType=0&sorter=3>)。官方商品列表 D10 胡桃木款产品图。
+
+- [联想樱花白官方产品资料](<https://m.lenovo.com.cn/wiki/product-1052570.html>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [联想商城商品目录](<https://s.lenovo.com.cn/search/?cat=3406&innerKey=&key=&page=3&recommendType=0&sorter=3>) · 中国大陆 · 在售。联想商城列表列出型号与价格，具体库存以结账地址为准。
+
+- [联想商城 D10 胡桃木款](<https://item.lenovo.com.cn/product/1052571.html>) · 中国大陆 · 待复核。官方商城列出 D10 胡桃木商品页，结算前需核实库存。
+
+- [京东对应商品（10189994229916）](<https://item.jd.com/10189994229916.html>) · 中国大陆 · 待复核。京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。
+
 ## 相框规格
 
 - 形态：联网相框

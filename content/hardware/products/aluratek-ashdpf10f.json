@@ -14,6 +14,33 @@
     "priceAmount": 79.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ASHDPF10F 美国官方商品页",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/10-inch-Distressed-wood-wifi-digital-Photo-Frame-with-touchscreen-IPS-16GB-built-in-Main-min_5f642070-f2bb-4113-a91d-bab57f6810ce.jpg?v=1764724423&width=2000",
+      "sourceUrl": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "10 英寸复古木框适用于比 13.3 英寸版本更窄的置物架。",
   "officialUrl": "https://aluratek.com/products/distressed-wood-wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-10-inch",
   "status": "needs_check",

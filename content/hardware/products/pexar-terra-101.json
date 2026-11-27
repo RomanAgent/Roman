@@ -13,6 +13,40 @@
     "priceAmount": 113.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Pexar Terra 10.1″ 官方商品页",
+        "url": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Pexar 官方渠道",
+        "url": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Pexar 美国官方商品目录列价及购买入口。"
+      },
+      {
+        "title": "Amazon 美国 · Pexar Terra 10.1″",
+        "url": "https://www.amazon.com/dp/B0FY2YJTJS",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "由品牌产品页指向的 Amazon 商品，库存与销售商以结账页面为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://pexar.com/cdn/shop/files/pexar-christmas-terra-10-1-plain.webp?v=1794796389&width=1600",
+      "sourceUrl": "https://pexar.com/products/10-1-terra-digital-picture-frame",
+      "credit": "Pexar",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "紧凑防眩触屏适合桌面和床头，外部介质可在无 Wi-Fi 时导入照片。",
   "officialUrl": "https://pexar.com/products/10-1-terra-digital-picture-frame",
   "status": "on_sale",

@@ -13,6 +13,33 @@
     "priceAmount": 147000,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://wibaily.com/ko/home",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://wibaily.com/assets/images/main_frame_image.webp",
+      "sourceUrl": "https://wibaily.com/ko/home",
+      "credit": "Wibaily 韩国官网",
+      "note": "品牌页面标注为 Wibaily Frame 的产品图。"
+    }
+  },
   "tagline": "邀约全家共享育儿照片的流程是其主要价值，需要核对硬件与订阅套餐。",
   "officialUrl": "https://wibaily.com/ko/home",
   "status": "needs_check",

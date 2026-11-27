@@ -14,8 +14,49 @@
     "priceAmount": 65000,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3041319352",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店列出准确型号和购买选项，限韩国配送。"
+      },
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌商城目录，可按型号查看商品及下单提示。"
+      },
+      {
+        "title": "Auction 韩国渠道",
+        "url": "https://m.auction.co.kr/n/list?category=01921400&f=b%3A28479&s=7&t=p&v=g",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3041319352/still/600?ver=1753231051",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=3041319352",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "体积小且购置价格较低，内容更新需现场操作。",
-  "officialUrl": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+  "officialUrl": "https://item.gmarket.co.kr/Item?goodsCode=3041319352",
   "status": "on_sale",
   "statusEvidence": "韩国公开零售或品牌经营页面可找到购买入口。",
   "regions": [

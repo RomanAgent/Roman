@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_7.1_1x_2c3653b6-2df2-442f-b2dd-a5ef498f8ec0.png?v=1793946560>) · [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671>)。同型号商品页面中的产品图。
+
+- [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671>) · 日本 · 预售 / 接受延期订单。品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。
+
+- [SoftBank Selection 日本商品页](<https://shop.softbankselection.jp/item/0810224631238.html>) · 日本 · 预售 / 接受延期订单。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。
+
 ## 相框规格
 
 - 形态：电子纸相框

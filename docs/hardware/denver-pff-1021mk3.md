@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14492%2FPFF-1021WMK3+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734>)。Denver PFF-1021WMK3 的型号页面主图。
+
+- [Denver PFF-1021WMK3 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1021wmk3-white-id4734>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [MajorPlan 塞浦路斯 PFF-1021WMK3](<https://majorplan.com.cy/shop/?mp_cat=887>) · 塞浦路斯 · 在售。官网类目逐项列出 PFF-1021WMK3 白色、SKU 31278 与现货。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -14,6 +14,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "eco4life CPF2210 美国官方商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "eco4life 官方渠道",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/21.5_01.jpg?v=1739295449&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
+      "credit": "eco4life",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "大尺寸抗眩显示兼顾个人相册与挂墙艺术图像，固定电源更适合连续轮播。",
   "officialUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/21-5-wifi-frame-cpf2210",
   "status": "on_sale",

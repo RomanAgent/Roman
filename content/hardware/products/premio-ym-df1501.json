@@ -14,8 +14,42 @@
     "priceAmount": 199000,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Gmarket 韩国单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=4785198110",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "型号、售价和购买入口明确，按结算确认发货及库存。"
+      },
+      {
+        "title": "Coupang 韩国单品",
+        "url": "https://www.coupang.com/vp/products/8830359516?itemId=25729999439&vendorItemId=95612831802",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "Coupang 搜索卡列出商品号和型号；直达页访问受限，实时库存待核。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/4785198110/still/600?ver=1781852143",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4785198110",
+      "credit": "Gmarket 韩国商品页",
+      "note": "商品资料明确列出 YM-DF1501 型号和 15.6 英寸规格。"
+    }
+  },
   "tagline": "该品牌已知大尺寸型号更适合客厅大幅播放，比同品牌小款的空间要求更高。",
-  "officialUrl": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95",
+  "officialUrl": "https://item.gmarket.co.kr/Item?goodsCode=4785198110",
   "status": "needs_check",
   "statusEvidence": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
   "regions": [

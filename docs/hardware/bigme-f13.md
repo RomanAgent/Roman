@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://store.bigme.vip/cdn/shop/files/1_15f0b110-403c-4e03-a826-163ea47ccc04.jpg?v=1785239827>) · [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display>)。同型号商品页面中的产品图。
+
+- [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Bigme 官方商城单品链接](<https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display>) · 跨境官网 · 在售。品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。
+
 ## 相框规格
 
 - 形态：电子纸相框

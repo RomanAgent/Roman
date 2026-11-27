@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.xelectron.com/api/media/products/2026-09-01/4c9930ce-a154-4866-ae80-be054d2d86e6-8-inch-dpf-b-01-768x768.jpg>) · [XElectron](<https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden>)。从相应型号主图图库核对。
+
+- [XElectron 8″ IPS LED Digital Photo Frame](<https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [XElectron 官方商店](<https://www.xelectron.com/product/xelectron-8-inch-ips-led-digital-photo-frame-wooden>) · 印度 · 在售。印度官网目录显示价格且可购买。
+
 ## 相框规格
 
 - 形态：离线数码相框

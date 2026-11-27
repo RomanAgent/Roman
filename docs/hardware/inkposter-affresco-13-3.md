@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://inkposter.com/products/inkposter-affresco-13-3>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://inkposter.com/cdn/shop/files/icon-eye-2x.png?height=28&v=1770037324&width=28>) · [InkPoster](<https://inkposter.com/products/inkposter-affresco-13-3>)。从相应型号主图图库核对。
+
+- [InkPoster Affresco 13.3″ 官方商品页](<https://inkposter.com/products/inkposter-affresco-13-3>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [InkPoster 官方商店](<https://inkposter.com/products/inkposter-affresco-13-3>) · 美国 · 待复核。美国品牌官网列价，页面显示售罄，欧洲渠道库存待核。
+
 ## 相框规格
 
 - 形态：电子纸相框

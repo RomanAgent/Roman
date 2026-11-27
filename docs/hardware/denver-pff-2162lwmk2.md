@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-18247%2FDENVER+PFF-2162LWMK2+%281%29.png&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752>)。Denver PFF-2162LWMK2 的型号页面主图。
+
+- [Denver PFF-2162LWMK2 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/21-5/denver-pff-2162lwmk2-lightwood-id4752>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- 销售渠道待核查。
+
 ## 相框规格
 
 - 形态：联网相框

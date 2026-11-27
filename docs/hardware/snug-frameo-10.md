@@ -20,6 +20,24 @@
 
 - [产品资料 / 购买渠道](<https://www.takealot.com/snug-10-wifi-digital-photo-frame-with-frameo-16gb/PLID97217837>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.shopandship.co.za/cdn/shop/files/5_625x625.jpg?v=1740480085>) · [Shop and Ship](<https://www.shopandship.co.za/products/snug-10-wifi-digital-photo-frame-with-frameo>)。16GB Frameo 机型的实物包装图，正面展示相框。
+
+- 品牌官网待核查。
+
+- [Snug 10″ WiFi Digital Photo Frame（16 GB）](<https://www.takealot.com/snug-10-wifi-digital-photo-frame-with-frameo-16gb/PLID97217837>) · 南非 · 在售。南非 Takealot 抓取显示零售价和销售挂牌。
+
+- [Shop and Ship 南非 Snug 10.1 Frameo](<https://www.shopandship.co.za/products/snug-10-wifi-digital-photo-frame-with-frameo>) · 南非 · 待复核。同款 16GB Frameo 相框的零售页及图片，库存按渠道刷新。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴 10.1 英寸 Frameo 定制相框](<https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html>)。供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。
+
 ## 相框规格
 
 - 形态：联网相框

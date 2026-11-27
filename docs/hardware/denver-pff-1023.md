@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740>)
+- [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14504%2FPFF-1023BU-30+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743>)。Denver PFF-1023BU 的型号页面主图。
+
+- [Denver PFF-1023BU 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [MediaMarkt 奥地利 PFF-1023BU](<https://www.mediamarkt.at/de/product/_denver-pff-1023bu-digitaler-fotorahmen-101-zoll-16-gb-wi-fi-blau-2075010.html>) · 奥地利 · 在售。零售页列出完整型号及在售入口，具体配送按收件地址核对。
 
 ## 相框规格
 
@@ -88,6 +98,6 @@
 
 ## 来源
 
-1. [Denver PFF-1023BU 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740>) — 核对产品型号、显示、外观及 Frameo 分享规格。
+1. [Denver PFF-1023BU 官方型号页](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743>) — 官方型号资料，可核对照片或技术规格。
 
 [返回目录](../smart-frames.md) · [网页分析](https://romanagent.github.io/Roman/#hardware/product/denver-pff-1023)

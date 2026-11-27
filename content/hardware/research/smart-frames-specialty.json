@@ -312,14 +312,19 @@
       "美国"
     ],
     "kind": "offline",
-    "status": "needs_check",
-    "statusNote": "Walmart 美国目录可检索并显示价格，当前交付库存待确认。",
+    "status": "on_sale",
+    "statusNote": "Aluratek 美国官方型号页面显示现货与加购，交付以结算为准。",
     "screen": "8 英寸彩色 LCD。",
     "design": "做旧木纹外框，背面有控制按键及支架。",
     "sharing": "用 USB 或 SD 卡启动照片轮播。",
     "subscription": "本地媒体播放可直接使用。",
     "insight": "家具风格是差异点，若用于家庭持续更新，仍要约定由谁换卡和维护照片。",
     "sources": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/distressed-wood-digital-photo-frame-with-automatic-slideshow-8-inch",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
       {
         "title": "Walmart Aluratek 目录",
         "url": "https://www.walmart.com/browse/services/digital-photo-frames/aluratek/digital-frames/6163033_5426_164092/YnJhbmQ6QWx1cmF0ZWt8fGNhdGVnb3J5OkRpZ2l0YWwgRnJhbWVz",
@@ -332,9 +337,9 @@
       }
     ],
     "price": {
-      "amount": 44.99,
+      "amount": 49.99,
       "currency": "USD",
-      "note": "Walmart 美国列表价格。"
+      "note": "美国品牌型号页定价，促销与配送以结算为准。"
     }
   },
   {
@@ -596,14 +601,19 @@
       "跨境直邮"
     ],
     "kind": "art-display",
-    "status": "on_sale",
-    "statusNote": "品牌官网同一产品页列出该尺寸的购买选项与结算折扣，具体目的地以结算为准。",
+    "status": "needs_check",
+    "statusNote": "Muse Frame 官网 10 英寸黑木和白木变体均显示不可购，补货时间待确认。",
     "screen": "10 英寸，品牌尺寸表列 FHD。",
     "design": "小型框体，USB 供电。",
     "sharing": "手机应用发送个人照片与视频，画作服务及接口依型号。",
     "subscription": "个人内容可用免费应用。不同尺寸支持的作品串流及内容权益见官方规格。",
     "insight": "桌面使用适合近距离轮播，可以重点比较与普通照片框的像素和操作。",
     "sources": [
+      {
+        "title": "Muse Frame 官方商城",
+        "url": "https://www.museframe.io/products/muse-frame?variant=50754316370084",
+        "note": "官网两种饰面都标为不可购，补货时间待确认。"
+      },
       {
         "title": "Muse Frame 2 官方购买页",
         "url": "https://www.museframe.io/products/muse-frame",

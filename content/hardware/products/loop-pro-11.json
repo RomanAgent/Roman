@@ -13,6 +13,33 @@
     "priceAmount": 199.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Loop Loop Pro 11″ 美国官方商品页",
+        "url": "https://www.loopfamily.com/products/loop-pro-11",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Loop 官方渠道",
+        "url": "https://www.loopfamily.com/products/loop-pro-11",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1460/8776/files/loop-11_landscape_tile_1600.jpg?v=1793730953",
+      "sourceUrl": "https://www.loopfamily.com/products/loop-pro-11",
+      "credit": "Loop",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "相比 10.1 英寸版提高分辨率，适合沙发边或桌面近距离翻看。",
   "officialUrl": "https://www.loopfamily.com/products/loop-pro-11",
   "status": "needs_check",

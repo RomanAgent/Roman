@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14509%2FPFF-1034+%281%29.jpg&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793>)。Denver PFF-1034 的型号页面主图。
+
+- [Denver PFF-1034 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Elkjøp 挪威 PFF-1034](<https://www.elkjop.no/product/sport-hobby-og-fritid/kamera-og-foto/digital-fotoramme/denver-frameo-101-sosial-fotoramme-pff-1034-wi-fi-sett-med-3/1078532>) · 挪威 · 在售。零售页列出完整型号及在售入口，具体配送按收件地址核对。
+
 ## 相框规格
 
 - 形态：联网相框

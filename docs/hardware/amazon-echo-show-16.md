@@ -42,7 +42,17 @@ Amazon Echo Show 16 官方外观、结构或使用参考 · 来源：[Amazon · 
 
 - 中国大陆：本轮核实所列海外官方渠道；中国大陆同型号现货、保修及服务可用性未确认。进口前需核对供电、网络、配件和地区条款。
 
-- [产品资料 / 购买渠道](<https://www.amazon.com/dp/B0G37245M5>)
+- [产品资料 / 购买渠道](<https://www.aboutamazon.com/news/devices/echo-show-16-smart-display>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://assets.aboutamazon.com/dims4/default/092f6c4/2147483647/strip/true/crop/1600x800+0+68/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F7f%2F79%2Ff56c293c42fe9d939af99112925a%2Fechoshow16-inline-amazonnews-ck101526.png>) · [Amazon](<https://www.aboutamazon.com/news/devices/echo-show-16-smart-display>)。官方场景图，所示为 2026 款 Echo Show 16。
+
+- [Amazon 型号发布资料](<https://www.aboutamazon.com/news/devices/echo-show-16-smart-display>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Amazon 美国商品页](<https://www.amazon.com/dp/B0G37245M5>) · 美国 · 预售 / 接受延期订单。美国官方商品页和发布说明提供预购，本次未见明确现货交付证据。
 
 ## 相框规格
 

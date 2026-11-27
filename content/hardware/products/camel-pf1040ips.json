@@ -14,8 +14,49 @@
     "priceAmount": 120630,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3042915220",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店列出准确型号和购买选项，限韩国配送。"
+      },
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌商城目录，可按型号查看商品及下单提示。"
+      },
+      {
+        "title": "11Street 韩国渠道",
+        "url": "https://search.11st.co.kr/MW/search?_=1767916800276&allFilterShowYN=Y&benefits=ACME_DEAL&rising=Y&scrollForce=Y&searchKeyword=%25EB%2594%2594%25EC%25A7%2580%25ED%2584%25B8%25EC%2595%25A1%25EC%259E%2590&tabId=AMAZON",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3042915220/still/600?ver=1788913876",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=3042915220",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "适合已经以存储卡管理图片的用户，同时提供相框屏之外的显示用途。",
-  "officialUrl": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+  "officialUrl": "https://item.gmarket.co.kr/Item?goodsCode=3042915220",
   "status": "on_sale",
   "statusEvidence": "韩国公开零售或品牌经营页面可找到购买入口。",
   "regions": [

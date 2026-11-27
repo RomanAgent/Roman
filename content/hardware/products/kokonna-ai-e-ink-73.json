@@ -13,6 +13,40 @@
     "priceAmount": 249,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/hprm/99876132c3435962fc3e.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-73-alu.webp?v=143817501445216752171785514181",
+      "sourceUrl": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+      "credit": "KoKonna 官方规格页",
+      "note": "品牌规格表的 7.3 英寸铝合金框产品图。"
+    }
+  },
   "tagline": "4 英寸与挂画之间的桌面尺寸，远程分享可把它作为礼品相框。",
   "officialUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
   "status": "on_sale",

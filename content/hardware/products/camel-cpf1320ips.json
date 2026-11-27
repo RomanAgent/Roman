@@ -14,8 +14,49 @@
     "priceAmount": 189050,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 13.2 英寸选项",
+        "url": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "品牌店商品选择列表明确列 CPF1320IPS，具体选项现货待核。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/vp/products/8225057929",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      },
+      {
+        "title": "Danawa 韩国渠道",
+        "url": "https://prod.danawa.com/info/?pcode=64298315",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3979168269/still/80?ver=1775462871",
+      "sourceUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "品牌店 CPF1320IPS 选项的缩略图。"
+    }
+  },
   "tagline": "更大幅面并支持多位家庭成员上传，适合跨代共同维护照片。",
-  "officialUrl": "https://www.coupang.com/vp/products/8225057929",
+  "officialUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
   "status": "needs_check",
   "statusEvidence": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
   "regions": [

@@ -12,6 +12,33 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "按 21A700 硬件识别。官方 E1s 页面也标同型号，选购时应确认销售名称与服务版本。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/70110116622.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/91aa6e25-6ebe-4f2c-9c27-cf589a49c5f5.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
   "tagline": "按 21A700 硬件识别。官方 E1s 页面也标同型号，选购时应确认销售名称与服务版本。",
   "officialUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
   "status": "needs_check",

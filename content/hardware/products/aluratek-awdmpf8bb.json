@@ -14,6 +14,33 @@
     "priceAmount": 44.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek AWDMPF8BB 美国官方商品页",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Aluratek 美国官方商品页标注现货并显示加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-8-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1751329420&width=2000",
+      "sourceUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "与 AWS08F 同为 16GB，但该款为 4:3 白框并支持电子邮件，适合手机竖照与浅色陈设。",
   "officialUrl": "https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-white-8-inch",
   "status": "on_sale",

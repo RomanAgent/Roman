@@ -13,6 +13,33 @@
     "priceAmount": 139,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Carver Mat 10″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/carver-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/carver-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/CARVER_MAT/product-image--1-6ca5558154e7621a97451bfab9ea1f8aff94acf32968ae55e8d1226e5f106733.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/carver-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "与 Carver 的屏幕和分享功能相同，纸纹内衬更接近冲印照片的装裱效果。",
   "officialUrl": "https://auraframes.com/digital-frames/color/carver-mat",
   "status": "on_sale",

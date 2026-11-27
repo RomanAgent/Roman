@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-13-inch-dual-band-3k-touchscreen-wifi-digital-photo-frame-light-sensor-32gb-main-min.jpg?v=1757976752&width=2000>) · [Aluratek](<https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch>)。对应商品页产品图。
+
+- [Aluratek AWS13F 美国官方商品页](<https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch>) · 美国 · 待复核。Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。
+
+- [Best Buy 美国 AWS13F 零售页](<https://www.bestbuy.com/product/aluratek-13-5-3k-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX9VX2/sku/11079005>) · 美国 · 待复核。美国零售商品页，实际履约和库存按收货地址。
+
 ## 相框规格
 
 - 形态：联网相框

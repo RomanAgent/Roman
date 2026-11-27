@@ -11,8 +11,35 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "尺寸和基础配置可作为中国大众云相框比较样本，边框主要影响布置风格。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "京东对应商品（10208283550133）",
+        "url": "https://item.jd.com/10208283550133.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/548518/27/11133/107633/6ae56585F67d22312/0083500500ff25b6.jpg",
+      "sourceUrl": "https://www.jd.com/brand/672843f1563506eefd5b.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
   "tagline": "尺寸和基础配置可作为中国大众云相框比较样本，边框主要影响布置风格。",
-  "officialUrl": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+  "officialUrl": "https://item.jd.com/10208283550133.html",
   "status": "needs_check",
   "statusEvidence": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
   "regions": [

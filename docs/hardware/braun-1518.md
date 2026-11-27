@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://braun-germany.de/3216-large_default/braun-digiframe-1518-wifi.jpg>) · [BRAUN Photo Technik](<https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html>)。从相应型号主图图库核对。
+
+- [BRAUN Photo Technik DigiFrame 1518 WiFi 官网](<https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [BRAUN Photo Technik 官方商店](<https://braun-germany.de/de/displaygroesse-7-bis-15/498-braun-digiframe-1518-wifi.html>) · 德国 · 在售。德国品牌官网商品页可售或可加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

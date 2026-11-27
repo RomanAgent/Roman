@@ -13,6 +13,33 @@
     "priceAmount": 215.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Cozyla Frame 17 美国官方商品页",
+        "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Cozyla 官方渠道",
+        "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.cozyla.com/cdn/shop/files/Cozyla_digital_picture_frame_43ac6dc2-fb9f-4ef9-96ba-71d8c4f03175.webp?v=1793583986&width=1720",
+      "sourceUrl": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+      "credit": "Cozyla",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "4:3 屏和长视频分享适合多人参与的家庭相簿，也适合从稍远位置观看。",
   "officialUrl": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
   "status": "on_sale",

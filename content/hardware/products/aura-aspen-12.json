@@ -13,6 +13,33 @@
     "priceAmount": 199,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aura Aspen 12″ 美国官方商品页",
+        "url": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aura 官方渠道",
+        "url": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌官网当前商品页显示购买入口，实际库存以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.pushd.com/assets/marketing/product/images/ASPEN_INK_MAT/product-image--1-70ca7fa431bf4c69d9ffa4d32d806de9cf22b44d2992d891a5185a87e4fdcc9c.jpg",
+      "sourceUrl": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
+      "credit": "Aura",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "1600 × 1200 和 4:3 组合适合以家庭手机照片为主、摆放空间有限的用户。",
   "officialUrl": "https://auraframes.com/digital-frames/color/aspen-ink-mat",
   "status": "on_sale",

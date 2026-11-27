@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://shop.pix-star.com/products/lux-15-wi-fi-cloud-digital-photo-frame>)
+- [产品资料 / 购买渠道](<https://shop.pix-star.com/collections/pix-star-products/products/lux-15-wi-fi-cloud-digital-photo-frame>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://api.pix-star.com/frontend/images/photo_cadre_lux15.webp>) · [Pix-Star](<https://api.pix-star.com/frames>)。对应型号的商品图库图片。
+
+- [Pix-Star LUX 15 英寸美国官方商城](<https://shop.pix-star.com/collections/pix-star-products/products/lux-15-wi-fi-cloud-digital-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Pix-Star 官方渠道](<https://shop.pix-star.com/collections/pix-star-products/products/lux-15-wi-fi-cloud-digital-photo-frame>) · 美国 · 预售 / 接受延期订单。美国官方商城开放预购，注明 2026 年 12 月中旬开始发货。
 
 ## 相框规格
 

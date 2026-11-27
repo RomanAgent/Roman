@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.picpak.tech/pages/picpak-e-ink-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.picpak.tech/cdn/shop/files/1_6c4203d3-2fb0-43fe-842f-7fc08a85dad6.jpg?v=1776929450>) · [PicPak 官方产品资料](<https://www.picpak.tech/pages/picpak-e-ink-photo-frame>)。同型号商品页面中的产品图。
+
+- [PicPak 官方产品资料](<https://www.picpak.tech/pages/picpak-e-ink-photo-frame>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Ideal Digital 香港](<https://idealdigitalhk.com/products/picpak-%E8%BF%B7%E4%BD%A0-e-ink-%E6%95%B8%E7%A2%BC%E7%9B%B8%E6%9E%B6-%E9%9B%BB%E5%AD%90%E7%9B%B8%E8%96%84-%E9%A6%99%E6%B8%AF%E8%A1%8C%E8%B2%A8>) · 中国香港 · 在售。香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。
+
+- [PicPak 官方产品资料](<https://www.picpak.tech/pages/picpak-e-ink-photo-frame>) · 跨境官网 · 待复核。品牌介绍页含店铺入口。
+
 ## 相框规格
 
 - 形态：电子纸相框

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.xelectron.com/api/media/products/2026-11-12/c63e9248-d2f8-4742-a8a4-9fd9fb3ff518-5147xtmgell._sl1254_.png>) · [XElectron](<https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>)。从相应型号主图图库核对。
+
+- [XElectron 15.6″ Large Digital Photo Frame](<https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [XElectron 官方商店](<https://www.xelectron.com/product/xelectron-156-inch-large-digital-photo-frame-easy-to-share-via-frameo-app>) · 印度 · 在售。印度官网显示可加购，并列本地配送安排。
+
 ## 相框规格
 
 - 形态：联网相框

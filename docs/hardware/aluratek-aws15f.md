@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-15-inch-ips-touchscreen-wifi-digital-photo-frame-16gb-main-min.jpg?v=1754520696&width=2000>) · [Aluratek](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch>)。对应商品页产品图。
+
+- [Aluratek AWS15F 美国官方商品页](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aluratek 官方渠道](<https://aluratek.com/products/wifi-digital-photo-frame-with-touchscreen-ips-lcd-display-and-16gb-built-in-memory-15-6-inch>) · 美国 · 待复核。Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。
+
+- [Best Buy 美国 AWS15F 零售页](<https://www.bestbuy.com/product/aluratek-15-6-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX954F>) · 美国 · 待复核。美国零售商品页，实际履约和库存按收货地址。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.harveynorman.com.au/fotostream-10-1-inch-rechargeable-digital-photo-frame.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- 型号对应图片待核查。
+
+- [FotoStream 澳大利亚官网](<https://fotostream.com.au/>) · 品牌主页。品牌官网，充电版由经销商提供具体销售页面。
+
+- [FotoStream 10.1″ Rechargeable Digital Photo Frame](<https://www.harveynorman.com.au/fotostream-10-1-inch-rechargeable-digital-photo-frame.html>) · 澳大利亚 · 在售。澳洲 Harvey Norman 商品页可加购。
+
 ## 相框规格
 
 - 形态：联网相框

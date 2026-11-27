@@ -13,6 +13,39 @@
     "priceAmount": 169.9,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Familink 欧洲官方商城",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      },
+      {
+        "title": "Familink 品牌官网",
+        "url": "https://www.familink.io/en/pricing/",
+        "scope": "brand",
+        "note": "品牌销售范围和服务资费。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Familink 官方渠道",
+        "url": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+        "market": "欧洲",
+        "status": "needs_check",
+        "note": "欧洲官网销售渠道页与商城下拉中仍列 7 英寸，但当前英语定价页只公布 10 英寸，新机现货待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://shop.familinkframe.com/wp-content/uploads/2017/05/Presentation-du-cadre-photo-Familink.png",
+      "sourceUrl": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
+      "credit": "Familink",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "更接近 4 × 6 英寸冲印照片大小，适合床头近看；购买前应先确认新机库存。",
   "officialUrl": "https://shop.familinkframe.com/en/produit/familink-2022-4g-photo-frame/",
   "status": "needs_check",

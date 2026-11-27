@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "标准 VESA 尺寸有利于更换壁挂件，需同时核对墙面插座位置。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1543LW 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1543lw-light-wood-id4698",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Proshop 丹麦 PFF-1543LW",
+        "url": "https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-1543LW-Light-Wood/3278524",
+        "market": "丹麦",
+        "status": "on_sale",
+        "note": "丹麦零售页面标注现货，具体库存和配送以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14525%2FDENVER+PFF-1543LW+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1543lw-light-wood-id4698",
+      "credit": "Denver",
+      "note": "Denver PFF-1543LW 的型号页面主图。"
+    }
+  },
   "tagline": "标准 VESA 尺寸有利于更换壁挂件，需同时核对墙面插座位置。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1543lw-light-wood-id4698",
   "status": "needs_check",

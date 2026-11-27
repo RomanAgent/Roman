@@ -12,6 +12,25 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "较低的外置存储上限对长视频较敏感，主要适合显示照片。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1519 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1519-id5133",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-25816%2FPFF-1519+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1519-id5133",
+      "credit": "Denver",
+      "note": "Denver PFF-1519 的型号页面主图。"
+    }
+  },
   "tagline": "较低的外置存储上限对长视频较敏感，主要适合显示照片。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1519-id5133",
   "status": "needs_check",

@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 109 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-109-30524",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-109-30524",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30524_Smart_Frame_WiFi_109_Acrylic_01_Kalender-Ansicht.png?v=1776412095&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-109-30524",
+      "credit": "Rollei",
+      "note": "Rollei 109 的型号页面主图。"
+    }
+  },
   "tagline": "透明亚克力适合现代桌面，和主流木纹、塑料形态形成直观对照。",
   "officialUrl": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-109-30524",
   "status": "on_sale",

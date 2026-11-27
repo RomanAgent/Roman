@@ -12,6 +12,33 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "视频通话使接收者能从照片轮播切换为实时交流；实体存储依然可独立使用。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek 官方 AFT11F 产品介绍",
+        "url": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "B&H 美国 AFT11F 商品页",
+        "url": "https://www.bhphotovideo.com/c/product/1750149-REG/aluratek_aft11f_11_6_wifi_digital_photo.html",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "现有美国零售产品页面及品牌支持，当前新机库存或成交价待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0721/5395/6674/files/AFT11F_Environment2.jpg?v=1724437486",
+      "sourceUrl": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
+      "credit": "Aluratek",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "视频通话使接收者能从照片轮播切换为实时交流；实体存储依然可独立使用。",
   "officialUrl": "https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame",
   "status": "needs_check",

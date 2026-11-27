@@ -14,6 +14,40 @@
     "priceAmount": 199.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek AWS13F 美国官方商品页",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 官方渠道",
+        "url": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "Aluratek 美国官方商品页标注缺货，报价仍展示；其他渠道现货未核验。"
+      },
+      {
+        "title": "Best Buy 美国 AWS13F 零售页",
+        "url": "https://www.bestbuy.com/product/aluratek-13-5-3k-touchscreen-lcd-wi-fi-digital-photo-frame-black/J3L2HX9VX2/sku/11079005",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "美国零售商品页，实际履约和库存按收货地址。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-13-inch-dual-band-3k-touchscreen-wifi-digital-photo-frame-light-sensor-32gb-main-min.jpg?v=1757976752&width=2000",
+      "sourceUrl": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
+      "credit": "Aluratek",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "适合近距离看高分辨率相机照片，3:2 比例减少部分原片裁切。",
   "officialUrl": "https://aluratek.com/products/dual-band-2-4ghz-5ghz-wifi-touchscreen-digital-photo-frame-with-3k-resolution-light-sensor-and-32gb-built-in-memory-13-5-inch",
   "status": "needs_check",

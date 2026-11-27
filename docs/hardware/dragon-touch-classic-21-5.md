@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://dragontouch.com/cdn/shop/files/01_08c32924-5801-48f1-affa-a9e4f9f308b9.jpg?v=1725519851&width=1200>) · [Dragon Touch](<https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram>)。对应型号的商品图库图片。
+
+- [Dragon Touch Classic 21 21.5″ 美国官方商品页](<https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Dragon Touch 官方渠道](<https://dragontouch.com/products/21-5-inch-screen-wifi-large-digital-photo-fram>) · 美国 · 待复核。Dragon Touch 美国官网标记 Sold out，尚未验证其他销售方现货。
+
 ## 相框规格
 
 - 形态：联网相框

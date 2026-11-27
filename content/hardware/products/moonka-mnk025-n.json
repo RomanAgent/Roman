@@ -14,6 +14,33 @@
     "priceAmount": 9990,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009585708/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/585/708/100000001009585708_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009585708/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
   "tagline": "在约一万日元价位提供触屏与 32 GB，可与同尺寸 Frameo 型号比较 App。",
   "officialUrl": "https://www.yodobashi.com/product/100000001009585708/",
   "status": "on_sale",

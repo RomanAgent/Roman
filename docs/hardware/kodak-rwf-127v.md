@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames>)
+- [产品资料 / 购买渠道](<https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://elechid.com/cdn/shop/files/714FWZxig2L._AC_SL1500_-1.jpg?v=1789568035>) · [Elechid 香港行货单品](<https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black>)。同型号商品页面中的产品图。
+
+- [Kodak 台湾地区官网](<https://www.kodak.tw/>) · 品牌主页。品牌台湾地区官网。香港行货型号以当地渠道为准。
+
+- [Elechid 香港行货](<https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black>) · 中国香港 · 在售。香港行货零售商列标价和购买入口，实际交付按地区与库存。
 
 ## 相框规格
 

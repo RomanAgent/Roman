@@ -14,6 +14,33 @@
     "priceAmount": 24800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本品牌站单台规格显示可购买。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_7.3in_1.5x_1.webp?v=1772005558",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "小幅彩墨面板使实体画框设计更适于近距离看。",
   "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
   "status": "on_sale",

@@ -14,8 +14,42 @@
     "priceAmount": 118.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Aluratek ADMPF315F 型号页",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+        "scope": "model",
+        "note": "美国厂商商城中的对应型号。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Aluratek 美国官方店",
+        "url": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "品牌站列出商品与购买入口，配送和库存以结算为准。"
+      },
+      {
+        "title": "B&H 美国商品页",
+        "url": "https://www.bhphotovideo.com/c/product/521912-REG/Aluratek_ADMPF315F_15_Hi_Res_Digital_Picture.html/overview",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "零售页明确列出该制造商型号。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://aluratek.com/cdn/shop/files/aluratek-15-digital-photo-frame-4gb-main-min.jpg?v=1756403007&width=720",
+      "sourceUrl": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
+      "credit": "Aluratek",
+      "note": "此图来自带有对应型号代码的品牌商品页。"
+    }
+  },
   "tagline": "大屏的观看距离更灵活，1024 × 768 更适合展示经过挑选、细节需求适中的照片。",
-  "officialUrl": "https://www.bhphotovideo.com/c/buy/Shop-by-Brand-Aluratek/ci/4/phd/4291618463/N/4294255798",
+  "officialUrl": "https://aluratek.com/products/digital-photo-frame-with-4-gb-built-in-memory-15-inch",
   "status": "on_sale",
   "statusEvidence": "B&H 美国清单标有 In Stock 和加购。",
   "regions": [

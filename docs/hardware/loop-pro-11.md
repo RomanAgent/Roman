@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.loopfamily.com/products/loop-pro-11>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/1460/8776/files/loop-11_landscape_tile_1600.jpg?v=1793730953>) · [Loop](<https://www.loopfamily.com/products/loop-pro-11>)。对应商品页产品图。
+
+- [Loop Loop Pro 11″ 美国官方商品页](<https://www.loopfamily.com/products/loop-pro-11>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Loop 官方渠道](<https://www.loopfamily.com/products/loop-pro-11>) · 美国 · 待复核。官方系列页列价和购物车入口，但商品模板文本同时列出缺货状态，实时可售库存待核验。
+
 ## 相框规格
 
 - 形态：联网相框

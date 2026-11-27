@@ -14,6 +14,33 @@
     "priceAmount": 199.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Divoom Times Frame 品牌直销",
+        "url": "https://divoom.com/products/times-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Divoom Times Frame 品牌直销",
+        "url": "https://divoom.com/products/times-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。跨境官网显示独立产品可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://divoom.com/cdn/shop/files/time_frame-1.jpg?v=1779953481",
+      "sourceUrl": "https://divoom.com/products/times-frame",
+      "credit": "Divoom Times Frame 品牌直销",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "透明屏将相片叠在桌搭背景之上，效果更依赖环境光和背景，适合桌面而非传统装裱。",
   "officialUrl": "https://divoom.com/products/times-frame",
   "status": "on_sale",

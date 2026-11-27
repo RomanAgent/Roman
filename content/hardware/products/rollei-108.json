@@ -14,6 +14,33 @@
     "priceAmount": 177,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 108 官网",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522",
+        "market": "德国",
+        "status": "needs_check",
+        "note": "德国官网集合页标为售罄，单品页抓取结果曾显示仅剩一件，实时库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30522_Smart_Frame_WiFi_108_Wooden_White_01_Kalenderansicht.png?v=1776422234&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522",
+      "credit": "Rollei",
+      "note": "Rollei 108 的型号页面主图。"
+    }
+  },
   "tagline": "同平台机型里用木边框提高装饰属性，德国官网不同页面库存标记有差异。",
   "officialUrl": "https://www.rollei.de/products/smarter-bilderrahmen-smart-frame-wifi-108-30522",
   "status": "needs_check",

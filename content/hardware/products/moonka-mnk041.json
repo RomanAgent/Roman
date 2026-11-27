@@ -14,10 +14,37 @@
     "priceAmount": 36800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本单品",
+        "url": "https://www.yodobashi.com/product/100000001009740939/",
+        "market": "日本",
+        "status": "preorder",
+        "note": "商品页可加购，标为订货，实际到货日期由渠道确认。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/740/939/100000001009740939_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009740939/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
   "tagline": "比常规 10 英寸框更适合远看，购买前按安装位置量尺寸。",
   "officialUrl": "https://www.yodobashi.com/product/100000001009740939/",
-  "status": "on_sale",
-  "statusEvidence": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。",
+  "status": "preorder",
+  "statusEvidence": "对应日本商品页接受加购并标为订货，实际到货日期由销售渠道确认。",
   "regions": [
     "日本"
   ],
@@ -47,7 +74,7 @@
     "supplyChain": "按功能推断涉及显示模组、主板、无线模组、电源与边框，加上应用维护和网络服务。 本型号实际供应商及 BOM 成本未披露。",
     "technology": "显示规格为21.5 英寸显示屏 内容路径为经 Wi-Fi 用 Frameo 发送。",
     "aesthetics": "外观与摆放。白色木制框，大尺寸摆画造型。 展示效果可沿所列屏幕规格对照实际观看位置。",
-    "risks": "本型号销售证据显示，日本品牌商城或零售目录有购买渠道。库存依地区及颜色。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
+    "risks": "本型号销售证据显示，对应日本商品页接受加购并标为订货，实际到货日期由销售渠道确认。 使用上可优先核验以下事项。核对首次配网、邀请撤销、误传删除和断网后已缓存照片能否播放。",
     "opportunity": "差异化判断。比常规 10 英寸框更适合远看，购买前按安装位置量尺寸。 可用以下方式验证。比较收件人首次开机时长、第二位家人加入的成功率和 30 天持续上传率。"
   },
   "niche": {
@@ -85,7 +112,7 @@
   ],
   "checkedAt": "2026-11-27",
   "audience": "consumer",
-  "saleMode": "retail",
+  "saleMode": "preorder",
   "images": [],
   "mediaNotes": []
 }

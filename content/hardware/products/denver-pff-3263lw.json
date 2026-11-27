@@ -14,8 +14,41 @@
     "priceAmount": 448.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-3263LW 官方型号页",
+        "url": "https://denver.eu/frameo/32/denver-pff-3263lw-light-wood-119101080030",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      },
+      {
+        "title": "Denver PFF-3263LW 官方用户手册",
+        "url": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Verkkokauppa.com 芬兰 PFF-3263LW",
+        "url": "https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood",
+        "market": "芬兰",
+        "status": "on_sale",
+        "note": "欧洲品牌资料可核实，所列零售商显示可下单。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://static.verkcdn.com/images/26/2_1040929-545x338.jpg",
+      "sourceUrl": "https://www.verkkokauppa.com/en/product/1040929/Denver-Frameo-PFF-3263LW-32-digital-photo-frame-light-wood",
+      "credit": "Denver",
+      "note": "Denver PFF-3263LW 的型号页面主图。"
+    }
+  },
   "tagline": "同尺寸面板上的浅木外框使它更像室内装饰，比较 3260 时以外观和安装为主。",
-  "officialUrl": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-3263LW%40ENG.pdf",
+  "officialUrl": "https://denver.eu/frameo/32/denver-pff-3263lw-light-wood-119101080030",
   "status": "on_sale",
   "statusEvidence": "欧洲品牌资料可核实，所列零售商显示可下单。",
   "regions": [

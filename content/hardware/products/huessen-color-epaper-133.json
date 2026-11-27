@@ -13,6 +13,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Huessen 13.3 英寸电子纸美国商品页",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Huessen 官方渠道",
+        "url": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://mall.eco4lifehome.com/cdn/shop/files/8caae086-4edb-4435-aa94-6c661d6a83e7.png?v=1790729172&width=1000",
+      "sourceUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
+      "credit": "Huessen",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "价位接近高端 LCD 相框，电子纸更适合希望长期呈现一张照片或艺术图像的墙面。",
   "officialUrl": "https://mall.eco4lifehome.com/collections/smart-photo-frame/products/huessen-13-3-color-e-ink-wifi-digital-photo-frame-1600-1200-canvas-display-paper-like-art-frame-app-control",
   "status": "on_sale",

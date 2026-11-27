@@ -11,8 +11,35 @@
     "subscription": "Frameo 基础免费，可选 Plus。",
     "insight": "黑色壁挂大屏与人体活动感应适合公共区域使用。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Canupdog 品牌官网",
+        "url": "https://www.canupdog.org/",
+        "scope": "brand",
+        "note": "品牌网站描述 16 英寸、大尺寸 32GB 相框；需按各渠道确认应用版本。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart 美国 · Canupdog 16 英寸 Frameo",
+        "url": "https://www.walmart.com/ip/2875928392",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "商品页核对 16 英寸黑框、32GB 和 Frameo，库存按收货地。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.canupdog.org/wp-content/uploads/Canupdog-16-Inch-Large-Digital-Picture-Frame.webp",
+      "sourceUrl": "https://www.canupdog.org/",
+      "credit": "Canupdog",
+      "note": "品牌站展示该系列 16 英寸机身，具体应用版本看零售渠道。"
+    }
+  },
   "tagline": "黑色壁挂大屏与人体活动感应适合公共区域使用。",
-  "officialUrl": "https://business.walmart.com/ip/2875928392",
+  "officialUrl": "https://www.walmart.com/ip/2875928392",
   "status": "needs_check",
   "statusEvidence": "Walmart 美国可核对零售产品规格，该商品报价及实时库存待核验。",
   "regions": [

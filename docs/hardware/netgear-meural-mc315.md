@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://assets.netgear.com/transform/5aa8f4cd-8833-4315-9d34-3df1ca42e9dd/photoframe-hero-image>) · [NETGEAR](<https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/>)。NETGEAR Meural WiFi Photo Frame MC315GDW 的型号页面主图。
+
+- [NETGEAR Meural WiFi Photo Frame MC315GDW 官方商品页](<https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [NETGEAR 官方商店](<https://www.netgear.com/uk/home/digital-art-canvas/mc315gdw/>) · 英国 · 待复核。NETGEAR 英国官网保留型号和规格，当前购买渠道需核实。
+
 ## 相框规格
 
 - 形态：联网相框

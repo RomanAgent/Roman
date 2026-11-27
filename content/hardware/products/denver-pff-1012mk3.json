@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "多种本地接口适合整批旧照片导入，也可以分给亲友远程更新。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1012BMK3 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "iBOOD 荷兰 PFF-1012BMK3",
+        "url": "https://www.ibood.com/nl/s-de/o/denver-digitale-fotolijst-wifi-10-1/2674066",
+        "market": "荷兰",
+        "status": "needs_check",
+        "note": "对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14493%2FPFF-1012BMK3+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735",
+      "credit": "Denver",
+      "note": "Denver PFF-1012BMK3 的型号页面主图。"
+    }
+  },
   "tagline": "多种本地接口适合整批旧照片导入，也可以分给亲友远程更新。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1012bmk3-black-id4735",
   "status": "needs_check",

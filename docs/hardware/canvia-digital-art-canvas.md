@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://canvia.art/pages/digital-art-canvas>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://canvia.art/cdn/shop/products/Canvia_s-Amazon-1_600x.jpg?v=1608587846&width=720>) · [Canvia](<https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734>)。对应型号的产品图。
+
+- [Canvia 官方系列与外观选项](<https://canvia.art/pages/digital-art-canvas>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Canvia 美国型号商品页](<https://canvia.art/collections/frontpage/products/smart-art-digital-frame?variant=35236879597734>) · 美国 · 待复核。官方系列页各外框显示 Sold out，变体页同时展示到货通知和加购组件。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

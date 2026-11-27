@@ -11,8 +11,35 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "适合需要移动摆设的空间，续航是区别基础款的关键信息。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "霓时 NexFoto 品牌官网",
+        "url": "https://nexfoto.com/zh",
+        "scope": "brand",
+        "note": "霓时 NexFoto 品牌海外官网。中国大陆型号的销售与配色以京东单品为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100274649917）",
+        "url": "https://item.jd.com/100274649917.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/592566/23/2468/293623/6b07a1dcFf2f6ea69/00835dc5dce2c66b.jpg",
+      "sourceUrl": "https://www.jd.com/jiage/6527884617179a1d556.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
   "tagline": "适合需要移动摆设的空间，续航是区别基础款的关键信息。",
-  "officialUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+  "officialUrl": "https://item.jd.com/100274649917.html",
   "status": "needs_check",
   "statusEvidence": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
   "regions": [

@@ -18,7 +18,21 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://item.gmarket.co.kr/Item?goodsCode=3043625248>)
+- [产品资料 / 购买渠道](<https://www.camelvip.co.kr/?GS=16&act=shop.goods_view>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.camelvip.co.kr/data/file/202012/7b255e1956af55051bb772b048699a20_1608023594_3522.png>) · [Camel VIP 官方型号页](<https://www.camelvip.co.kr/?GS=16&act=shop.goods_view>)。品牌商城 PF1530IPS 展示图。
+
+- [Camel 韩国官方型号页](<https://www.camelvip.co.kr/?GS=16&act=shop.goods_view>) · 厂商型号资料。品牌 VIP 商城 PF1530IPS 单品资料，装箱按五件。
+
+- [Camel 韩国品牌商城](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 品牌主页。韩国品牌商城。具体型号见商品页。
+
+- [Gmarket 韩国商品页](<https://item.gmarket.co.kr/Item?goodsCode=3043625248>) · 韩国 · 在售。韩国公开零售或品牌经营页面可找到购买入口。
+
+- [Eland 韩国零售档案](<https://www.elandmall.co.kr/i/item?itemNo=1910760479>) · 韩国 · 停售。该零售商单品页显示本渠道销售结束。
 
 ## 相框规格
 

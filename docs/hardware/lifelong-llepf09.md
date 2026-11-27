@@ -20,6 +20,22 @@
 
 - [产品资料 / 购买渠道](<https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.lifelongindiaonline.com/cdn/shop/files/1_a8cc9dcc-5231-43fe-91dd-1f0c929680e9.jpg?v=1758539429&width=940>) · [Lifelong](<https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app>)。从相应型号主图图库核对。
+
+- [Lifelong 10.1″ Wi-Fi Digital Photo Frame](<https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Lifelong 官方商店](<https://www.lifelongindiaonline.com/products/lifelong-electronics-10-1-inch-25-65-cm-digital-photo-frame-with-slideshow-video-sound-ips-hd-auto-rotate-touch-screen-wi-fi-32gb-memory-desktop-wall-mounted-share-files-with-frameo-app>) · 印度 · 待复核。印度官网显示售罄，仍列出促销标价和完整型号。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴 10.1 英寸 Frameo 定制相框](<https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html>)。供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。
+
 ## 相框规格
 
 - 形态：联网相框

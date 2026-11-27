@@ -13,6 +13,33 @@
     "priceAmount": 299.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Reflection Frame Skipper 13.3″ 官方商品页",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Reflection Frame 官方商店",
+        "url": "https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国官网黑色改版商品显示有货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://tchgdns.de/wp-content/uploads/reflection-frame-digitaler-bilderrahmen-e-paper-e-ink-testbericht_ptgbqa8ki3.jpg",
+      "sourceUrl": "https://tchgdns.de/reflection-frame-digitaler-bilderrahmen-e-paper-e-ink-testbericht/",
+      "credit": "Techgedöns / Marcel",
+      "note": "评测作者实拍 Skipper 13.3 英寸固装卡纸款，图为同型号实木橡木饰面。"
+    }
+  },
   "tagline": "比 Ringlet 提供更大版面，仍以一张静态照片的纸感展示为主。",
   "officialUrl": "https://www.reflectionframe.com/products/reflection-frame-classic-black-2nd-revision",
   "status": "on_sale",

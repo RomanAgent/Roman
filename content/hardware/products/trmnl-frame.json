@@ -13,6 +13,33 @@
     "priceAmount": 1299,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "TRMNL Frame 官方商品页",
+        "url": "https://shop.trmnl.com/products/frame",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "TRMNL 官方商店",
+        "url": "https://shop.trmnl.com/products/frame",
+        "market": "美国",
+        "status": "preorder",
+        "note": "厂商商城接受预订，预计 2027 年初发货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://shop.trmnl.com/cdn/shop/files/White_Oak_-_Art_Calendar.jpg?v=1794819856&width=2560",
+      "sourceUrl": "https://shop.trmnl.com/products/frame",
+      "credit": "TRMNL",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "兼顾照片与慢更新数据，厂商标注全刷约 13–23 秒，适合低频变化内容。",
   "officialUrl": "https://shop.trmnl.com/products/frame",
   "status": "preorder",

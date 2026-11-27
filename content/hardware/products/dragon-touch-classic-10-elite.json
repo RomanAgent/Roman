@@ -14,6 +14,33 @@
     "priceAmount": 99.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Dragon Touch Classic 10 Elite 10″ 美国官方商品页",
+        "url": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Dragon Touch 官方渠道",
+        "url": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Dragon Touch 美国官网该商品页可加入购物车，列有发货时效。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://dragontouch.com/cdn/shop/files/1_aedb73c1-50c5-4d02-96f9-a954bd39584f.png?v=1777519434&width=1785",
+      "sourceUrl": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
+      "credit": "Dragon Touch",
+      "note": "对应商品页产品图。"
+    }
+  },
   "tagline": "提供 FTP 作为电脑导入路径。由于官网分辨率有冲突，下单前宜核验批次规格。",
   "officialUrl": "https://dragontouch.com/products/classic-10-elite-digital-photo-frame",
   "status": "on_sale",

@@ -14,8 +14,48 @@
     "priceAmount": 62990,
     "currency": "CLP"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Gerona Brands 智利品牌产品资料",
+        "url": "https://gerona.cl/product/marco-digital-10-1-pulgadas-zn-dp1002/",
+        "scope": "model",
+        "note": "LOVE SMART ZN-DP1002，型号和发行方产品型号页可核。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Casa Royal 智利 ZN-DP1002",
+        "url": "https://www.casaroyal.cl/-love-smart-marco-digital-10-1--pulgadas-zn-dp1002-/p",
+        "market": "智利",
+        "status": "on_sale",
+        "note": "型号和零售报价可核，具体库存由购买流程显示。"
+      },
+      {
+        "title": "Love Smart Marco Digital 10.1″",
+        "url": "https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149",
+        "market": "智利",
+        "status": "on_sale",
+        "note": "智利 Lider 页面列当前智利比索价格及商品。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴 10.1 英寸 Frameo 定制相框",
+        "url": "https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html",
+        "note": "供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。"
+      }
+    ],
+    "image": {
+      "url": "https://i5.walmartimages.cl/asr/55d0fb49-4d3a-4c2e-9a92-ed24a0d28f46.1455b8e84b663ad89838a750326ae4b1.jpeg",
+      "sourceUrl": "https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149",
+      "credit": "Love Smart",
+      "note": "Love Smart ZN-DP1002 的型号页面主图。"
+    }
+  },
   "tagline": "型号能在智利零售渠道追溯，适合作为本地品牌的主流档样本。",
-  "officialUrl": "https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149",
+  "officialUrl": "https://gerona.cl/product/marco-digital-10-1-pulgadas-zn-dp1002/",
   "status": "on_sale",
   "statusEvidence": "智利 Lider 页面列当前智利比索价格及商品。",
   "regions": [

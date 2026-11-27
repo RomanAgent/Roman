@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://pexar.com/products/pexar-vivkeep-pro-12-5>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/0892/0845/5484/files/Pexar_Vivkeep_12.5_4x_dbdab607-9ecc-40a8-9363-e28798082f2d.webp?v=1787635519>) · [Pexar](<https://pexar.com/products/pexar-vivkeep-pro-12-5>)。对应商品页产品图。
+
+- [Pexar VivKeep Pro 12.5″ 官方商品页](<https://pexar.com/products/pexar-vivkeep-pro-12-5>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Pexar 官方渠道](<https://pexar.com/products/pexar-vivkeep-pro-12-5>) · 美国 · 在售。Pexar 美国官方商品目录列价及购买入口。
+
 ## 相框规格
 
 - 形态：联网相框

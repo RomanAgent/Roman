@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.kogan.com/au/buy/kogan-101-touch-screen-digital-photo-frame-with-frameo-app-including-3-frames-kogan/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://assets.kogan.com/files/product/2026/KADPFR103FA/KADPFR103FA_Hero.jpg?auto=webp&bg-color=fff&canvas=1200%2C800&dpr=1&enable=upscale&fit=bounds&height=800&quality=90&width=1200>) · [Kogan](<https://www.kogan.com/au/buy/kogan-101-touch-screen-digital-photo-frame-with-frameo-app-including-3-frames-kogan/>)。从相应型号主图图库核对。
+
+- [Kogan 澳洲 10.1 英寸三边框款（16 GB）](<https://www.kogan.com/au/buy/kogan-101-touch-screen-digital-photo-frame-with-frameo-app-including-3-frames-kogan/>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Kogan 官方商店](<https://www.kogan.com/au/buy/kogan-101-touch-screen-digital-photo-frame-with-frameo-app-including-3-frames-kogan/>) · 澳大利亚 · 在售。Kogan 澳洲自营页面显示可加入购物车。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -13,6 +13,39 @@
     "priceAmount": 189.9,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Familink 美国官方 4G 相框商城",
+        "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      },
+      {
+        "title": "Familink 品牌官网",
+        "url": "https://www.familink.io/en/pricing/",
+        "scope": "brand",
+        "note": "品牌销售范围和服务资费。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Familink 官方渠道",
+        "url": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://shop.familink.io/wp-content/uploads/2017/05/USA_F10_produit-1.jpg",
+      "sourceUrl": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
+      "credit": "Familink",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "内置 SIM 让无家庭宽带的地点也能收照片，应核对所在地蜂窝覆盖和后续费用。",
   "officialUrl": "https://shop.familink.io/produit/familink-2023-4g-photo-frame/",
   "status": "on_sale",

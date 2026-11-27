@@ -14,8 +14,35 @@
     "priceAmount": 114400,
     "currency": "KRW"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [],
+    "channels": [
+      {
+        "title": "Danawa 韩国比价渠道",
+        "url": "https://prod.danawa.com/info/?pcode=64375721",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "对应型号比价页面，具体商家和库存以结账为准。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://photo3.enuri.info/data/images/service/dnw/master/127911000/127911963.jpg",
+      "sourceUrl": "https://www.enuri.com/detail.jsp?modelno=127911963",
+      "credit": "Enuri 韩国商品索引",
+      "note": "Enuri 商品索引明确标注 Premio YM-DF1003。"
+    }
+  },
   "tagline": "较常见的韩国本地送礼价位，其他 Premio 10 英寸 Frameo SKU 需按型号区别。",
-  "officialUrl": "https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297",
+  "officialUrl": "https://prod.danawa.com/info/?pcode=64375721",
   "status": "needs_check",
   "statusEvidence": "韩国公开零售或品牌页面列该产品，当前库存未核实。",
   "regions": [

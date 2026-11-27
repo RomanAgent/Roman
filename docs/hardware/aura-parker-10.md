@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/parker-reeded-slate>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/PARKER_REEDED_SLATE/product-image--1-8afdcc3db6595f4292c0d5461caddb7085a6b23dc12da4ad39a8934ba4e29371.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/parker-reeded-slate>)。对应商品页产品图。
+
+- [Aura Parker 10″ 美国官方商品页](<https://auraframes.com/digital-frames/color/parker-reeded-slate>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/parker-reeded-slate>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

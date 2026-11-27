@@ -415,7 +415,7 @@
 | --- | --- | --- | --- |
 | [EDK-11T 数码相框](hardware/acronet-edk-11t.md) | 在售 | 韩国 | KRW 80,000 |
 | [AiMOR 10.1″ 32GB](hardware/aeezo-aimor-101.md) | 待复核 | 美国 | USD 68.99 |
-| [Frameo 10.1″ 16GB](hardware/aeezo-frameo-101.md) | 在售 | 美国 | USD 43.69 |
+| [Frameo 10.1″ 16GB](hardware/aeezo-frameo-101.md) | 待复核 | 美国 | USD 43.69 |
 | [AiMOR 15.6″ 32GB](hardware/aeezo-aimor-156.md) | 在售 | 美国 | USD 129.99 |
 | [Realiview APF700](hardware/agfaphoto-apf700.md) | 在售 | 法国、欧洲 | EUR 34.99 |
 | [Realiview APF700WIFI](hardware/agfaphoto-apf700wifi.md) | 在售 | 法国、欧洲 | EUR 59.99 |
@@ -448,7 +448,7 @@
 | [Aluratek 7 英寸离线相框](hardware/aluratek-adpf07sf.md) | 待复核 | 美国 | USD 34.99 |
 | [Aluratek 8 英寸离线相框](hardware/aluratek-adpf08sf.md) | 在售 | 美国 | USD 34.99 |
 | [Aluratek 8 英寸多媒体离线相框](hardware/aluratek-admpf108f.md) | 在售 | 美国 | USD 55.13 |
-| [Aluratek 8 英寸做旧木纹离线相框](hardware/aluratek-adpfd08f.md) | 待复核 | 美国 | USD 44.99 |
+| [Aluratek 8 英寸做旧木纹离线相框](hardware/aluratek-adpfd08f.md) | 在售 | 美国 | USD 49.99 |
 | [Aluratek 10 英寸做旧木纹离线相框](hardware/aluratek-adpfd10f.md) | 在售 | 美国 | USD 52.49 |
 | [Aluratek 10 英寸 4GB 多媒体相框](hardware/aluratek-admpf310f.md) | 预售 / 接受延期订单 | 美国 | USD 79.99 |
 | [Aluratek 13.3 英寸换框离线相框](hardware/aluratek-admpfd13f.md) | 在售 | 美国 | USD 99.99 |
@@ -536,7 +536,7 @@
 | [4G Photo Frame 7″](hardware/familink-4g-7.md) | 待复核 | 欧洲 | EUR 169.9 |
 | [10.1″ Wi-Fi 三边框版](hardware/fotostream-frameo-10-1.md) | 在售 | 澳大利亚 | AUD 148 |
 | [10.1″ Rechargeable Digital Photo Frame](hardware/fotostream-frameo-rechargeable.md) | 在售 | 澳大利亚 | AUD 269.95 |
-| [15.6″ Wi-Fi 三边框版](hardware/fotostream-frameo-15-6.md) | 待复核 | 澳大利亚 | AUD 229.95 |
+| [15.6″ Wi-Fi 三边框版](hardware/fotostream-frameo-15-6.md) | 在售 | 澳大利亚 | AUD 248 |
 | [10.1 英寸 32 GB 智能电子相框](hardware/fpd-101-32-frame.md) | 待复核 | 中国大陆 | 暂无可核价格 |
 | [VISO PHOTO 10](hardware/geemarc-visophoto10.md) | 待复核 | 英国、欧洲 | 暂无可核价格 |
 | [Google Nest Hub（第 2 代）](hardware/google-nest-hub-2.md) | 在售 | 美国 | USD 99.99 |
@@ -583,10 +583,10 @@
 | [mnk028 10.1 英寸 Frameo 相框](hardware/moonka-mnk028.md) | 在售 | 日本 | JPY 10,800 |
 | [mnk029 15.6 英寸 Wi-Fi 相框](hardware/moonka-mnk029.md) | 在售 | 日本 | JPY 24,800 |
 | [mnk029-F-32 15.6 英寸 Frameo 相框](hardware/moonka-mnk029-f-32.md) | 在售 | 日本 | JPY 24,800 |
-| [mnk041 21.5 英寸 Frameo 相框](hardware/moonka-mnk041.md) | 在售 | 日本 | JPY 36,800 |
+| [mnk041 21.5 英寸 Frameo 相框](hardware/moonka-mnk041.md) | 预售 / 接受延期订单 | 日本 | JPY 36,800 |
 | [mnk023-n 7 英寸数码相框](hardware/moonka-mnk023-n.md) | 在售 | 日本 | JPY 6,580 |
 | [Gallery T2 MBSSP01](hardware/morningblues-t2.md) | 在售 | 美国、国际 | USD 649 |
-| [Muse Frame 2 10 英寸](hardware/muse-frame-2-10.md) | 在售 | 美国、跨境直邮 | USD 299.25 |
+| [Muse Frame 2 10 英寸](hardware/muse-frame-2-10.md) | 待复核 | 美国、跨境直邮 | USD 299.25 |
 | [Muse Frame 2 32 英寸](hardware/muse-frame-2-32.md) | 在售 | 美国、跨境直邮 | USD 1,019.15 |
 | [Muse Frame 2 55 英寸](hardware/muse-frame-2-55.md) | 在售 | 美国、跨境直邮 | USD 1,799.25 |
 | [Muse Frame 2 33 英寸方形](hardware/muse-frame-2-33-square.md) | 在售 | 美国、跨境直邮 | USD 1,999.2 |

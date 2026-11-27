@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.boe.com.cn/resource/31bf1621-ec8d-468c-8d28-18072038b0e7.jpg>) · [京东方官网](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro>)。官网型号详情首幅主视觉，展示相框外观。
+
+- [京东方官方画屏产品页](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- 销售渠道待核查。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

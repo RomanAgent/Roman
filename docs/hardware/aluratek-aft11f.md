@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://cdn.shopify.com/s/files/1/0721/5395/6674/files/AFT11F_Environment2.jpg?v=1724437486>) · [Aluratek](<https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame>)。对应型号的商品图库图片。
+
+- [Aluratek 官方 AFT11F 产品介绍](<https://aluratek.com/blogs/all-blogs/video-chat-with-our-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [B&H 美国 AFT11F 商品页](<https://www.bhphotovideo.com/c/product/1750149-REG/aluratek_aft11f_11_6_wifi_digital_photo.html>) · 美国 · 待复核。现有美国零售产品页面及品牌支持，当前新机库存或成交价待核验。
+
 ## 相框规格
 
 - 形态：联网相框

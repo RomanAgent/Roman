@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.ssg.com/item/itemView.ssg?itemId=1000596483037>)
+- [产品资料 / 购买渠道](<https://global.gmarket.co.kr/item?goodsCode=3151071592>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://gdimg.gmarket.co.kr/3151071592/still/600?ver=1782795067>) · [Gmarket Camel 品牌店](<https://global.gmarket.co.kr/item?goodsCode=3151071592>)。同型号商品页面中的产品图。
+
+- [Camel 韩国品牌商城](<https://camelvip.co.kr/?GC=GD00&act=shop.goods_list>) · 品牌主页。韩国品牌商城。具体型号见商品页。
+
+- [Gmarket Camel 韩国品牌店单品](<https://global.gmarket.co.kr/item?goodsCode=3151071592>) · 韩国 · 在售。品牌店商品页列 CPF1010IPS，可加购物车，限韩国配送。
+
+- [SSG 韩国商品页](<https://www.ssg.com/item/itemView.ssg?itemId=1000596483037>) · 韩国 · 待复核。韩国公开零售或品牌页面列该产品，当前库存未核实。
 
 ## 相框规格
 

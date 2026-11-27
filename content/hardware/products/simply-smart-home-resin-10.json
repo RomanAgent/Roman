@@ -11,6 +11,33 @@
     "subscription": "PhotoShare Frame 基础 App 免费。",
     "insight": "树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Simply Smart Home PhotoShare Resin 10″ 官方商品页",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Simply Smart Home 官方渠道",
+        "url": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌目录标缺货，商品页仍保留款式规格，当前现货与售价待核验。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.mysimplysmarthome.com/wp-content/uploads/2023/11/10in-cloud-white_silo-front_01-scaled.jpg",
+      "sourceUrl": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
+      "credit": "Simply Smart Home",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "树脂外框和光感偏实用，适合希望选浅、深饰面并保留物理导入的家庭。",
   "officialUrl": "https://www.mysimplysmarthome.com/shop/photoshare-resin-frame/",
   "status": "needs_check",

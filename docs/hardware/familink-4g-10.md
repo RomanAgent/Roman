@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://shop.familink.io/produit/familink-2023-4g-photo-frame/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://shop.familink.io/wp-content/uploads/2017/05/USA_F10_produit-1.jpg>) · [Familink](<https://shop.familink.io/produit/familink-2023-4g-photo-frame/>)。对应型号的商品图库图片。
+
+- [Familink 美国官方 4G 相框商城](<https://shop.familink.io/produit/familink-2023-4g-photo-frame/>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Familink 品牌官网](<https://www.familink.io/en/pricing/>) · 品牌主页。品牌销售范围和服务资费。
+
+- [Familink 官方渠道](<https://shop.familink.io/produit/familink-2023-4g-photo-frame/>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

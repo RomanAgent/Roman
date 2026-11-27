@@ -12,8 +12,35 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "主流桌面尺寸兼顾看图和触碰操作。可用分享方式是比较同品牌型号的重要差异。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100202009857）",
+        "url": "https://item.jd.com/100202009857.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/343618/40/4521/62780/68ca83dbF1fc0ad4e/26aff870a0858889.jpg",
+      "sourceUrl": "https://www.jd.com/brand/65285aacd8aa10e8aa2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
   "tagline": "主流桌面尺寸兼顾看图和触碰操作。可用分享方式是比较同品牌型号的重要差异。",
-  "officialUrl": "https://mall.jd.com/index-1000480119.html",
+  "officialUrl": "https://item.jd.com/100202009857.html",
   "status": "needs_check",
   "statusEvidence": "京东公开目录可见对应商品。公开页面无法核实指定地址库存和实时成交价。",
   "regions": [

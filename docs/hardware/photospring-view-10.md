@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://photospring.com/products/photospring-view-10-digital-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://photospring.com/cdn/shop/files/PS-WB-168-2a.jpg?v=1762895398>) · [PhotoSpring](<https://photospring.com/products/photospring-view-10-digital-frame>)。对应商品页产品图。
+
+- [PhotoSpring View Battery Powered 10″ 美国官方商品页](<https://photospring.com/products/photospring-view-10-digital-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [PhotoSpring 官方渠道](<https://photospring.com/products/photospring-view-10-digital-frame>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

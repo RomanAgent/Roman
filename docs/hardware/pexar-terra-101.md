@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://pexar.com/products/10-1-terra-digital-picture-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://pexar.com/cdn/shop/files/pexar-christmas-terra-10-1-plain.webp?v=1794796389&width=1600>) · [Pexar](<https://pexar.com/products/10-1-terra-digital-picture-frame>)。对应型号的商品图库图片。
+
+- [Pexar Terra 10.1″ 官方商品页](<https://pexar.com/products/10-1-terra-digital-picture-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Pexar 官方渠道](<https://pexar.com/products/10-1-terra-digital-picture-frame>) · 美国 · 在售。Pexar 美国官方商品目录列价及购买入口。
+
+- [Amazon 美国 · Pexar Terra 10.1″](<https://www.amazon.com/dp/B0FY2YJTJS>) · 美国 · 待复核。由品牌产品页指向的 Amazon 商品，库存与销售商以结账页面为准。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -14,6 +14,33 @@
     "priceAmount": 63.95,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 100 官网",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "德国品牌官网商品页可售或可加入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/products/Rollei-Bilderrahmen-Smart-Frame-WiFi-100---Digitaler-Bilderrahmen-1667084011.png?v=1776425798&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
+      "credit": "Rollei",
+      "note": "Rollei 100 的型号页面主图。"
+    }
+  },
   "tagline": "低价促销款已经包含触控和离线导入，适合做入门功能基准。",
   "officialUrl": "https://www.rollei.de/products/digitaler-bilderrahmen-smart-frame-wifi-100",
   "status": "on_sale",

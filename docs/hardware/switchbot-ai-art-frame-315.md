@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_31.5in_1.5x.webp?v=1772005558>) · [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911>)。同型号商品页面中的产品图。
+
+- [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [SwitchBot 日本官方商城](<https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911>) · 日本 · 在售。品牌直销入口。日本品牌站单台规格显示可购买。
+
 ## 相框规格
 
 - 形态：电子纸相框

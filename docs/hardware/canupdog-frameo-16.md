@@ -18,7 +18,17 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://business.walmart.com/ip/2875928392>)
+- [产品资料 / 购买渠道](<https://www.walmart.com/ip/2875928392>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.canupdog.org/wp-content/uploads/Canupdog-16-Inch-Large-Digital-Picture-Frame.webp>) · [Canupdog](<https://www.canupdog.org/>)。品牌站展示该系列 16 英寸机身，具体应用版本看零售渠道。
+
+- [Canupdog 品牌官网](<https://www.canupdog.org/>) · 品牌主页。品牌网站描述 16 英寸、大尺寸 32GB 相框；需按各渠道确认应用版本。
+
+- [Walmart 美国 · Canupdog 16 英寸 Frameo](<https://www.walmart.com/ip/2875928392>) · 美国 · 待复核。商品页核对 16 英寸黑框、32GB 和 Frameo，库存按收货地。
 
 ## 相框规格
 

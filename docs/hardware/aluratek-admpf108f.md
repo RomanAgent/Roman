@@ -18,7 +18,19 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.square-technology.com/Products/all?fc3=30030121>)
+- [产品资料 / 购买渠道](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://aluratek.com/cdn/shop/files/aluratek-8-digital-photo-frame-4gb-main-min.jpg?v=1755818129&width=720>) · [Aluratek](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch>)。此图来自带有对应型号代码的品牌商品页。
+
+- [Aluratek ADMPF108F 型号页](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch>) · 厂商型号资料。美国厂商商城中的对应型号。
+
+- [Aluratek 美国官方店](<https://aluratek.com/products/digital-photo-frame-with-4gb-built-in-memory-8-inch>) · 美国 · 在售。品牌站列出商品与购买入口，配送和库存以结算为准。
+
+- [Walmart 美国商品页](<https://www.walmart.com/ip/14151284>) · 美国 · 待复核。同一 ADMPF108F 型号的消费零售页，邮编库存按结算。
 
 ## 相框规格
 

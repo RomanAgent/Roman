@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.boe.com.cn/resource/2b620a09-3e41-4597-b236-8e72e0350641.jpg>) · [京东方官网](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2>)。官网型号详情首幅主视觉，展示相框外观。
+
+- [京东方官方画屏产品页](<https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [京东方官网指向的京东单品](<https://item.jd.com/100002983580.html>) · 中国大陆 · 待复核。京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。
+
+- [京东目录](<https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc>) · 中国大陆 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

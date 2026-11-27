@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://auraframes.com/digital-frames/color/walden-ink-mat>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://static.pushd.com/assets/marketing/product/images/WALDEN_INK_MAT/product-image--1-00abb7e0480f9ede62cf6be5bbbb5991e881ebab6719b42d7bec5742d403fd24.jpg>) · [Aura](<https://auraframes.com/digital-frames/color/walden-ink-mat>)。对应商品页产品图。
+
+- [Aura Walden 15″ 美国官方商品页](<https://auraframes.com/digital-frames/color/walden-ink-mat>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Aura 官方渠道](<https://auraframes.com/digital-frames/color/walden-ink-mat>) · 美国 · 在售。美国品牌官网当前商品页显示购买入口，实际库存以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

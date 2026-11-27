@@ -20,6 +20,20 @@
 
 - [产品资料 / 购买渠道](<https://www.kodak.tw/product/product&product_id=62>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/06/29/a18201c5bea251930eba46c7036e3cb8.jpg>) · [Kodak 台湾官方旗舰店](<https://www.kodak.tw/product/product&product_id=62>)。同型号商品页面中的产品图。
+
+- [Kodak 台湾官方旗舰店](<https://www.kodak.tw/product/product&product_id=62>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Kodak 台湾地区官网](<https://www.kodak.tw/>) · 品牌主页。品牌台湾地区官网。香港行货型号以当地渠道为准。
+
+- [Elechid 香港行货](<https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1012w-10-inch-wifi-touchscreen-photo-frame-wood>) · 中国香港 · 在售。香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。
+
+- [Kodak 台湾官方旗舰店](<https://www.kodak.tw/product/product&product_id=62>) · 中国台湾 · 预售 / 接受延期订单。香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。
+
 ## 相框规格
 
 - 形态：联网相框

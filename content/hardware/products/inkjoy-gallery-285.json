@@ -13,6 +13,33 @@
     "priceAmount": 1999,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/28.5.png?v=1783307345",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+      "credit": "InkJoy 品牌商城单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "主打墙面观看。电子纸反射显示适合长时间挂画，快速幻灯片风格优先用 LCD。",
   "officialUrl": "https://www.inkjoyframe.com/products/inkjoy-gallery",
   "status": "needs_check",

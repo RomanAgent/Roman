@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14543%2FPFF-3260+%281%29.png&width=640&format=webp>) · [Denver](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749>)。Denver PFF-3260 的型号页面主图。
+
+- [Denver PFF-3260 官网](<https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Coolblue 德国 PFF-3260](<https://www.coolblue.de/en/product/960799/denver-pff-3260.html>) · 德国 · 在售。欧洲品牌资料可核实，所列零售商显示可下单。
+
+- [Proshop 丹麦 PFF-3260](<https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-3260-Black/3276277>) · 丹麦 · 在售。丹麦零售页面标注现货，具体库存和配送以结账为准。
+
 ## 相框规格
 
 - 形态：联网相框

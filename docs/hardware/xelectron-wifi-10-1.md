@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.xelectron.com/api/media/products/2026-09-24/c7adc532-3c3f-4113-b76a-144b69d8dc79-71ss5yfr8hl._sl1500_.jpg>) · [XElectron](<https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow>)。从相应型号主图图库核对。
+
+- [XElectron 10.1″ WiFi Digital Photo Frame](<https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [XElectron 官方商店](<https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow>) · 印度 · 待复核。印度官网仍列商品价，当前型号标为缺货。
+
 ## 相框规格
 
 - 形态：联网相框

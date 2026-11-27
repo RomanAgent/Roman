@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.cozyla.com/cdn/shop/files/Cozyla_digital_32-inch_frame_d0fc7a6f-e584-4064-a649-4342d3c52dc6.webp?v=1793326257&width=1720>) · [Cozyla](<https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame>)。对应型号的商品图库图片。
+
+- [Cozyla Frame 32 美国官方商品页](<https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Cozyla 官方渠道](<https://www.cozyla.com/products/32-large-digital-picture-frame-wifi-digital-photo-frame>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

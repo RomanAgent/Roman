@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "与 1503 MK3 相比，存储翻倍适合积累更多视频。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1504B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Netto 德国 PFF-1504B",
+        "url": "https://www.netto-online.de/denver-pff-1504b-wifi-frameo-digitaler-bilderrahmen-15-6-/p-3097518000",
+        "market": "德国",
+        "status": "needs_check",
+        "note": "对应型号的零售页面，可核对条码与销售条件，当前新货库存有待复查。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14529%2FPFF-1504B-70+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702",
+      "credit": "Denver",
+      "note": "Denver PFF-1504B 的型号页面主图。"
+    }
+  },
   "tagline": "与 1503 MK3 相比，存储翻倍适合积累更多视频。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/15/denver-pff-1504b-black-id4702",
   "status": "needs_check",

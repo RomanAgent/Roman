@@ -13,6 +13,33 @@
     "priceAmount": 1549,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkPoster Affresco 31.5″ 官方商品页",
+        "url": "https://inkposter.com/products/inkposter-affresco-31-5",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkPoster 官方商店",
+        "url": "https://inkposter.com/products/inkposter-affresco-31-5",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国品牌商店商品可入购物车。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://inkposter.com/cdn/shop/files/InkPoster_Affresco_31.5.png?height=390&v=1784644827&width=390",
+      "sourceUrl": "https://inkposter.com/products/inkposter-affresco-31-5",
+      "credit": "InkPoster",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "在大画幅里保留无可见电线的摆放弹性，宜选适配宽幅的照片。",
   "officialUrl": "https://inkposter.com/products/inkposter-affresco-31-5",
   "status": "on_sale",

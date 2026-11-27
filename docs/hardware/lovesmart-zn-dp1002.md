@@ -18,7 +18,25 @@
 
 - 中国大陆：已核查所列市场，中国大陆购买和服务条件待确认。
 
-- [产品资料 / 购买渠道](<https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149>)
+- [产品资料 / 购买渠道](<https://gerona.cl/product/marco-digital-10-1-pulgadas-zn-dp1002/>)
+
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.cl/asr/55d0fb49-4d3a-4c2e-9a92-ed24a0d28f46.1455b8e84b663ad89838a750326ae4b1.jpeg>) · [Love Smart](<https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149>)。Love Smart ZN-DP1002 的型号页面主图。
+
+- [Gerona Brands 智利品牌产品资料](<https://gerona.cl/product/marco-digital-10-1-pulgadas-zn-dp1002/>) · 厂商型号资料。LOVE SMART ZN-DP1002，型号和发行方产品型号页可核。
+
+- [Casa Royal 智利 ZN-DP1002](<https://www.casaroyal.cl/-love-smart-marco-digital-10-1--pulgadas-zn-dp1002-/p>) · 智利 · 在售。型号和零售报价可核，具体库存由购买流程显示。
+
+- [Love Smart Marco Digital 10.1″](<https://www.lider.cl/ip/decoracion/marco-digital-10-1-pulgadas-zn-dp1002/00690212113149>) · 智利 · 在售。智利 Lider 页面列当前智利比索价格及商品。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴 10.1 英寸 Frameo 定制相框](<https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html>)。供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。
 
 ## 相框规格
 

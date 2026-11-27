@@ -13,6 +13,33 @@
     "priceAmount": 129.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "AEEZO 品牌官网",
+        "url": "https://aeezo.com/",
+        "scope": "brand",
+        "note": "品牌网站。此配置的同型号官方商品页待核。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Walmart 美国 AEEZO 15.6 英寸商品页",
+        "url": "https://www.walmart.com/ip/5386446235",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Walmart 美国品牌相框分类有销售入口，库存随收货地址变化。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://i5.walmartimages.com/seo/AEEZO-15-6-Inch-Large-Digital-Photo-Frame-Full-HD-IPS-Touchscreen-32GB-Storage-WiFi-Photo-Frame-Share-Photos-Videos-via-Aimor-App-Perfect-Gift-Mother_6d18d7ed-c079-4759-9e84-5aa1d4c1f2fd.67be3844f587d9d8d09e8c0f5a92e68a.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+      "sourceUrl": "https://www.walmart.com/ip/5386446235",
+      "credit": "Walmart",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "在中档价位提供大屏和 32GB，相比 10.1 英寸款更适合家庭公共区域。",
   "officialUrl": "https://www.walmart.com/ip/5386446235",
   "status": "on_sale",

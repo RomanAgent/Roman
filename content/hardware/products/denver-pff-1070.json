@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "少见的充电座形态，充电时有固定位置，移开底座后仍可临时展示。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1070B 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Proshop 丹麦 PFF-1070B",
+        "url": "https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-1070B-Black/3303642",
+        "market": "丹麦",
+        "status": "on_sale",
+        "note": "丹麦零售页面标注现货，具体库存和配送以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14480%2FPFF-1070B-30+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725",
+      "credit": "Denver",
+      "note": "Denver PFF-1070B 的型号页面主图。"
+    }
+  },
   "tagline": "少见的充电座形态，充电时有固定位置，移开底座后仍可临时展示。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1070b-id4725",
   "status": "needs_check",

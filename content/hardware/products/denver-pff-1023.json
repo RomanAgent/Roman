@@ -12,8 +12,35 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "少见的亮彩边框适合儿童房或按颜色搭配，但软件和同类 Frameo 一致。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1023BU 官方型号页",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "MediaMarkt 奥地利 PFF-1023BU",
+        "url": "https://www.mediamarkt.at/de/product/_denver-pff-1023bu-digitaler-fotorahmen-101-zoll-16-gb-wi-fi-blau-2075010.html",
+        "market": "奥地利",
+        "status": "on_sale",
+        "note": "零售页列出完整型号及在售入口，具体配送按收件地址核对。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14504%2FPFF-1023BU-30+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743",
+      "credit": "Denver",
+      "note": "Denver PFF-1023BU 的型号页面主图。"
+    }
+  },
   "tagline": "少见的亮彩边框适合儿童房或按颜色搭配，但软件和同类 Frameo 一致。",
-  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740",
+  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743",
   "status": "needs_check",
   "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
   "regions": [
@@ -72,9 +99,9 @@
   ],
   "sources": [
     {
-      "title": "Denver PFF-1023BU 官网",
-      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1024wmk3-white-id4740",
-      "note": "核对产品型号、显示、外观及 Frameo 分享规格。",
+      "title": "Denver PFF-1023BU 官方型号页",
+      "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1023bu-blue-id4743",
+      "note": "官方型号资料，可核对照片或技术规格。",
       "kind": "product-source",
       "supports": [
         "status",

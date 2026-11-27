@@ -13,6 +13,33 @@
     "priceAmount": 490,
     "currency": "GBP"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Vieunite Textura 27″ 官方商品页",
+        "url": "https://vieunite.com/product/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Vieunite 官方商店",
+        "url": "https://vieunite.com/product/",
+        "market": "英国",
+        "status": "on_sale",
+        "note": "英国品牌页显示英镑价和 Order Now。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://vieunite.com/img/vieunite-social-card-homepage.jpg",
+      "sourceUrl": "https://vieunite.com/product/",
+      "credit": "Vieunite",
+      "note": "Vieunite Textura 27″ 的型号页面主图。"
+    }
+  },
   "tagline": "以边框与数字艺术内容提高装饰属性，用作家庭相片时需考虑整体面积。",
   "officialUrl": "https://vieunite.com/product/",
   "status": "on_sale",

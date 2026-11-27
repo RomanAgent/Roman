@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://shop.trmnl.com/products/frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://shop.trmnl.com/cdn/shop/files/White_Oak_-_Art_Calendar.jpg?v=1794819856&width=2560>) · [TRMNL](<https://shop.trmnl.com/products/frame>)。从相应型号主图图库核对。
+
+- [TRMNL Frame 官方商品页](<https://shop.trmnl.com/products/frame>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [TRMNL 官方商店](<https://shop.trmnl.com/products/frame>) · 美国 · 预售 / 接受延期订单。厂商商城接受预订，预计 2027 年初发货。
+
 ## 相框规格
 
 - 形态：电子纸相框

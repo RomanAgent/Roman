@@ -14,6 +14,33 @@
     "priceAmount": 269800,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+        "market": "日本",
+        "status": "preorder",
+        "note": "品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_31.5_1x_3e36532f-9b23-4b6f-bc16-b0cad2892729.png?v=1793946560",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "适合做客厅静态主画，购买前需按 6.35 千克本体重量规划悬挂。",
   "officialUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
   "status": "preorder",

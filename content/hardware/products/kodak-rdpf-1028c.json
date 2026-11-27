@@ -14,8 +14,35 @@
     "priceAmount": 450,
     "currency": "HKD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/PDPF-1028C-001.jpg?v=1789568039",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "价格低且启动操作简单。异地家庭需现场更换媒体。",
-  "officialUrl": "https://elechid.com/collections/digital-photo-frames",
+  "officialUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
   "status": "on_sale",
   "statusEvidence": "香港行货零售商列标价和购买入口，实际交付按地区与库存。",
   "regions": [

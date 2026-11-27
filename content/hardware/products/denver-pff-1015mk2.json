@@ -12,8 +12,35 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "主流 10 英寸规格的参照款，可把时钟和相册的交互质量作为评估重点。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1015BMK2 官方型号页",
+        "url": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kärkkäinen 芬兰 PFF-1015BMK2",
+        "url": "https://www.karkkainen.com/en/denver-smart-photo-frame-frameo-10-)",
+        "market": "芬兰",
+        "status": "on_sale",
+        "note": "对应黑色 PFF-1015BMK2，零售页显示 20 件以上库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?format=webp&image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14488%2FPFF-1015BMK2+%281%29.jpg&width=1280",
+      "sourceUrl": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf",
+      "credit": "Denver",
+      "note": "Denver PFF-1015BMK2 的产品图；图源文件名含对应型号。"
+    }
+  },
   "tagline": "主流 10 英寸规格的参照款，可把时钟和相册的交互质量作为评估重点。",
-  "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1015wmk2-white-id4731",
+  "officialUrl": "https://denver.eu/Files/Images/User%20manuals/Frameo/PFF-1015BMK2_PFF-1015WMK2%40NOR.pdf",
   "status": "needs_check",
   "statusEvidence": "Denver 官网列有该型号及规格，具体零售渠道库存待核。",
   "regions": [

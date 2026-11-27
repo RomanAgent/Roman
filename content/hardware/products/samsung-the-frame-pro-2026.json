@@ -14,8 +14,41 @@
     "priceAmount": 1499.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Samsung LS03HW 官方型号页",
+        "url": "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      },
+      {
+        "title": "Samsung The Frame Pro（2026） 官方",
+        "url": "https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Samsung 官方商店",
+        "url": "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "Samsung 美国官方公告公布现售系列和各尺寸定价。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://img.us.news.samsung.com/us/wp-content/uploads/2026/04/01151104/LS03HW_Lifestyle_02_pj_1600x1200.jpg",
+      "sourceUrl": "https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/",
+      "credit": "Samsung",
+      "note": "Samsung LS03HW 的型号页面主图。"
+    }
+  },
   "tagline": "分离式连接盒有利于壁挂走线，价格差还包含电视面板升级。",
-  "officialUrl": "https://news.samsung.com/us/samsung-elevates-2026-frame-lineup-broader-customization-advanced-glare-free-technology/",
+  "officialUrl": "https://www.samsung.com/us/lifestyle-tvs/the-frame/65-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn65ls03hwfxza/?r=true",
   "status": "on_sale",
   "statusEvidence": "Samsung 美国官方公告公布现售系列和各尺寸定价。",
   "regions": [

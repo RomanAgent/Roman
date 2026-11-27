@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://global.arzopa.com/products/d15-digital-photo-frame>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://global.arzopa.com/cdn/shop/files/img_v3_0214o_0498529a-d36a-49fe-88b2-75ca9dace41g.png?v=1789034293&width=1254>) · [Arzopa](<https://global.arzopa.com/products/d15-digital-photo-frame>)。对应型号的商品图库图片。
+
+- [Arzopa D15 官方商品页](<https://global.arzopa.com/products/d15-digital-photo-frame>) · 厂商型号资料。品牌或其运营方发布的对应产品资料。
+
+- [Arzopa 官方渠道](<https://global.arzopa.com/products/d15-digital-photo-frame>) · 欧洲 · 待复核。欧洲品牌商品页同时展示加购与缺货文案，具体库存待复核。
+
 ## 相框规格
 
 - 形态：联网相框

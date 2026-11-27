@@ -11,8 +11,42 @@
     "subscription": "基础功能与增值服务的收费条件以所列型号资料为准。",
     "insight": "意图通过真实艺术家的授权作品内容销售相框，家庭照片上传的开放性值得另行核实。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "栖忆 XIYI 官网",
+        "url": "https://www.xiyi.art/",
+        "scope": "brand",
+        "note": "品牌介绍数字画屏及数字艺术服务。对应尺寸可查看京东单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（10239392623723）",
+        "url": "https://item.jd.com/10239392623723.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/595183/23/3683/138223/6b09494bFfb53da3d/00834e64e6cba2f8.png",
+      "sourceUrl": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
   "tagline": "意图通过真实艺术家的授权作品内容销售相框，家庭照片上传的开放性值得另行核实。",
-  "officialUrl": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+  "officialUrl": "https://item.jd.com/10239392623723.html",
   "status": "needs_check",
   "statusEvidence": "京东公开目录有同尺寸、不同签约画作套装。品牌规格、库存与成交价未核实。",
   "regions": [

@@ -13,6 +13,33 @@
     "priceAmount": 148,
     "currency": "AUD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "FotoStream 10.1″ Wi-Fi 三边框版",
+        "url": "https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "FotoStream 当地零售商页面",
+        "url": "https://www.harveynorman.com.au/fotostream-10-1-inch-wifi-digital-photo-frame-with-3-interchangeable-frames.html",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "澳洲 Harvey Norman 商品页可加购，品牌目录部分款标为售罄。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://fotostream.com.au/cdn/shop/files/1-HNTECH02-Front-Elevation_Oak.jpg?v=1694745867&width=416",
+      "sourceUrl": "https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white",
+      "credit": "FotoStream",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "比同为三框方案的澳洲入门款多见 32 GB 配置，适合比较边框质感和本地售后。",
   "officialUrl": "https://fotostream.com.au/products/10-1-inch-frameo-wi-fi-digital-photo-frame-white-border-with-3-interchangeable-frames-included-oak-black-and-white",
   "status": "on_sale",

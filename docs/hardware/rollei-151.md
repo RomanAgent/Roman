@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.rollei.de/products/smart-frame-wifi-151-30526>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.rollei.de/cdn/shop/files/30526_Smart_Frame_WiFi_151_01_Kalenderansicht.png?v=1776838545&width=2000>) · [Rollei](<https://www.rollei.de/products/smart-frame-wifi-151-30526>)。Rollei 151 的型号页面主图。
+
+- [Rollei Smart Frame WiFi 151 官网](<https://www.rollei.de/products/smart-frame-wifi-151-30526>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [Rollei 官方商店](<https://www.rollei.de/products/smart-frame-wifi-151-30526>) · 德国 · 待复核。德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。
+
 ## 相框规格
 
 - 形态：联网相框

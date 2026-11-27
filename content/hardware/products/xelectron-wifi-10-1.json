@@ -13,6 +13,33 @@
     "priceAmount": 5990,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "XElectron 10.1″ WiFi Digital Photo Frame",
+        "url": "https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "XElectron 官方商店",
+        "url": "https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow",
+        "market": "印度",
+        "status": "needs_check",
+        "note": "印度官网仍列商品价，当前型号标为缺货。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.xelectron.com/api/media/products/2026-09-24/c7adc532-3c3f-4113-b76a-144b69d8dc79-71ss5yfr8hl._sl1500_.jpg",
+      "sourceUrl": "https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow",
+      "credit": "XElectron",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "以 1080p 为小尺寸分辨率卖点，采购前应以渠道库存和具体批次为准。",
   "officialUrl": "https://www.xelectron.com/product/xelectron-101-inch-wifi-digital-photo-frame-with-slideshow",
   "status": "needs_check",

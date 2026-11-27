@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.walmart.com/ip/17528705141>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/RCA-10-1-WiFi-Digital-Photo-Frame_5792e141-2d8c-4b0d-8254-cd17eba54049.34b6ae9185f3a9151f13a77968ae55d8.jpeg?odnBg=FFFFFF&odnHeight=576&odnWidth=576>) · [Walmart](<https://www.walmart.com/ip/17528705141>)。对应商品页产品图。
+
+- [RCA 美国品牌官网](<https://global.rca.com/us_en>) · 品牌主页。品牌入口，同款相框的官方型号页待核。
+
+- [Walmart 美国 RCA Uhale 商品页](<https://www.walmart.com/ip/17528705141>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

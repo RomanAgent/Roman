@@ -1,0 +1,2933 @@
+[
+  {
+    "id": "insta360-toast",
+    "official": [
+      {
+        "title": "影石 Toast 官方产品与规格",
+        "url": "https://www.insta360.com/cn/product/insta360-toast",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "影石中国大陆官方商城",
+        "url": "https://store.insta360.com/cn/product/toast",
+        "market": "中国大陆",
+        "status": "on_sale",
+        "note": "品牌中国大陆官方商城可加购。"
+      }
+    ],
+    "image": {
+      "url": "https://wassets.insta360.com/store/e26d4279147945e7a9d53ccb233d0cbd/35824_5ce48d6d-77f6-44b9-a2ed-8305c1951c97.png",
+      "sourceUrl": "https://www.insta360.com/cn/product/insta360-toast",
+      "credit": "影石 Toast 官方产品与规格",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-4",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价，配送按结账站区。"
+      }
+    ],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-4-wood.webp?v=41711385219114012671785514181",
+      "sourceUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-4-mini",
+      "credit": "KoKonna 品牌直销页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-73",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-7",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/hprm/99876132c3435962fc3e.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-73-alu.webp?v=143817501445216752171785514181",
+      "sourceUrl": "https://kokonna.art/zh-hans/pages/eink-frame-spec",
+      "credit": "KoKonna 官方规格页",
+      "note": "品牌规格表的 7.3 英寸铝合金框产品图。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-133",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-13",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-13",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价。京东公开目录有该尺寸中国大陆商品，地址库存待查。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-133-alu.webp?v=97367502140282052021785514181",
+      "sourceUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-13",
+      "credit": "KoKonna 品牌直销页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kokonna-ai-e-ink-285",
+    "official": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "KoKonna 品牌直销页",
+        "url": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌直销页显示加入购物车和美元标价，配送按结账站区。"
+      }
+    ],
+    "image": {
+      "url": "https://kokonna.art/cdn/shop/t/16/assets/spec-eink-frame-285-alu.webp?v=124023835164136216321785514181",
+      "sourceUrl": "https://kokonna.art/products/kokonna-ai-e-ink-frame-28-gallery",
+      "credit": "KoKonna 品牌直销页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "bigme-f7",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/01-_-2_56454e26-2101-4ff8-a5ba-96633b5be0fb.png?v=1756816495",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f7-7-3-inch-wifi-digital-color-e-ink-picture-frame",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "bigme-f7-pro",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/00_498f73e8-9a5b-41e8-84cb-d26e217fe096.jpg?v=1779279355",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-7-3f7-pro-smart-digital-color-e-ink-photo-frame",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "bigme-f8",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/13_106b7643-84ea-487d-900d-374067c3666b.jpg?v=1793717927",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f8-7-09-color-e-ink-digital-photo-frame-with-282-ppi",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "bigme-f13",
+    "official": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Bigme 官方商城单品链接",
+        "url": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。品牌跨境商城有独立商品页和购买入口，配送范围按结账地址。"
+      }
+    ],
+    "image": {
+      "url": "https://store.bigme.vip/cdn/shop/files/1_15f0b110-403c-4e03-a826-163ea47ccc04.jpg?v=1785239827",
+      "sourceUrl": "https://store.bigme.vip/products/bigme-f13-13-3-smart-epaper-digital-picture-frame-spectra-6-color-display",
+      "credit": "Bigme 官方商城单品链接",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "picpak-e-ink-photo-frame",
+    "official": [
+      {
+        "title": "PicPak 官方产品资料",
+        "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "PicPak 官方产品资料",
+        "url": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌介绍页含店铺入口。"
+      },
+      {
+        "title": "Ideal Digital 香港",
+        "url": "https://idealdigitalhk.com/products/picpak-%E8%BF%B7%E4%BD%A0-e-ink-%E6%95%B8%E7%A2%BC%E7%9B%B8%E6%9E%B6-%E9%9B%BB%E5%AD%90%E7%9B%B8%E8%96%84-%E9%A6%99%E6%B8%AF%E8%A1%8C%E8%B2%A8",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售商显示可加入购物车和门店自提，品牌独立商城另有直销入口。"
+      }
+    ],
+    "image": {
+      "url": "https://www.picpak.tech/cdn/shop/files/1_6c4203d3-2fb0-43fe-842f-7fc08a85dad6.jpg?v=1776929450",
+      "sourceUrl": "https://www.picpak.tech/pages/picpak-e-ink-photo-frame",
+      "credit": "PicPak 官方产品资料",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "vidabay-snap",
+    "official": [
+      {
+        "title": "VidaBay 日本官方商城",
+        "url": "https://vidabay.jp/products/vidabay-snap-e-ink",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "VidaBay 品牌官网",
+        "url": "https://vidabay.net/",
+        "scope": "brand",
+        "note": "品牌主页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "VidaBay 日本官方商城",
+        "url": "https://vidabay.jp/products/vidabay-snap-e-ink",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本官网和支持美国配送的跨境官网均提供加购入口。"
+      },
+      {
+        "title": "VidaBay 跨境官方商城",
+        "url": "https://vidabay.net/shop/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "跨境品牌商城，支持美国配送，以结账地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://vidabay.jp/cdn/shop/files/White_single_piece_1.png?v=1787038292",
+      "sourceUrl": "https://vidabay.jp/products/vidabay-snap-e-ink",
+      "credit": "VidaBay 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-73",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本品牌站单台规格显示可购买。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_7.3in_1.5x_1.webp?v=1772005558",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212529839",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-133",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本品牌站单台规格显示可购买。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_13.3in_1.5x.webp?v=1772005252",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212595375",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-315",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本品牌站单台规格显示可购买。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AI_Art_Frame_JP__1000x1000_31.5in_1.5x.webp?v=1772005558",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame?variant=46011212660911",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-71",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671",
+        "market": "日本",
+        "status": "preorder",
+        "note": "品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      },
+      {
+        "title": "SoftBank Selection 日本商品页",
+        "url": "https://shop.softbankselection.jp/item/0810224631238.html",
+        "market": "日本",
+        "status": "preorder",
+        "note": "日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_7.1_1x_2c3653b6-2df2-442f-b2dd-a5ef498f8ec0.png?v=1793946560",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145962671",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-133",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+        "market": "日本",
+        "status": "preorder",
+        "note": "品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_13.3_1x_b82b7d60-e6e1-41fc-94fb-233f7e0a8e82.png?v=1793946559",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145897135",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "switchbot-ai-art-frame-2-315",
+    "official": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "SwitchBot 日本官方商城",
+        "url": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+        "market": "日本",
+        "status": "preorder",
+        "note": "品牌直销入口。日本品牌站显示预约下单与 11 月下旬顺次发货。11 月 27 日为日本零售商标示的发售日。"
+      }
+    ],
+    "image": {
+      "url": "https://www.switchbot.jp/cdn/shop/files/AIArtFrame_JP_DTC_MainImages_1000x1000_31.5_1x_3e36532f-9b23-4b6f-bc16-b0cad2892729.png?v=1793946560",
+      "sourceUrl": "https://www.switchbot.jp/products/switchbot-ai-art-frame-2?variant=50817145929903",
+      "credit": "SwitchBot 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "aigo-dps10",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100202009857）",
+        "url": "https://item.jd.com/100202009857.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/343618/40/4521/62780/68ca83dbF1fc0ad4e/26aff870a0858889.jpg",
+      "sourceUrl": "https://www.jd.com/brand/65285aacd8aa10e8aa2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "aigo-dps10-pro",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100415344110）",
+        "url": "https://item.jd.com/100415344110.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/558368/39/7585/265458/6aea97d8F86a580da/00835dc5dc6d0eef.jpg",
+      "sourceUrl": "https://www.jd.com/brand/65285aacd8aa10e8aa2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "aigo-dps80",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100267339384）",
+        "url": "https://item.jd.com/100267339384.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/344425/31/4434/73183/68ca83abF11302908/c786218583552037.jpg",
+      "sourceUrl": "https://www.jd.com/jiage/6527884617179a1d556.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "aigo-dps85",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（100415344038）",
+        "url": "https://item.jd.com/100415344038.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东爱国者数码自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "品牌旗舰店。指定型号库存待询。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/518569/28/11769/305877/6aab957fF536b5f87/00835dc5dc6a4e81.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "aigo-dp16",
+    "official": [
+      {
+        "title": "爱国者数码京东自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "scope": "brand",
+        "note": "品牌京东自营旗舰店，独立型号以单品链接为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东对应商品（10140713156591）",
+        "url": "https://item.jd.com/10140713156591.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东爱国者数码自营旗舰店",
+        "url": "https://mall.jd.com/index-1000480119.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "品牌旗舰店。指定型号库存待询。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/jiage/652c82daf3a9bb224b6.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/268560/9/28770/106781/67c933b2F3892d036/67bb116a869a1f2f.jpg",
+      "sourceUrl": "https://www.jd.com/hprm/99879fc57f24a2f84edf.html?electedExtAttrSet=3751%2C&extAttrValue=expand_name%2C%4076035%3A%3A3751&sort_type=sort_default",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "urain-702p",
+    "channels": [
+      {
+        "title": "京东对应商品（100207735645）",
+        "url": "https://item.jd.com/100207735645.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/496272/1/6034/120236/6a758cdfF9702373d/0083320320370a1f.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "urain-106f",
+    "channels": [
+      {
+        "title": "京东对应商品（100446096882）",
+        "url": "https://item.jd.com/100446096882.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/594836/24/2570/92600/6b0803aeF2386862e/0083320320a6daf7.png",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "urain-106p",
+    "channels": [
+      {
+        "title": "京东对应商品（100275925618）",
+        "url": "https://item.jd.com/100275925618.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/500276/21/2352/115735/6a758cdfFc6cc32cf/0083320320ac4c07.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "urain-102",
+    "channels": [
+      {
+        "title": "京东对应商品（100137655564）",
+        "url": "https://item.jd.com/100137655564.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/496536/28/6463/121805/6a758ce1Fc5e3812c/0083320320416a5c.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "urain-105w",
+    "channels": [
+      {
+        "title": "京东对应商品（100137655534）",
+        "url": "https://item.jd.com/100137655534.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/502243/31/739/109548/6a758ce0F6ec918b0/0083320320cc816c.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "urain-156-wifi",
+    "channels": [
+      {
+        "title": "京东对应商品（100445115506）",
+        "url": "https://item.jd.com/100445115506.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "official": [
+      {
+        "title": "秋雨电子品牌官网",
+        "url": "https://www.u-rain.com/cn/",
+        "scope": "brand",
+        "note": "展商名录公布的品牌网址，当前访问可能超时；对应零售型号见京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/545711/18/2727/105427/6acdf1ebF2e5b09ff/0083320320ced2bd.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 供应商页",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "展商档案与 Alibaba 供应商公司名一致。链接展示其相框代工能力，未披露此零售型号与批发款的对应关系。"
+      }
+    ]
+  },
+  {
+    "id": "aoc-ai-calendar-frame-101",
+    "channels": [
+      {
+        "title": "京东对应商品（100402852492）",
+        "url": "https://item.jd.com/100402852492.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "AOC 中国显示产品官网",
+        "url": "https://www.aocdisplay.com.cn/",
+        "scope": "brand",
+        "note": "品牌中国官网，本型号零售证据来自京东。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/532853/14/21/133253/6aace37fF7615d3e0/0083320320d67d6c.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "nishi-frame-101",
+    "channels": [
+      {
+        "title": "京东对应商品（100295856998）",
+        "url": "https://item.jd.com/100295856998.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/591596/20/6206/288198/6b07a32fF498aacea/00835dc5dcc6cde7.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "霓时 NexFoto 品牌官网",
+        "url": "https://nexfoto.com/zh",
+        "scope": "brand",
+        "note": "霓时 NexFoto 品牌海外官网。中国大陆型号的销售与配色以京东单品为准。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-101-pro",
+    "channels": [
+      {
+        "title": "京东对应商品（100274649917）",
+        "url": "https://item.jd.com/100274649917.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/592566/23/2468/293623/6b07a1dcFf2f6ea69/00835dc5dce2c66b.jpg",
+      "sourceUrl": "https://www.jd.com/jiage/6527884617179a1d556.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "霓时 NexFoto 品牌官网",
+        "url": "https://nexfoto.com/zh",
+        "scope": "brand",
+        "note": "霓时 NexFoto 品牌海外官网。中国大陆型号的销售与配色以京东单品为准。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-135-3k",
+    "channels": [
+      {
+        "title": "京东对应商品（100295856978）",
+        "url": "https://item.jd.com/100295856978.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/593033/19/2314/302715/6b07a201Fe238baea/00835dc5dc6ed26c.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "霓时 NexFoto 品牌官网",
+        "url": "https://nexfoto.com/zh",
+        "scope": "brand",
+        "note": "霓时 NexFoto 品牌海外官网。中国大陆型号的销售与配色以京东单品为准。"
+      }
+    ]
+  },
+  {
+    "id": "nishi-frame-156",
+    "channels": [
+      {
+        "title": "京东对应商品（100312876176）",
+        "url": "https://item.jd.com/100312876176.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/594138/11/2011/278625/6b07a214Fcfc818b1/00835dc5dc155291.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6529a794c190dfb44c2.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "霓时 NexFoto 品牌官网",
+        "url": "https://nexfoto.com/zh",
+        "scope": "brand",
+        "note": "霓时 NexFoto 品牌海外官网。中国大陆型号的销售与配色以京东单品为准。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-101",
+    "channels": [
+      {
+        "title": "京东对应商品（10160899533072）",
+        "url": "https://item.jd.com/10160899533072.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/287626/12/13562/80080/68468554F4605e9f0/564262f9a042791f.jpg",
+      "sourceUrl": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "Pintura 品牌运营方奥斯汀官网",
+        "url": "https://www.austinelec.com/",
+        "scope": "brand",
+        "note": "品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-101-battery",
+    "channels": [
+      {
+        "title": "京东对应商品（10238968293517）",
+        "url": "https://item.jd.com/10238968293517.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/554332/30/9534/114669/6af17d6dF2903cbf6/00833203203d3ed6.jpg",
+      "sourceUrl": "https://www.jd.com/brand/65272c9d1fa33f7d8f9.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "Pintura 品牌运营方奥斯汀官网",
+        "url": "https://www.austinelec.com/",
+        "scope": "brand",
+        "note": "品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-133",
+    "channels": [
+      {
+        "title": "京东对应商品（10149026205475）",
+        "url": "https://item.jd.com/10149026205475.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/446070/24/2729/89532/6a195fa7F93ece474/00833203201a6252.jpg",
+      "sourceUrl": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "Pintura 品牌运营方奥斯汀官网",
+        "url": "https://www.austinelec.com/",
+        "scope": "brand",
+        "note": "品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。"
+      }
+    ]
+  },
+  {
+    "id": "pintura-pinpin-16",
+    "channels": [
+      {
+        "title": "京东旗舰店商品跳转",
+        "url": "https://www.maigoo.com/ajaxstream/gotopage/?block=product&id=3515685",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "型号商品卡提供商家跳转，库存与结算待核；链接经商品索引页跳转。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Pintura 品牌运营方奥斯汀官网",
+        "url": "https://www.austinelec.com/",
+        "scope": "brand",
+        "note": "品牌运营方官网。Pintura Life 应用开发者留有同企业域名，本型号在中国大陆商城销售。"
+      }
+    ],
+    "image": {
+      "url": "https://image.maigoo.com/upload/images/20260228/08401549476_600x600.jpg_200_200.jpg",
+      "sourceUrl": "https://www.maigoo.com/news/750354.html",
+      "credit": "买购页面收录的 PIN·TURA 商品图",
+      "note": "该页面同一商品卡标明 Pinpin 16 英寸套装。"
+    }
+  },
+  {
+    "id": "greatwall-101-wifi-frame",
+    "channels": [
+      {
+        "title": "京东对应商品（10208283550133）",
+        "url": "https://item.jd.com/10208283550133.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/548518/27/11133/107633/6ae56585F67d22312/0083500500ff25b6.jpg",
+      "sourceUrl": "https://www.jd.com/brand/672843f1563506eefd5b.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "greatwall-156-wifi-frame",
+    "channels": [
+      {
+        "title": "京东对应商品（10233605742289）",
+        "url": "https://item.jd.com/10233605742289.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/502760/3/12374/69927/6a8d4267F4571d414/0083320320ede0ce.jpg",
+      "sourceUrl": "https://www.jd.com/brand/672843f1563506eefd5b.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "thomson-1001p",
+    "channels": [
+      {
+        "title": "京东对应商品（100151385686）",
+        "url": "https://item.jd.com/100151385686.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/65272c9d1fa33f7d8f9.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/426158/32/11530/114873/69f1bc49Fc83bc107/008332032042a941.jpg",
+      "sourceUrl": "https://www.jd.com/jiage/1316ae99ff90d764a20a.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "oem": [
+      {
+        "title": "深圳秋雨电子 Alibaba 相框供货线索",
+        "url": "https://suppliers.alibaba.com/shenzhen-qiuyu-electronic-co-ltd_17380277226",
+        "note": "京东 1001p 商品卡接受定制标志。供货页展示可定制相框，未公开 1001p 的同款报价、零件或固件关系。"
+      }
+    ],
+    "official": [
+      {
+        "title": "THOMSON 品牌相框官网",
+        "url": "https://tv.mythomson.com/collections/photo-frames",
+        "scope": "brand",
+        "note": "THOMSON 的海外相框品牌栏目。中国大陆 1001p 的产品与定制选项以京东单品为准。"
+      }
+    ]
+  },
+  {
+    "id": "fpd-101-32-frame",
+    "channels": [
+      {
+        "title": "FPD 中国官方商城",
+        "url": "https://www.fpd.net.cn/shop/detail/65",
+        "market": "中国大陆",
+        "status": "on_sale",
+        "note": "官方 10.1 英寸机型单品页显示库存和加入购物车。32GB 以地区 SKU 选项为准。"
+      },
+      {
+        "title": "京东对应商品（10219143958909）",
+        "url": "https://item.jd.com/10219143958909.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/65272c9d1fa33f7d8f9.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "official": [
+      {
+        "title": "FPD 中国官网 10.1 英寸相框",
+        "url": "https://www.fpd.net.cn/shop/detail/65",
+        "scope": "model",
+        "note": "官方 10.1 英寸相框页面；32GB 由京东款资料确认。"
+      },
+      {
+        "title": "FPD 中国品牌官网",
+        "url": "https://www.fpd.net.cn/company/about",
+        "scope": "brand",
+        "note": "康冠旗下 FPD 品牌官网介绍其 AI 相框产品线。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/529285/28/5789/120237/6ab24b47F1e09d80e/008332032007176b.jpg",
+      "sourceUrl": "https://www.jd.com/brand/6527ecab2beda64e500.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    }
+  },
+  {
+    "id": "lenovo-d10",
+    "official": [
+      {
+        "title": "联想樱花白官方产品资料",
+        "url": "https://m.lenovo.com.cn/wiki/product-1052570.html",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "联想商城 D10 胡桃木款",
+        "url": "https://item.lenovo.com.cn/product/1052571.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "官方商城列出 D10 胡桃木商品页，结算前需核实库存。"
+      },
+      {
+        "title": "京东对应商品（10189994229916）",
+        "url": "https://item.jd.com/10189994229916.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "联想商城商品目录",
+        "url": "https://s.lenovo.com.cn/search/?cat=3406&innerKey=&key=&page=3&recommendType=0&sorter=3",
+        "market": "中国大陆",
+        "status": "on_sale",
+        "note": "联想商城列表列出型号与价格，具体库存以结账地址为准。"
+      }
+    ],
+    "image": {
+      "url": "https://p1.lefile.cn/product/adminweb/2026/01/28/XMLUCUuVVyZYc5fEXC8DIg13R-3411.w520.jpg",
+      "sourceUrl": "https://s.lenovo.com.cn/search/?cat=3406&innerKey=&key=&page=3&recommendType=0&sorter=3",
+      "credit": "联想商城",
+      "note": "官方商品列表 D10 胡桃木款产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1561p",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/F18_RCF-1561P-Black.jpg?v=1789568066",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1561p-15-6-inch-wifi-touchscreen-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1012w",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=62",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=62",
+        "market": "中国台湾",
+        "status": "preorder",
+        "note": "香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。"
+      },
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1012w-10-inch-wifi-touchscreen-photo-frame-wood",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售在售。台湾官方旗舰店将同型号标为预购，地区履约不同。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/06/29/a18201c5bea251930eba46c7036e3cb8.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=62",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1005p",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港零售商可下单。京东目录可见 1005P，地址库存待查。"
+      },
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "market": "中国香港",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RCF-1005P-001.jpg?v=1789568069",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rcf-1005p-10-1-inch-wifi-battery-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rwf-141",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RWF-141-2.jpg?v=1789568065",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-141-14-1-inch-wifi-touchscreen-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rdpf-1028c",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/PDPF-1028C-001.jpg?v=1789568039",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rdpf-1028c-10-inch-digital-photo-frame-no-wifi",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1013",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/en/collections/digital-photo-frames/products/kodak-rcf-1013-10-inch-wifi-touchscreen-photo-frame-grey",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "零售商提供加购，具体交付请核对结账地址。"
+      },
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "market": "中国香港",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RCF-1013-01.jpg?v=1789568037",
+      "sourceUrl": "https://elechid.com/en/collections/digital-photo-frames/products/kodak-rcf-1013-10-inch-wifi-touchscreen-photo-frame-grey",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rwf-127v",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/714FWZxig2L._AC_SL1500_-1.jpg?v=1789568035",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-rwf-127v-10-inch-wifi-touchscreen-photo-frame-black",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-wf-173v",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames/products/kodak-wf-173v-17-3-inch-wall-mount-wifi-photo-frame",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "香港行货零售商列标价和购买入口，实际交付按地区与库存。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/WF-173V-001.jpg?v=1789568034",
+      "sourceUrl": "https://elechid.com/collections/digital-photo-frames/products/kodak-wf-173v-17-3-inch-wall-mount-wifi-photo-frame",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1029",
+    "official": [
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elechid 香港行货单品",
+        "url": "https://elechid.com/en/collections/digital-photo-frames/products/kodak-rcf-1029-smart-calendar-photo-frame-wood-battery",
+        "market": "中国香港",
+        "status": "on_sale",
+        "note": "零售商提供加购，具体交付请核对结账地址。"
+      },
+      {
+        "title": "Elechid 香港行货",
+        "url": "https://elechid.com/collections/digital-photo-frames",
+        "market": "中国香港",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://elechid.com/cdn/shop/files/RCF-1029-02-1000x1000.jpg?v=1789568032",
+      "sourceUrl": "https://elechid.com/en/collections/digital-photo-frames/products/kodak-rcf-1029-smart-calendar-photo-frame-wood-battery",
+      "credit": "Elechid 香港行货单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1018w",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=199",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=199",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/08/27/454cc44c8eb72be18018627ec08e6f0e.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=199",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rwf-109v",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=63",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=63",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2025/06/16/7237758eda54b8d1b78e41db0ac4376a.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=63",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-1013w",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=61",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=61",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2025/06/16/7fcc24d2089f56c8418b506e01b7a55c.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=61",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rdpf-708c",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=119",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=119",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/02/06/26bba7a42f18b81a7b450db9886ffd6f.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=119",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "kodak-rcf-702w",
+    "official": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=120",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Kodak 台湾地区官网",
+        "url": "https://www.kodak.tw/",
+        "scope": "brand",
+        "note": "品牌台湾地区官网。香港行货型号以当地渠道为准。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kodak 台湾官方旗舰店",
+        "url": "https://www.kodak.tw/product/product&product_id=120",
+        "market": "中国台湾",
+        "status": "on_sale",
+        "note": "台湾官方旗舰店列独立型号和零售价。"
+      }
+    ],
+    "image": {
+      "url": "https://image-cdn-flare.qdm.cloud/q6fbb931dd548d/image/data/2026/02/06/8b5336558b6fea3f8e08cec749eb614b.jpg",
+      "sourceUrl": "https://www.kodak.tw/product/product&product_id=120",
+      "credit": "Kodak 台湾官方旗舰店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "green-house-gh-wdf10a",
+    "official": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.green-house.co.jp/products/gh-wdf10a/",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kakaku 日本渠道",
+        "url": "https://kakaku.com/shopitem/2220/CategoryCD%3D0059/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.green-house.co.jp/wp-content/uploads/wm-gh-wdf10a.png",
+      "sourceUrl": "https://www.green-house.co.jp/products/gh-wdf10a/",
+      "credit": "日本官方或零售单品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "green-house-gh-df10a",
+    "official": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.green-house.co.jp/products/gh-df10a/",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kakaku 日本渠道",
+        "url": "https://kakaku.com/shopitem/2220/CategoryCD%3D0059/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.green-house.co.jp/wp-content/uploads/wm-gh-df10a.png",
+      "sourceUrl": "https://www.green-house.co.jp/products/gh-df10a/",
+      "credit": "日本官方或零售单品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "cabin-dcf-010v-e",
+    "official": [
+      {
+        "title": "日本官方或零售单品页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "浅沼商会 Cabin 官方商城",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城公开商品与订购入口。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/m0000000591/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://asanuma1871.itembox.cloud/product/026/000000002688/000000002688-01.jpg?size=l&w=ODAw&t=20250818091900",
+      "sourceUrl": "https://www.asanumashoukai.co.jp/c/cabin/4906238829252",
+      "credit": "Cabin 浅沼商会官网",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "cabin-dcf-010v2",
+    "official": [
+      {
+        "title": "Cabin 日本官方产品页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238828699",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "Cabin 官方品牌页",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin",
+        "scope": "brand",
+        "note": "品牌归属见浅沼商会；型号购置查日本零售单品。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "浅沼商会 Cabin 官方商城",
+        "url": "https://www.asanumashoukai.co.jp/c/cabin/4906238828699",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城公开商品与订购入口。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001008735015/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/008/735/015/100000001008735015_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001008735015/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk020",
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001008486061/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      },
+      {
+        "title": "Bic Camera 日本商品页",
+        "url": "https://www.biccamera.com/bc/item/12948167/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/008/486/061/100000001008486061_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001008486061/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk025-n",
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009585708/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/585/708/100000001009585708_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009585708/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk028",
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009177438/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/177/438/100000001009177438_10201_001.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009177438/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk029",
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001008952567/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      },
+      {
+        "title": "Bic Camera 日本商品页",
+        "url": "https://www.biccamera.com/bc/item/14003908/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/008/952/567/100000001008952567_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001008952567/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk029-f-32",
+    "channels": [
+      {
+        "title": "Bic Camera 日本商品页",
+        "url": "https://www.biccamera.com/bc/item/15061628/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      },
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009346322/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/346/322/100000001009346322_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009346322/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk041",
+    "channels": [
+      {
+        "title": "Yodobashi 日本单品",
+        "url": "https://www.yodobashi.com/product/100000001009740939/",
+        "market": "日本",
+        "status": "preorder",
+        "note": "商品页可加购，标为订货，实际到货日期由渠道确认。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/740/939/100000001009740939_10201.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009740939/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "moonka-mnk023-n",
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/product/100000001009177436/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "日本品牌商城或零售目录有购买渠道。库存依地区及颜色。"
+      }
+    ],
+    "official": [
+      {
+        "title": "Moonka 日本官方商城",
+        "url": "https://moonka-jp.com/collections/all",
+        "scope": "brand",
+        "note": "由品牌日本店运营，型号零售另见商家单品。"
+      }
+    ],
+    "image": {
+      "url": "https://image.yodobashi.com/product/100/000/001/009/177/436/100000001009177436_10201_001.jpg",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001009177436/",
+      "credit": "Yodobashi 日本商品页",
+      "note": "日本单品页面以对应型号展示外观；部分型号有多种配色。"
+    }
+  },
+  {
+    "id": "keian-kdp07-n01",
+    "official": [
+      {
+        "title": "恵安官方型号页",
+        "url": "https://www.keian.co.jp/archives/products/kdp07-n01",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "scope": "brand",
+        "note": "品牌型号总表。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.keian.co.jp/img/2024/07/KDP07-N01-WH_1.jpg",
+      "sourceUrl": "https://www.keian.co.jp/archives/products/kdp07-n01",
+      "credit": "恵安官网",
+      "note": "官网对应型号外观，代表性配色。"
+    }
+  },
+  {
+    "id": "keian-kdp101-n01",
+    "official": [
+      {
+        "title": "恵安官方型号页",
+        "url": "https://www.keian.co.jp/archives/products/kdp10-1-n01",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "scope": "brand",
+        "note": "品牌型号总表。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.keian.co.jp/img/2024/07/KDP10.1-N01-WH_1.jpg",
+      "sourceUrl": "https://www.keian.co.jp/archives/products/kdp10-1-n01",
+      "credit": "恵安官网",
+      "note": "官网对应型号外观，代表性配色。"
+    }
+  },
+  {
+    "id": "keian-kdp10-h01",
+    "official": [
+      {
+        "title": "恵安官方型号页",
+        "url": "https://www.keian.co.jp/archives/products/kdp10-h01",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "恵安官方数码相框目录",
+        "url": "https://www.keian.co.jp/archives/pro_cate/digital-photo-flame",
+        "scope": "brand",
+        "note": "品牌型号总表。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Yodobashi 日本商品页",
+        "url": "https://www.yodobashi.com/category/19055/38096/218144/ranking/",
+        "market": "日本",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.keian.co.jp/img/2024/07/KDP10-H01-2TONE_1.jpg",
+      "sourceUrl": "https://www.keian.co.jp/archives/products/kdp10-h01",
+      "credit": "恵安官网",
+      "note": "官网对应型号外观，代表性配色。"
+    }
+  },
+  {
+    "id": "boe-igallery-s3-pro",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/31bf1621-ec8d-468c-8d28-18072038b0e7.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3Pro",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
+  {
+    "id": "boe-igallery-s3",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/100005729317.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/f1848671-2b0a-43e8-aafe-1932f5b91704.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS3",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
+  {
+    "id": "boe-igallery-s2",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/100002983580.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/2b620a09-3e41-4597-b236-8e72e0350641.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryS2",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
+  {
+    "id": "boe-igallery-p1",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryP1",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/8345739.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/bfa640d7-324f-4042-b01c-135b4e544fbc.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryP1",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    }
+  },
+  {
+    "id": "boe-igallery-m1",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryM1",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/fe4651f8-8813-43e0-8533-883126bc9e60.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryM1",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    },
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/8316831.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      }
+    ]
+  },
+  {
+    "id": "boe-igallery-e1",
+    "official": [
+      {
+        "title": "京东方官方画屏产品页",
+        "url": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "image": {
+      "url": "https://www.boe.com.cn/resource/91aa6e25-6ebe-4f2c-9c27-cf589a49c5f5.jpg",
+      "sourceUrl": "https://www.boe.com.cn/CustomerProducts/BOEiGalleryE1",
+      "credit": "京东方官网",
+      "note": "官网型号详情首幅主视觉，展示相框外观。"
+    },
+    "channels": [
+      {
+        "title": "京东方官网指向的京东单品",
+        "url": "https://item.jd.com/70110116622.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东方官网型号页提供的指定京东商品链接，实际库存及链接当前状态待核。"
+      }
+    ]
+  },
+  {
+    "id": "qiyi-art-frame-133",
+    "channels": [
+      {
+        "title": "京东对应商品（10239392623723）",
+        "url": "https://item.jd.com/10239392623723.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/595183/23/3683/138223/6b09494bFfb53da3d/00834e64e6cba2f8.png",
+      "sourceUrl": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "栖忆 XIYI 官网",
+        "url": "https://www.xiyi.art/",
+        "scope": "brand",
+        "note": "品牌介绍数字画屏及数字艺术服务。对应尺寸可查看京东单品。"
+      }
+    ]
+  },
+  {
+    "id": "qiyi-art-frame-285",
+    "channels": [
+      {
+        "title": "京东对应商品（10239652697200）",
+        "url": "https://item.jd.com/10239652697200.html",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "京东公开列表对应此 SKU；销售库存、到手价和配送范围以指定地址为准。"
+      },
+      {
+        "title": "京东目录",
+        "url": "https://www.jd.com/brand/9855ee2ed4472cdad26b.html?catID=844&electedExtAttrSet=&extAttrValue=expand_name%2C&sort_type=sort_redissale_desc",
+        "market": "中国大陆",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://img30.360buyimg.com/n7/jfs/t1/576865/31/6043/165881/6affd7adFbc05ea12/00834e64e6683d8d.png",
+      "sourceUrl": "https://www.jd.com/brand/652a774c9572b622ef3.html",
+      "credit": "京东商品卡",
+      "note": "京东对应 SKU 商品卡的主图，外框配色以页面当前选项为准。"
+    },
+    "official": [
+      {
+        "title": "栖忆 XIYI 官网",
+        "url": "https://www.xiyi.art/",
+        "scope": "brand",
+        "note": "品牌介绍数字画屏及数字艺术服务。对应尺寸可查看京东单品。"
+      }
+    ]
+  },
+  {
+    "id": "divoom-times-frame",
+    "official": [
+      {
+        "title": "Divoom Times Frame 品牌直销",
+        "url": "https://divoom.com/products/times-frame",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Divoom Times Frame 品牌直销",
+        "url": "https://divoom.com/products/times-frame",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌直销入口。跨境官网显示独立产品可加入购物车。"
+      }
+    ],
+    "image": {
+      "url": "https://divoom.com/cdn/shop/files/time_frame-1.jpg?v=1779953481",
+      "sourceUrl": "https://divoom.com/products/times-frame",
+      "credit": "Divoom Times Frame 品牌直销",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "inkjoy-nest-7",
+    "official": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/15151515.jpg?v=1786331397",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+      "credit": "InkJoy 品牌商城单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "inkjoy-muse-10",
+    "official": [
+      {
+        "title": "InkJoy Muse 对应尺寸官方页",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 官方商城尺寸变体",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌商品数据列此尺寸可加购；交付地区和周期以结账为准。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/103_d6e0da5d-0a55-4af2-a637-e6094f1ab931.png?v=1783916136",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289755867",
+      "credit": "InkJoy 官方型号变体",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "inkjoy-muse-133",
+    "official": [
+      {
+        "title": "InkJoy Muse 对应尺寸官方页",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 官方商城尺寸变体",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+        "market": "跨境官网",
+        "status": "on_sale",
+        "note": "品牌商品数据列此尺寸可加购；交付地区和周期以结账为准。"
+      },
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-muse",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/3133_2335d197-1d9f-42b0-baec-84c35d2f397f.png?v=1783069235",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-muse?variant=48907289788635",
+      "credit": "InkJoy 官方型号变体",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "inkjoy-gallery-285",
+    "official": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/28.5.png?v=1783307345",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-gallery",
+      "credit": "InkJoy 品牌商城单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "disign-smartwiz-art",
+    "official": [
+      {
+        "title": "DISIGN SmartWiz+ art 官方产品",
+        "url": "https://www.disign-store.com/en/smartwiz-art/",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "みらいの暮らし 日本品牌指定商城",
+        "url": "https://www.mirainokurashi.net/product/smartwiz-art/",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌指定商城可选择 7.3 英寸并加购，配送范围以结账为准。"
+      }
+    ],
+    "image": {
+      "url": "https://www.mirainokurashi.net/wp-content/uploads/2025/09/smartwiz_art1-1024x683.jpg",
+      "sourceUrl": "https://www.mirainokurashi.net/smartwiz_art_android/",
+      "credit": "みらいの暮らし",
+      "note": "品牌商城的 SA073-ES3-B1 7.3 英寸测评图。"
+    }
+  },
+  {
+    "id": "acronet-edk-11t",
+    "channels": [
+      {
+        "title": "Compuzone 韩国商品页",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://image3.compuzone.co.kr/img/product_img/2024/0430/1140042/1140042_2_600.jpg",
+      "sourceUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1140042",
+      "credit": "韩国品牌或零售商品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "jejememe-jmf-10a1",
+    "official": [
+      {
+        "title": "韩国规格或渠道参考",
+        "url": "https://www.jejememe.com/kr/faq",
+        "scope": "brand",
+        "note": "品牌常见问题页有相框服务说明。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Customagic 韩国商品页",
+        "url": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://ecimg.cafe24img.com/pg2015b57656866056/jejememe24/web/product/big/20261117/875b14062c61139941d9c7f111909d10.png",
+      "sourceUrl": "https://customagic.kr/product/%EC%91%A5%EC%91%A5%EC%B0%B0%EC%B9%B5-%EC%9E%90%EB%8F%99-%EC%97%B0%EB%8F%99-%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90/248/",
+      "credit": "韩国品牌或零售商品页",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "wibaily-frame",
+    "official": [
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://wibaily.com/ko/home",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://wibaily.com/assets/images/main_frame_image.webp",
+      "sourceUrl": "https://wibaily.com/ko/home",
+      "credit": "Wibaily 韩国官网",
+      "note": "品牌页面标注为 Wibaily Frame 的产品图。"
+    }
+  },
+  {
+    "id": "premio-ym-df1003",
+    "channels": [
+      {
+        "title": "Danawa 韩国比价渠道",
+        "url": "https://prod.danawa.com/info/?pcode=64375721",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "对应型号比价页面，具体商家和库存以结账为准。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/vp/products/6313247191?itemId=13115230765&vendorItemId=80374951297",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "image": {
+      "url": "https://photo3.enuri.info/data/images/service/dnw/master/127911000/127911963.jpg",
+      "sourceUrl": "https://www.enuri.com/detail.jsp?modelno=127911963",
+      "credit": "Enuri 韩国商品索引",
+      "note": "Enuri 商品索引明确标注 Premio YM-DF1003。"
+    }
+  },
+  {
+    "id": "premio-ym-df1501",
+    "channels": [
+      {
+        "title": "Gmarket 韩国单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=4785198110",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "型号、售价和购买入口明确，按结算确认发货及库存。"
+      },
+      {
+        "title": "Coupang 韩国单品",
+        "url": "https://www.coupang.com/vp/products/8830359516?itemId=25729999439&vendorItemId=95612831802",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "Coupang 搜索卡列出商品号和型号；直达页访问受限，实时库存待核。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%95%A1%EC%9E%90+%EB%8C%80%ED%98%95",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/4785198110/still/600?ver=1781852143",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4785198110",
+      "credit": "Gmarket 韩国商品页",
+      "note": "商品资料明确列出 YM-DF1501 型号和 15.6 英寸规格。"
+    }
+  },
+  {
+    "id": "camel-cpf1010ips",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店商品页列 CPF1010IPS，可加购物车，限韩国配送。"
+      },
+      {
+        "title": "SSG 韩国商品页",
+        "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000596483037",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3151071592/still/600?ver=1782795067",
+      "sourceUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "camel-cpf1320ips",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 13.2 英寸选项",
+        "url": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "品牌店商品选择列表明确列 CPF1320IPS，具体选项现货待核。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/vp/products/8225057929",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      },
+      {
+        "title": "Danawa 韩国渠道",
+        "url": "https://prod.danawa.com/info/?pcode=64298315",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "韩国公开零售或品牌页面列该产品，当前库存未核实。"
+      }
+    ],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3979168269/still/80?ver=1775462871",
+      "sourceUrl": "https://global.gmarket.co.kr/item?goodsCode=3151071592",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "品牌店 CPF1320IPS 选项的缩略图。"
+    }
+  },
+  {
+    "id": "camel-cec1010w",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Lotte ON 韩国单品",
+        "url": "https://www.lotteon.com/p/product/LO2787932228",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "地区零售页有直接购买入口，按结账地址为准。"
+      },
+      {
+        "title": "Compuzone 韩国单品",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1363218",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售页列出准确型号，实时库存以商品结算页为准。"
+      },
+      {
+        "title": "Coupang 韩国渠道",
+        "url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      }
+    ],
+    "image": {
+      "url": "https://image3.compuzone.co.kr/img/product_img/2026/0707/1363218/1363218_600.jpg",
+      "sourceUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1363218",
+      "credit": "Compuzone 韩国",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "camel-pf8050ips",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3041319352",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店列出准确型号和购买选项，限韩国配送。"
+      },
+      {
+        "title": "Auction 韩国渠道",
+        "url": "https://m.auction.co.kr/n/list?category=01921400&f=b%3A28479&s=7&t=p&v=g",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      },
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌商城目录，可按型号查看商品及下单提示。"
+      }
+    ],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3041319352/still/600?ver=1753231051",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=3041319352",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "camel-pf1040ips",
+    "official": [
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Gmarket Camel 韩国品牌店单品",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3042915220",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌店列出准确型号和购买选项，限韩国配送。"
+      },
+      {
+        "title": "11Street 韩国渠道",
+        "url": "https://search.11st.co.kr/MW/search?_=1767916800276&allFilterShowYN=Y&benefits=ACME_DEAL&rising=Y&scrollForce=Y&searchKeyword=%25EB%2594%2594%25EC%25A7%2580%25ED%2584%25B8%25EC%2595%25A1%25EC%259E%2590&tabId=AMAZON",
+        "market": "韩国",
+        "status": "needs_check",
+        "note": "零售目录可查对应型号；具体商品页、库存和交付条件待核。"
+      },
+      {
+        "title": "韩国品牌或零售商品页",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "品牌商城目录，可按型号查看商品及下单提示。"
+      }
+    ],
+    "image": {
+      "url": "https://gdimg.gmarket.co.kr/3042915220/still/600?ver=1788913876",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=3042915220",
+      "credit": "Gmarket Camel 品牌店",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
+  {
+    "id": "camel-pf1530ips",
+    "official": [
+      {
+        "title": "Camel 韩国官方型号页",
+        "url": "https://www.camelvip.co.kr/?GS=16&act=shop.goods_view",
+        "scope": "model",
+        "note": "品牌 VIP 商城 PF1530IPS 单品资料，装箱按五件。"
+      },
+      {
+        "title": "Camel 韩国品牌商城",
+        "url": "https://camelvip.co.kr/?GC=GD00&act=shop.goods_list",
+        "scope": "brand",
+        "note": "韩国品牌商城。具体型号见商品页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Eland 韩国零售档案",
+        "url": "https://www.elandmall.co.kr/i/item?itemNo=1910760479",
+        "market": "韩国",
+        "status": "discontinued",
+        "note": "该零售商单品页显示本渠道销售结束。"
+      },
+      {
+        "title": "Gmarket 韩国商品页",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=3043625248",
+        "market": "韩国",
+        "status": "on_sale",
+        "note": "韩国公开零售或品牌经营页面可找到购买入口。"
+      }
+    ],
+    "image": {
+      "url": "https://www.camelvip.co.kr/data/file/202012/7b255e1956af55051bb772b048699a20_1608023594_3522.png",
+      "sourceUrl": "https://www.camelvip.co.kr/?GS=16&act=shop.goods_view",
+      "credit": "Camel VIP 官方型号页",
+      "note": "品牌商城 PF1530IPS 展示图。"
+    }
+  }
+]

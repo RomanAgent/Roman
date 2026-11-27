@@ -14,6 +14,33 @@
     "priceAmount": 199,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Rollei Smart Frame WiFi 151 官网",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-151-30526",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Rollei 官方商店",
+        "url": "https://www.rollei.de/products/smart-frame-wifi-151-30526",
+        "market": "德国",
+        "status": "needs_check",
+        "note": "德国品牌官网仍列型号，当前抓取显示售罄，其他渠道库存待核。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.rollei.de/cdn/shop/files/30526_Smart_Frame_WiFi_151_01_Kalenderansicht.png?v=1776838545&width=2000",
+      "sourceUrl": "https://www.rollei.de/products/smart-frame-wifi-151-30526",
+      "credit": "Rollei",
+      "note": "Rollei 151 的型号页面主图。"
+    }
+  },
   "tagline": "比 10 英寸更适合远看，但同尺寸替代品多，官网缺货时需核对渠道。",
   "officialUrl": "https://www.rollei.de/products/smart-frame-wifi-151-30526",
   "status": "needs_check",

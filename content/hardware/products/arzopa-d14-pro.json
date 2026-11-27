@@ -14,6 +14,33 @@
     "priceAmount": 199.99,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Arzopa D14 Pro 官方商品页",
+        "url": "https://www.arzopa.com/products/d14-pro",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Arzopa 官方渠道",
+        "url": "https://www.arzopa.com/products/d14-pro",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国 Arzopa 官方目录列为有库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.arzopa.com/cdn/shop/files/arzopa-d14-pro-14-2k-digital-photo-frame-3436964.webp?v=1788849967&width=1946",
+      "sourceUrl": "https://www.arzopa.com/products/d14-pro",
+      "credit": "Arzopa",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "3:2 与相机常见原片比例相匹配，适合展示原构图并保留更多细节。",
   "officialUrl": "https://www.arzopa.com/products/d14-pro",
   "status": "on_sale",

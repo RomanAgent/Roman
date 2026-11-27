@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.agfaphoto-gtc.com/707-medium_default/connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches.jpg>) · [AgfaPhoto](<https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html>)。从相应型号主图图库核对。
+
+- [AgfaPhoto Realiview APF1560WIFI 官网](<https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [AgfaPhoto 官方商店](<https://www.agfaphoto-gtc.com/en/connected-photo-frames/137-connected-digital-photo-frame-agfaphoto-realiview-apf1560wifi-156-inches-3760265543786.html>) · 法国 · 在售。品牌官方欧洲商品页列有一键购买。
+
 ## 相框规格
 
 - 形态：联网相框

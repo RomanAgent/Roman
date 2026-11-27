@@ -13,6 +13,33 @@
     "priceAmount": 2490,
     "currency": "INR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "XElectron 7″ Digital Photo Frame with HD Display",
+        "url": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "XElectron 官方商店",
+        "url": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+        "market": "印度",
+        "status": "on_sale",
+        "note": "印度官网显示可加购。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.xelectron.com/api/media/products/2026-09-12/27ea7884-adee-4d15-9668-c47e731dcb1e-61u4b07bzol._sl1200_-1.jpg",
+      "sourceUrl": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
+      "credit": "XElectron",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "主要满足本地看图与较低预算，适合和同尺寸 Wi-Fi 款比较功能差。",
   "officialUrl": "https://www.xelectron.com/product/xelectron-7-inch-digital-photo-frame-with-hd-display-2gb-ram-180-wide-angle-view",
   "status": "on_sale",

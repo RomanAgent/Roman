@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.walmart.com/ip/7772400285>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://i5.walmartimages.com/seo/Proscan-Elite-14-1-Wi-Fi-Digital-Picture-Frame-Send-Photos-Videos-Instantly-via-the-Free-Frameo-App-PEDPF1400-Black_2d9c46f5-ca06-497d-a759-fa8c7343015a.c8b7f4b6c9f38a78a08b8ec02e952bff.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573>) · [Walmart](<https://www.walmart.com/ip/7772400285>)。对应型号的商品图库图片。
+
+- [Proscan 品牌官网](<https://www.proscan-brand.com/en-US/index.html>) · 品牌主页。PEDPF1400 的型号说明书列为 Proscan 品牌网站。
+
+- [Walmart 美国 Proscan Elite 商品页](<https://www.walmart.com/ip/7772400285>) · 美国 · 在售。美国商品页显示购买入口，实际库存以结账时为准。
+
 ## 相框规格
 
 - 形态：联网相框

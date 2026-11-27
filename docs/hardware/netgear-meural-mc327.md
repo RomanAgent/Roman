@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://store.netgear.com/MC327BL-100PAS.html?lang=en_US>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.netbridgetech.com.tw/wp-content/uploads/2020/07/Meural-Canvas-II%E9%BB%91.jpg>) · [瀚錸科技 NetBridge](<https://www.netbridgetech.com.tw/canvas-meural/>)。中国台湾发行方在 MC327BL 黑色型号旁列出的产品图片。
+
+- [NETGEAR Meural Canvas II MC327 官方商品页](<https://store.netgear.com/MC327BL-100PAS.html?lang=en_US>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [NETGEAR 官方商店](<https://store.netgear.com/MC327BL-100PAS.html?lang=en_US>) · 美国 · 待复核。美国官网显示该商品当前不可购买，并给出预计到货提示。
+
 ## 相框规格
 
 - 形态：画框电视与艺术屏

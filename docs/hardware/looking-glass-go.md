@@ -44,6 +44,16 @@ Looking Glass Go 官方深度观看效果示意（非物体悬浮实拍） · �
 
 - [产品资料 / 购买渠道](<https://checkout.lookingglassfactory.com/products/looking-glass-go>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://checkout.lookingglassfactory.com/cdn/shop/files/GO-square13_f66c7557-a6b0-4acb-8758-68196e6bc8b8.jpg?v=1733234687&width=720>) · [Looking Glass](<https://checkout.lookingglassfactory.com/products/looking-glass-go>)。对应型号的产品图。
+
+- [Looking Glass 官方型号页](<https://checkout.lookingglassfactory.com/products/looking-glass-go>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Looking Glass 美国直营](<https://checkout.lookingglassfactory.com/products/looking-glass-go>) · 美国 · 在售。美国品牌商店导航将 Go 列为可购买机型，商品提供加购，FAQ 说明订单发货时间。配件和不同外壳库存按变体。
+
 ## 相框规格
 
 - 形态：裸眼立体相框

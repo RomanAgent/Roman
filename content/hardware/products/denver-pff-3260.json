@@ -14,6 +14,40 @@
     "priceAmount": 398.99,
     "currency": "EUR"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-3260 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Coolblue 德国 PFF-3260",
+        "url": "https://www.coolblue.de/en/product/960799/denver-pff-3260.html",
+        "market": "德国",
+        "status": "on_sale",
+        "note": "欧洲品牌资料可核实，所列零售商显示可下单。"
+      },
+      {
+        "title": "Proshop 丹麦 PFF-3260",
+        "url": "https://www.proshop.dk/Digital-fotoramme/DENVER-FRAMEO-PFF-3260-Black/3276277",
+        "market": "丹麦",
+        "status": "on_sale",
+        "note": "丹麦零售页面标注现货，具体库存和配送以结账为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14543%2FPFF-3260+%281%29.png&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749",
+      "credit": "Denver",
+      "note": "Denver PFF-3260 的型号页面主图。"
+    }
+  },
   "tagline": "近似小电视的幅面适合远观看，固定壁挂前需要安排电源。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/32/denver-pff-3260-id4749",
   "status": "on_sale",

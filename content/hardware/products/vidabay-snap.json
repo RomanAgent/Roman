@@ -14,6 +14,46 @@
     "priceAmount": 5999,
     "currency": "JPY"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "VidaBay 日本官方商城",
+        "url": "https://vidabay.jp/products/vidabay-snap-e-ink",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      },
+      {
+        "title": "VidaBay 品牌官网",
+        "url": "https://vidabay.net/",
+        "scope": "brand",
+        "note": "品牌主页。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "VidaBay 日本官方商城",
+        "url": "https://vidabay.jp/products/vidabay-snap-e-ink",
+        "market": "日本",
+        "status": "on_sale",
+        "note": "品牌直销入口。日本官网和支持美国配送的跨境官网均提供加购入口。"
+      },
+      {
+        "title": "VidaBay 跨境官方商城",
+        "url": "https://vidabay.net/shop/",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "跨境品牌商城，支持美国配送，以结账地址为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://vidabay.jp/cdn/shop/files/White_single_piece_1.png?v=1787038292",
+      "sourceUrl": "https://vidabay.jp/products/vidabay-snap-e-ink",
+      "credit": "VidaBay 日本官方商城",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "没有充电和电池维护，适合冷藏门常驻单张照片。相册轮播需要另选具备存储与供电的产品。",
   "officialUrl": "https://vidabay.jp/products/vidabay-snap-e-ink",
   "status": "on_sale",

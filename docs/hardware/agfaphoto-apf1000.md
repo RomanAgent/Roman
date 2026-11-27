@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.agfaphoto-gtc.com/1031-large_default/digital-photo-frame-agfaphoto-realiview-apf1000-10-inch.jpg>) · [AgfaPhoto](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html>)。从相应型号主图图库核对。
+
+- [AgfaPhoto Realiview APF1000 官网](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html>) · 厂商型号资料。官方型号资料，可核对照片或技术规格。
+
+- [AgfaPhoto 官方商店](<https://www.agfaphoto-gtc.com/en/digital-photo-frames/177-digital-photo-frame-agfaphoto-realiview-apf1000-10-inch-3760265544226.html>) · 法国 · 在售。品牌官方欧洲商品页列有一键购买。
+
 ## 相框规格
 
 - 形态：离线数码相框

@@ -14,6 +14,33 @@
     "priceAmount": 149,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Looking Glass 官方型号页",
+        "url": "https://checkout.lookingglassfactory.com/products/musubi",
+        "scope": "model",
+        "note": "厂商型号资料与规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Looking Glass 美国直营",
+        "url": "https://checkout.lookingglassfactory.com/products/musubi",
+        "market": "美国",
+        "status": "needs_check",
+        "note": "品牌商店标为首批生产售罄，当前未见普通零售订单入口。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://checkout.lookingglassfactory.com/cdn/shop/files/HLD-7-1.png?v=1779369141&width=720",
+      "sourceUrl": "https://checkout.lookingglassfactory.com/products/musubi",
+      "credit": "Looking Glass",
+      "note": "对应型号的产品图。"
+    }
+  },
   "tagline": "本地转制减轻家庭影像上云顾虑，同时需要电脑，适合检验另一位家人能否独立更新内容。",
   "officialUrl": "https://checkout.lookingglassfactory.com/products/musubi",
   "status": "needs_check",

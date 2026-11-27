@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.insta360.com/cn/product/insta360-toast>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://wassets.insta360.com/store/e26d4279147945e7a9d53ccb233d0cbd/35824_5ce48d6d-77f6-44b9-a2ed-8305c1951c97.png>) · [影石 Toast 官方产品与规格](<https://www.insta360.com/cn/product/insta360-toast>)。同型号商品页面中的产品图。
+
+- [影石 Toast 官方产品与规格](<https://www.insta360.com/cn/product/insta360-toast>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [影石中国大陆官方商城](<https://store.insta360.com/cn/product/toast>) · 中国大陆 · 在售。品牌中国大陆官方商城可加购。
+
 ## 相框规格
 
 - 形态：电子纸相框

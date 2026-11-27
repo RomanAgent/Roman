@@ -13,6 +13,33 @@
     "priceAmount": 59,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Apolosign 美国 Neon Light 官方商品页",
+        "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+        "scope": "model",
+        "note": "品牌或其运营方发布的对应产品资料。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Apolosign 官方渠道",
+        "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+        "market": "美国",
+        "status": "on_sale",
+        "note": "美国商品页显示购买入口，实际库存以结账时为准。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.apolosign.com/cdn/shop/files/10.1NeonPhotoFrame_PI01_02c491c8-ac3f-47d1-8441-51c4b1b98b87.webp?v=1749698072&width=1600",
+      "sourceUrl": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+      "credit": "Apolosign",
+      "note": "对应型号的商品图库图片。"
+    }
+  },
   "tagline": "环境灯可匹配照片颜色，适合希望相框同时充当氛围灯的家庭。",
   "officialUrl": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
   "status": "on_sale",

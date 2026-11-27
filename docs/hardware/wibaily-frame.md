@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://wibaily.com/ko/home>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://wibaily.com/assets/images/main_frame_image.webp>) · [Wibaily 韩国官网](<https://wibaily.com/ko/home>)。品牌页面标注为 Wibaily Frame 的产品图。
+
+- [韩国品牌或零售商品页](<https://wibaily.com/ko/home>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Coupang 韩国渠道](<https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%EC%95%A1%EC%9E%90%EC%B6%94%EC%B2%9C>) · 韩国 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：联网相框

@@ -20,6 +20,22 @@
 
 - [产品资料 / 购买渠道](<https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- 型号对应图片待核查。
+
+- 品牌官网待核查。
+
+- [Noon 沙特 ANKOVO 10.1 英寸](<https://www.noon.com/saudi-en/frameo-10-1-inch-wifi-digital-picture-frame-1280x800-hd-ips-touch-screen-photo-frame-electronic-32gb-memory-auto-rotate-wall-mountable-share-photos-videos-instantly-via-frameo-app-from-anywhere/Z403DC960F8E5FD4092AAZ/p/>) · 沙特阿拉伯 · 在售。同一商品编码的零售页快照显示少量库存，结算时核对到货。
+
+### 公版采购线索
+
+下列商品可用于比较和询样，供货关系待核实。
+
+- [阿里巴巴 10.1 英寸 Frameo 定制相框](<https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html>)。供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。
+
 ## 相框规格
 
 - 形态：联网相框

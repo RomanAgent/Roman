@@ -20,6 +20,20 @@
 
 - [产品资料 / 购买渠道](<https://vidabay.jp/products/vidabay-snap-e-ink>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://vidabay.jp/cdn/shop/files/White_single_piece_1.png?v=1787038292>) · [VidaBay 日本官方商城](<https://vidabay.jp/products/vidabay-snap-e-ink>)。同型号商品页面中的产品图。
+
+- [VidaBay 日本官方商城](<https://vidabay.jp/products/vidabay-snap-e-ink>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [VidaBay 品牌官网](<https://vidabay.net/>) · 品牌主页。品牌主页。
+
+- [VidaBay 日本官方商城](<https://vidabay.jp/products/vidabay-snap-e-ink>) · 日本 · 在售。品牌直销入口。日本官网和支持美国配送的跨境官网均提供加购入口。
+
+- [VidaBay 跨境官方商城](<https://vidabay.net/shop/>) · 美国 · 在售。跨境品牌商城，支持美国配送，以结账地址为准。
+
 ## 相框规格
 
 - 形态：电子纸相框

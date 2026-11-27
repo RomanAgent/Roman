@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://lh3.googleusercontent.com/VeewtIjVzJcSDOvg_snG4UHbZ8tK0J8FC0oXfNA6Z9o2jfuXZ8uzHcvc2YlgURsGCA=h450>) · [Google Nest 帮助](<https://support.google.com/googlehome/answer/7072284?hl=en>)。厂商帮助中心所示型号外观。
+
+- [Google Store 型号资料](<https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk>) · 厂商型号资料。厂商型号资料与规格。
+
+- [Google Store 美国](<https://store.google.com/us/product/google_nest_hub_max?hl=en-US&sku=_google_nest_hub_max_chalk>) · 美国 · 待复核。Google Store 美国规格页面显示 Out of stock，保留型号档案。
+
 ## 相框规格
 
 - 形态：带相框模式的智能屏

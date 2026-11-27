@@ -13,6 +13,39 @@
     "priceAmount": 79.99,
     "currency": "AUD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Kogan 澳洲 10.1 英寸 Slim Bezel（32 GB）",
+        "url": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Kogan 官方商店",
+        "url": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+        "market": "澳大利亚",
+        "status": "on_sale",
+        "note": "Kogan 澳洲自营页面显示可加入购物车。"
+      }
+    ],
+    "oem": [
+      {
+        "title": "阿里巴巴 10.1 英寸 Frameo 定制相框",
+        "url": "https://www.alibaba.com/product-introduction/Frameo-10-1-Inch-WiFi-Digital_1601033711652.html",
+        "note": "供应商公布同类 10.1 英寸 1280×800 IPS、Frameo 与 16GB／32GB 选项，可定制标识及包装。只作同规格询价线索，现有证据未显示与品牌机型共用模具、主板或供货关系。"
+      }
+    ],
+    "image": {
+      "url": "https://assets.kogan.com/files/external/White_Label_Products/Kogan/KADPF10THNA_1.jpg?auto=webp&bg-color=fff&canvas=1200%2C800&dpr=1&enable=upscale&fit=bounds&height=800&quality=90&width=1200",
+      "sourceUrl": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
+      "credit": "Kogan",
+      "note": "从相应型号主图图库核对。"
+    }
+  },
   "tagline": "同价位的三框款强调装饰可换，这款用 32 GB 和窄边换取更大的空间感。",
   "officialUrl": "https://www.kogan.com/au/buy/kogan-101-wi-fi-digital-photo-frame-with-frameo-app-black-32gb-kogan/",
   "status": "on_sale",

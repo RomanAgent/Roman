@@ -20,6 +20,18 @@
 
 - [产品资料 / 购买渠道](<https://www.biccamera.com/bc/item/15061628/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://image.yodobashi.com/product/100/000/001/009/346/322/100000001009346322_10201.jpg>) · [Yodobashi 日本商品页](<https://www.yodobashi.com/product/100000001009346322/>)。日本单品页面以对应型号展示外观；部分型号有多种配色。
+
+- [Moonka 日本官方商城](<https://moonka-jp.com/collections/all>) · 品牌主页。由品牌日本店运营，型号零售另见商家单品。
+
+- [Bic Camera 日本商品页](<https://www.biccamera.com/bc/item/15061628/>) · 日本 · 在售。日本品牌商城或零售目录有购买渠道。库存依地区及颜色。
+
+- [Yodobashi 日本商品页](<https://www.yodobashi.com/product/100000001009346322/>) · 日本 · 在售。日本品牌商城或零售目录有购买渠道。库存依地区及颜色。
+
 ## 相框规格
 
 - 形态：联网相框

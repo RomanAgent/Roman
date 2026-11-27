@@ -12,6 +12,33 @@
     "subscription": "Frameo 基础传输免费，Plus 增值服务可选。",
     "insight": "同属可换框组合，壁挂孔是区别桌面安装配置的实用细节。"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "Denver PFF-1034 官网",
+        "url": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793",
+        "scope": "model",
+        "note": "官方型号资料，可核对照片或技术规格。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "Elkjøp 挪威 PFF-1034",
+        "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/kamera-og-foto/digital-fotoramme/denver-frameo-101-sosial-fotoramme-pff-1034-wi-fi-sett-med-3/1078532",
+        "market": "挪威",
+        "status": "on_sale",
+        "note": "零售页列出完整型号及在售入口，具体配送按收件地址核对。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://denver.eu/Admin/Public/GetImage.ashx?image=%2FFiles%2FFiles%2FIntegration%2Fperfion%2FAssets%2FImages%2FSHOP1-14509%2FPFF-1034+%281%29.jpg&width=640&format=webp",
+      "sourceUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793",
+      "credit": "Denver",
+      "note": "Denver PFF-1034 的型号页面主图。"
+    }
+  },
   "tagline": "同属可换框组合，壁挂孔是区别桌面安装配置的实用细节。",
   "officialUrl": "https://denver.eu/frameo-digital-photo-frames-calenders/frameo-wi-fi-photo-frames/10-1/denver-pff-1034-id4793",
   "status": "needs_check",

@@ -13,6 +13,33 @@
     "priceAmount": 149,
     "currency": "USD"
   },
+  "frameLinks": {
+    "checkedAt": "2026-11-27",
+    "official": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+        "scope": "model",
+        "note": "品牌发布的对应型号页面。"
+      }
+    ],
+    "channels": [
+      {
+        "title": "InkJoy 品牌商城单品",
+        "url": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+        "market": "跨境官网",
+        "status": "needs_check",
+        "note": "品牌直销入口。品牌直销目录列产品和美元标价，公开单品页未核实可交付库存。"
+      }
+    ],
+    "oem": [],
+    "image": {
+      "url": "https://www.inkjoyframe.com/cdn/shop/files/15151515.jpg?v=1786331397",
+      "sourceUrl": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
+      "credit": "InkJoy 品牌商城单品",
+      "note": "同型号商品页面中的产品图。"
+    }
+  },
   "tagline": "同系列体积最小，较高像素密度利于贴近看。",
   "officialUrl": "https://www.inkjoyframe.com/products/inkjoy-nest-7",
   "status": "needs_check",

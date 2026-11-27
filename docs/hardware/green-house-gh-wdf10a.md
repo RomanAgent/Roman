@@ -20,6 +20,16 @@
 
 - [产品资料 / 购买渠道](<https://www.green-house.co.jp/products/gh-wdf10a/>)
 
+## 官网与销售渠道
+
+资料核查 2026-11-27。
+
+- [产品图](<https://www.green-house.co.jp/wp-content/uploads/wm-gh-wdf10a.png>) · [日本官方或零售单品页](<https://www.green-house.co.jp/products/gh-wdf10a/>)。同型号商品页面中的产品图。
+
+- [日本官方或零售单品页](<https://www.green-house.co.jp/products/gh-wdf10a/>) · 厂商型号资料。品牌发布的对应型号页面。
+
+- [Kakaku 日本渠道](<https://kakaku.com/shopitem/2220/CategoryCD%3D0059/>) · 日本 · 待复核。零售目录可查对应型号；具体商品页、库存和交付条件待核。
+
 ## 相框规格
 
 - 形态：联网相框
